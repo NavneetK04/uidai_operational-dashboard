@@ -1,0 +1,709 @@
+state,district,avg_stress_intensity,dominant_regime,avg_maintenance_share,max_overload_persistence,total_warning_months,observed_months,policy_action
+andaman and nicobar islands,nicobars,0.0,Access Deficit,0.8946188340807175,0.0,0,1,Insufficient Signal
+andaman and nicobar islands,north and middle andaman,0.0,Expansion,0.9635701806801551,0.0,0,4,Lifecycle Transition Monitoring
+andaman and nicobar islands,south andamans,0.9726668953580042,Maintenance Overload,0.9726668953580042,1.0,1,4,Immediate Capacity Augmentation
+andhra pradesh,alluri sitharama raju,0.0,Access Deficit,0.922066022931737,0.0,0,4,Lifecycle Transition Monitoring
+andhra pradesh,anakapalli,0.0,Maintenance-Dominant (Low Volume),0.951386407706905,0.0,2,4,Lifecycle Transition Monitoring
+andhra pradesh,ananthapuramu,0.060288699516256046,Maintenance Overload,0.9357846135054712,0.25,2,4,Lifecycle Transition Monitoring
+andhra pradesh,annamayya,0.0602665221291866,Maintenance Overload,0.9392757599692334,0.25,2,4,Lifecycle Transition Monitoring
+andhra pradesh,bapatla,0.0,Maintenance-Dominant (Low Volume),0.9530345871947864,0.0,1,4,Lifecycle Transition Monitoring
+andhra pradesh,chittoor,0.4622317462609259,Maintenance Overload,0.9523785743390749,0.75,2,4,Preventive Resource Allocation
+andhra pradesh,dr b r ambedkar konaseema,0.0,Maintenance-Dominant (Low Volume),0.9501139601201999,0.0,2,4,Lifecycle Transition Monitoring
+andhra pradesh,east godavari,0.46507605574476063,Maintenance Overload,0.9606001773721322,0.75,2,4,Preventive Resource Allocation
+andhra pradesh,eluru,0.0,Maintenance-Dominant (Low Volume),0.960228457428212,0.0,2,4,Lifecycle Transition Monitoring
+andhra pradesh,guntur,0.3198588204077364,Maintenance Overload,0.9491835910185981,0.5,1,4,Preventive Resource Allocation
+andhra pradesh,kakinada,0.06058313849539266,Maintenance Overload,0.9504837610945504,0.25,1,4,Lifecycle Transition Monitoring
+andhra pradesh,krishna,0.4624805973657872,Maintenance Overload,0.9571834019465544,0.75,2,4,Preventive Resource Allocation
+andhra pradesh,kurnool,0.06013788554052097,Maintenance Overload,0.9392053385426669,0.25,2,4,Lifecycle Transition Monitoring
+andhra pradesh,nandyal,0.0,Maintenance-Dominant (Low Volume),0.9380783301283889,0.0,1,4,Lifecycle Transition Monitoring
+andhra pradesh,palnadu,0.0,Maintenance-Dominant (Low Volume),0.9398003048174283,0.0,0,4,Lifecycle Transition Monitoring
+andhra pradesh,parvathipuram manyam,0.0,Maintenance-Dominant (Low Volume),0.9421226489671718,0.0,2,4,Lifecycle Transition Monitoring
+andhra pradesh,prakasam,0.7158158388117143,Maintenance Overload,0.9573632412835356,1.0,2,5,Immediate Capacity Augmentation
+andhra pradesh,sri potti sriramulu nellore,0.0,Maintenance-Dominant (Low Volume),0.9111178192787901,0.0,1,4,Lifecycle Transition Monitoring
+andhra pradesh,sri sathya sai,0.0,Maintenance-Dominant (Low Volume),0.9418751090093501,0.0,1,4,Lifecycle Transition Monitoring
+andhra pradesh,srikakulam,0.46640162682188147,Maintenance Overload,0.9648780611766341,0.75,2,4,Preventive Resource Allocation
+andhra pradesh,tirupati,0.059650119994947584,Maintenance Overload,0.915926004787375,0.25,1,4,Lifecycle Transition Monitoring
+andhra pradesh,visakhapatnam,0.7192978085318116,Maintenance Overload,0.9631976370753735,1.0,0,5,Immediate Capacity Augmentation
+andhra pradesh,vizianagaram,0.46531649615166204,Maintenance Overload,0.9600550655694355,0.75,2,4,Preventive Resource Allocation
+andhra pradesh,west godavari,0.4645052584129251,Maintenance Overload,0.9599744664984007,0.75,2,4,Preventive Resource Allocation
+arunachal pradesh,anjaw,0.0,Access Deficit,0.9315960912052117,0.0,0,1,Insufficient Signal
+arunachal pradesh,changlang,0.20024038306620523,Maintenance Overload,0.9132510119372842,0.5,2,4,Preventive Resource Allocation
+arunachal pradesh,east kameng,0.6336086944866574,Maintenance-Dominant (Low Volume),0.9506827904895636,1.0,0,4,Immediate Capacity Augmentation
+arunachal pradesh,east siang,0.9532580240146529,Maintenance Overload,0.9532580240146529,1.0,0,3,Immediate Capacity Augmentation
+arunachal pradesh,kamle,0.0,Access Deficit,0.927536231884058,0.0,0,1,Insufficient Signal
+arunachal pradesh,kra daadi,0.0,Access Deficit,0.8759758402498151,0.0,0,2,Insufficient Signal
+arunachal pradesh,kurung kumey,0.0,Access Deficit,0.9422164214523019,0.0,0,2,Insufficient Signal
+arunachal pradesh,lohit,0.20072471771758393,Maintenance Overload,0.9487892652927318,0.5,1,4,Preventive Resource Allocation
+arunachal pradesh,longding,0.0,Access Deficit,0.7167171091157661,0.0,0,4,Lifecycle Transition Monitoring
+arunachal pradesh,lower dibang valley,0.0,Maintenance-Dominant (Low Volume),0.9410580310949356,0.0,2,3,Lifecycle Transition Monitoring
+arunachal pradesh,lower subansiri,0.0,Maintenance-Dominant (Low Volume),0.9518442149154578,0.0,1,3,Lifecycle Transition Monitoring
+arunachal pradesh,namsai,0.2037611024491751,Maintenance Overload,0.9543810888131417,0.5,1,4,Preventive Resource Allocation
+arunachal pradesh,papum pare,0.060637165450121655,Maintenance Overload,0.9409697624650748,0.25,1,4,Lifecycle Transition Monitoring
+arunachal pradesh,shi yomi,0.0,Access Deficit,0.9424657534246575,0.0,0,1,Insufficient Signal
+arunachal pradesh,siang,0.0,Access Deficit,0.8208232445520581,0.0,0,1,Insufficient Signal
+arunachal pradesh,tawang,0.0,Maintenance-Dominant (Low Volume),0.918135190322924,0.0,1,3,Lifecycle Transition Monitoring
+arunachal pradesh,tirap,0.0,Access Deficit,0.9414099070584343,0.0,0,3,Lifecycle Transition Monitoring
+arunachal pradesh,upper subansiri,0.13982886904761904,Maintenance-Dominant (Low Volume),0.9419260090399797,0.3333333333333333,0,4,Lifecycle Transition Monitoring
+arunachal pradesh,west kameng,0.2767735485857374,Maintenance Overload,0.9379596374099901,0.6,1,5,Preventive Resource Allocation
+arunachal pradesh,west siang,0.9603548467428906,Maintenance Overload,0.9603548467428906,1.0,0,4,Immediate Capacity Augmentation
+assam,baksa,0.2659741743464236,Maintenance Overload,0.8976206052551008,1.0,1,9,Immediate Capacity Augmentation
+assam,barpeta,0.6527026945133818,Maintenance Overload,0.912313551235752,1.0,2,9,Immediate Capacity Augmentation
+assam,biswanath,0.0,Maintenance-Dominant (Low Volume),0.9091924051283741,0.0,1,5,Lifecycle Transition Monitoring
+assam,bongaigaon,0.7040646226757268,Maintenance Overload,0.958365389459925,1.0,3,9,Immediate Capacity Augmentation
+assam,cachar,0.13671634669553873,Maintenance Overload,0.8325322005212615,0.5,1,7,Preventive Resource Allocation
+assam,charaideo,0.0,Maintenance-Dominant (Low Volume),0.8846775937425678,0.0,2,6,Lifecycle Transition Monitoring
+assam,chirang,0.06860434386234122,Maintenance Overload,0.8876871085478808,0.3333333333333333,2,7,Lifecycle Transition Monitoring
+assam,darrang,0.019070104697226937,Maintenance Overload,0.8673914034253214,0.16666666666666666,1,8,Lifecycle Transition Monitoring
+assam,dhemaji,0.30096741729237486,Maintenance Overload,0.826624296208702,1.0,0,9,Immediate Capacity Augmentation
+assam,dhubri,0.4493827609085122,Maintenance Overload,0.9104960418466734,1.0,1,8,Immediate Capacity Augmentation
+assam,dibrugarh,0.36488171593664964,Maintenance Overload,0.8681247281893244,1.0,2,9,Immediate Capacity Augmentation
+assam,dima hasao,0.0,Access Deficit,0.0,0.0,0,2,Insufficient Signal
+assam,goalpara,0.11560487314338756,Maintenance Overload,0.8443061933422354,0.5,2,8,Preventive Resource Allocation
+assam,golaghat,0.019641084281813992,Maintenance Overload,0.6991718159303459,0.16666666666666666,1,8,Lifecycle Transition Monitoring
+assam,hailakandi,0.026302283808057478,Maintenance Overload,0.8490508475456428,0.16666666666666666,1,6,Lifecycle Transition Monitoring
+assam,hojai,0.38795611972461824,Maintenance Overload,0.8736473409782326,1.0,1,8,Immediate Capacity Augmentation
+assam,jorhat,0.019513068385248834,Maintenance Overload,0.8499068143528665,0.16666666666666666,2,8,Lifecycle Transition Monitoring
+assam,kamrup,0.2595824850751161,Maintenance Overload,0.8588801526144231,1.0,2,9,Immediate Capacity Augmentation
+assam,kamrup metro,0.019755164072694866,Maintenance Overload,0.8810385619163195,0.16666666666666666,2,8,Lifecycle Transition Monitoring
+assam,karbi anglong,0.17996197728679983,Maintenance Overload,0.8324240029639173,0.5,1,6,Preventive Resource Allocation
+assam,kokrajhar,0.3534338133694804,Maintenance Overload,0.9026980797356349,1.0,1,9,Immediate Capacity Augmentation
+assam,lakhimpur,0.34277105331297164,Maintenance Overload,0.8615483459050922,1.0,0,9,Immediate Capacity Augmentation
+assam,majuli,0.0,Maintenance-Dominant (Low Volume),0.8856398477714181,0.0,1,5,Lifecycle Transition Monitoring
+assam,marigaon,0.33927295777547034,Maintenance Overload,0.8524833416477489,1.0,1,9,Immediate Capacity Augmentation
+assam,nagaon,0.752165107466647,Maintenance Overload,0.9429043983949085,1.0,3,8,Immediate Capacity Augmentation
+assam,nalbari,0.08273629651471855,Maintenance Overload,0.8807684242126181,0.3333333333333333,1,6,Lifecycle Transition Monitoring
+assam,sivasagar,0.0,Access Deficit,0.0,0.0,0,2,Insufficient Signal
+assam,sonitpur,0.2687520699248338,Maintenance Overload,0.879374700503354,1.0,0,9,Immediate Capacity Augmentation
+assam,south salmara mancachar,0.0,Maintenance-Dominant (Low Volume),0.8654234380105021,0.0,1,5,Lifecycle Transition Monitoring
+assam,sribhumi,0.0,Maintenance-Dominant (Low Volume),0.9649190624640129,0.0,2,4,Lifecycle Transition Monitoring
+assam,tinsukia,0.32841287779342987,Maintenance Overload,0.8162002854815793,1.0,0,8,Immediate Capacity Augmentation
+assam,udalguri,0.3312686101819183,Maintenance Overload,0.8696574010967122,1.0,1,7,Immediate Capacity Augmentation
+assam,west karbi anglong,0.0,Maintenance-Dominant (Low Volume),0.616129272792538,0.0,1,8,Lifecycle Transition Monitoring
+bihar,araria,0.22970907340334398,Maintenance Overload,0.9280220199376424,0.5,1,6,Preventive Resource Allocation
+bihar,arwal,0.0,Maintenance-Dominant (Low Volume),0.9056321285049798,0.0,0,6,Lifecycle Transition Monitoring
+bihar,aurangabad,0.059059272082176886,Maintenance Overload,0.9144450883452018,0.25,0,4,Lifecycle Transition Monitoring
+bihar,banka,0.026018069243107667,Maintenance Overload,0.9194686754984408,0.16666666666666666,1,6,Lifecycle Transition Monitoring
+bihar,begusarai,0.12140213451343121,Maintenance Overload,0.9264245761632729,0.4,0,5,Lifecycle Transition Monitoring
+bihar,bhagalpur,0.4353417101766696,Maintenance Overload,0.9172566295654345,1.0,2,9,Immediate Capacity Augmentation
+bihar,bhojpur,0.272016865957069,Maintenance Overload,0.9168886088479026,0.5,0,5,Preventive Resource Allocation
+bihar,buxar,0.0,Maintenance-Dominant (Low Volume),0.9071677368717586,0.0,0,4,Lifecycle Transition Monitoring
+bihar,darbhanga,0.12322304054591397,Maintenance Overload,0.9342211904601164,0.4,1,5,Lifecycle Transition Monitoring
+bihar,gaya,0.29956280971520266,Maintenance Overload,0.9069975617168002,1.0,0,8,Immediate Capacity Augmentation
+bihar,gopalganj,0.067324123597115,Maintenance Overload,0.9016462088048492,0.3333333333333333,0,7,Lifecycle Transition Monitoring
+bihar,jamui,0.02280474453427166,Maintenance Overload,0.9098817550174362,0.16666666666666666,2,7,Lifecycle Transition Monitoring
+bihar,jehanabad,0.0,Maintenance-Dominant (Low Volume),0.9237651218251955,0.0,0,6,Lifecycle Transition Monitoring
+bihar,kaimur bhabua,0.08241652314579945,Maintenance-Dominant (Low Volume),0.9371760093920168,0.2,0,8,Lifecycle Transition Monitoring
+bihar,katihar,0.08447023974422979,Maintenance Overload,0.9445919582389393,0.3333333333333333,0,6,Lifecycle Transition Monitoring
+bihar,khagaria,0.05849263880424672,Maintenance Overload,0.9113522146582196,0.25,0,4,Lifecycle Transition Monitoring
+bihar,kishanganj,0.6933737230970108,Maintenance Overload,0.9465401498456718,1.0,2,4,Immediate Capacity Augmentation
+bihar,lakhisarai,0.0,Maintenance-Dominant (Low Volume),0.8998391839637504,0.0,2,6,Lifecycle Transition Monitoring
+bihar,madhepura,0.0586840289755088,Maintenance Overload,0.9251053100090627,0.25,0,4,Lifecycle Transition Monitoring
+bihar,madhubani,0.7019711285569573,Maintenance Overload,0.9346983590498064,1.0,0,9,Immediate Capacity Augmentation
+bihar,munger,0.0,Maintenance-Dominant (Low Volume),0.9245913691874051,0.0,1,7,Lifecycle Transition Monitoring
+bihar,muzaffarpur,0.4706377126187519,Maintenance Overload,0.9205892465698966,1.0,1,9,Immediate Capacity Augmentation
+bihar,nalanda,0.23113973024585543,Maintenance Overload,0.9167877093292921,0.5,0,6,Preventive Resource Allocation
+bihar,nawada,0.03747574718275355,Maintenance Overload,0.8595038633323714,0.2,0,5,Lifecycle Transition Monitoring
+bihar,pashchim champaran,0.0,Maintenance-Dominant (Low Volume),0.3743,0.0,1,5,Expansion / Outreach Focus
+bihar,patna,0.5266665750056281,Maintenance Overload,0.9463086810109842,1.0,1,9,Immediate Capacity Augmentation
+bihar,purbi champaran,0.0,Maintenance-Dominant (Low Volume),0.5150151287286426,0.0,1,7,Expansion / Outreach Focus
+bihar,purnia,0.764309149081341,Maintenance Overload,0.9368818676278903,1.0,1,7,Immediate Capacity Augmentation
+bihar,rohtas,0.6883013401311139,Maintenance Overload,0.9446324578059625,1.0,0,4,Immediate Capacity Augmentation
+bihar,saharsa,0.022205521897979003,Maintenance Overload,0.9178376080774644,0.16666666666666666,0,7,Lifecycle Transition Monitoring
+bihar,samastipur,0.03778532501382197,Maintenance Overload,0.925909184281989,0.2,0,5,Lifecycle Transition Monitoring
+bihar,saran,0.022218221319376976,Maintenance Overload,0.9119517113424233,0.16666666666666666,0,7,Lifecycle Transition Monitoring
+bihar,sheikhpura,0.0,Maintenance-Dominant (Low Volume),0.9210158936516378,0.0,0,4,Lifecycle Transition Monitoring
+bihar,sheohar,0.0,Access Deficit,0.9112298404273187,0.0,0,4,Lifecycle Transition Monitoring
+bihar,sitamarhi,0.29383749914006063,Maintenance Overload,0.8702056997449945,1.0,1,9,Immediate Capacity Augmentation
+bihar,siwan,0.02269067114207734,Maintenance Overload,0.9305030161115516,0.16666666666666666,1,7,Lifecycle Transition Monitoring
+bihar,supaul,0.5347650387742127,Maintenance Overload,0.9148538758399556,1.0,0,4,Immediate Capacity Augmentation
+bihar,vaishali,0.4641603880419708,Maintenance Overload,0.9178938058742728,1.0,0,5,Immediate Capacity Augmentation
+chandigarh,chandigarh,0.5629988691592709,Maintenance Overload,0.9505879636952101,1.0,1,5,Immediate Capacity Augmentation
+chhattisgarh,balod,0.7071905943098802,Maintenance Overload,0.9694123613828525,1.0,1,4,Immediate Capacity Augmentation
+chhattisgarh,bastar,0.0,Expansion,0.9341242909138647,0.0,0,4,Lifecycle Transition Monitoring
+chhattisgarh,bemetara,0.20276541485498592,Maintenance Overload,0.9602505664491889,0.5,1,4,Preventive Resource Allocation
+chhattisgarh,bilaspur,0.5607904092843308,Maintenance Overload,0.9516416878269874,1.0,1,5,Immediate Capacity Augmentation
+chhattisgarh,dakshin bastar dantewada,0.0,Access Deficit,0.9298810631839703,0.0,1,4,Lifecycle Transition Monitoring
+chhattisgarh,dhamtari,0.20374484164300485,Maintenance Overload,0.9666003355812022,0.5,1,4,Preventive Resource Allocation
+chhattisgarh,durg,0.7215966358145662,Maintenance Overload,0.9750440645622546,1.0,1,6,Immediate Capacity Augmentation
+chhattisgarh,gariyaband,0.2039261739052084,Maintenance Overload,0.9640913422387644,0.5,2,4,Preventive Resource Allocation
+chhattisgarh,gaurela pendra marwahi,0.0,Maintenance-Dominant (Low Volume),0.7671429471395915,0.0,3,6,Lifecycle Transition Monitoring
+chhattisgarh,janjgir champa,0.46623898375947154,Maintenance Overload,0.9620316063516875,0.75,2,4,Preventive Resource Allocation
+chhattisgarh,jashpur,0.20315957925656514,Maintenance Overload,0.9608525536021539,0.5,2,4,Preventive Resource Allocation
+chhattisgarh,kabeerdham,0.0,Maintenance-Dominant (Low Volume),0.9603999859761566,0.0,1,4,Lifecycle Transition Monitoring
+chhattisgarh,khairagarh chhuikhadan gandai,0.0,Maintenance-Dominant (Low Volume),0.9433329021174005,0.0,1,4,Lifecycle Transition Monitoring
+chhattisgarh,kondagaon,0.06054463847538034,Maintenance Overload,0.9325308488314353,0.25,1,4,Lifecycle Transition Monitoring
+chhattisgarh,korba,0.06109305122327032,Maintenance Overload,0.951170738054355,0.25,1,4,Lifecycle Transition Monitoring
+chhattisgarh,mahasamund,0.2029845998557911,Maintenance Overload,0.9485190945530733,0.5,1,4,Preventive Resource Allocation
+chhattisgarh,mohla manpur ambagarh chouki,0.0,Maintenance-Dominant (Low Volume),0.9753203075236151,0.0,1,4,Lifecycle Transition Monitoring
+chhattisgarh,mungeli,0.061589823084362026,Maintenance Overload,0.950106373683627,0.25,1,4,Lifecycle Transition Monitoring
+chhattisgarh,narayanpur,0.0,Maintenance-Dominant (Low Volume),0.9342700269710023,0.0,1,4,Lifecycle Transition Monitoring
+chhattisgarh,raigarh,0.5311201389165958,Maintenance Overload,0.9697778930827095,0.8,3,5,Immediate Capacity Augmentation
+chhattisgarh,raipur,0.6545870648488111,Maintenance Overload,0.9583924472977694,1.0,1,6,Immediate Capacity Augmentation
+chhattisgarh,rajnandgaon,0.20293439375479871,Maintenance Overload,0.961101824838596,0.5,1,4,Preventive Resource Allocation
+chhattisgarh,sakti,0.0,Maintenance-Dominant (Low Volume),0.9466346849634064,0.0,1,4,Lifecycle Transition Monitoring
+chhattisgarh,sarangarh bilaigarh,0.0,Maintenance-Dominant (Low Volume),0.9770786924439339,0.0,0,4,Lifecycle Transition Monitoring
+chhattisgarh,sukma,0.0,Maintenance-Dominant (Low Volume),0.9294623286929733,0.0,0,7,Lifecycle Transition Monitoring
+chhattisgarh,surajpur,0.06100200036370249,Maintenance Overload,0.9541411439514337,0.25,1,4,Lifecycle Transition Monitoring
+chhattisgarh,surguja,0.20345163924750198,Maintenance Overload,0.960259548242273,0.5,1,4,Preventive Resource Allocation
+chhattisgarh,uttar bastar kanker,0.0,Maintenance-Dominant (Low Volume),0.9608791243559074,0.0,0,4,Lifecycle Transition Monitoring
+delhi,new delhi,0.0,Maintenance-Dominant (Low Volume),0.8079444907571478,0.0,2,6,Lifecycle Transition Monitoring
+delhi,shahdara,0.39687921193596815,Maintenance Overload,0.9405490156246296,1.0,2,7,Immediate Capacity Augmentation
+goa,north goa,0.12647421229094744,Maintenance Overload,0.9628499861354951,0.4,2,5,Lifecycle Transition Monitoring
+goa,south goa,0.20287927616280438,Maintenance Overload,0.9581562192951522,0.5,2,4,Preventive Resource Allocation
+gujarat,ahmedabad,0.8141109574280698,Maintenance Overload,0.954225243037494,1.0,1,8,Immediate Capacity Augmentation
+gujarat,amreli,0.24992217296004812,Maintenance Overload,0.9327655688059008,0.5,0,6,Preventive Resource Allocation
+gujarat,anand,0.7689639114033403,Maintenance Overload,0.9445459115094057,1.0,2,8,Immediate Capacity Augmentation
+gujarat,arvalli,0.0,Maintenance-Dominant (Low Volume),0.9068192772797095,0.0,0,6,Lifecycle Transition Monitoring
+gujarat,banas kantha,0.25986667380042155,Maintenance Overload,0.8750413333055742,1.0,1,9,Immediate Capacity Augmentation
+gujarat,bharuch,0.31111389464040484,Maintenance Overload,0.9424634369759551,0.5,1,6,Preventive Resource Allocation
+gujarat,bhavnagar,0.7152015829058139,Maintenance Overload,0.9312210699942653,1.0,2,7,Immediate Capacity Augmentation
+gujarat,botad,0.0,Maintenance-Dominant (Low Volume),0.8594259109649881,0.0,1,7,Lifecycle Transition Monitoring
+gujarat,chhotaudepur,0.0,Maintenance-Dominant (Low Volume),0.9055445955211078,0.0,2,8,Lifecycle Transition Monitoring
+gujarat,dahod,0.26708355784250526,Maintenance Overload,0.8801046558713009,1.0,1,9,Immediate Capacity Augmentation
+gujarat,devbhumi dwarka,0.0,Maintenance-Dominant (Low Volume),0.8957584665827235,0.0,1,7,Lifecycle Transition Monitoring
+gujarat,gandhinagar,0.7697188469936203,Maintenance Overload,0.946830534103017,1.0,2,8,Immediate Capacity Augmentation
+gujarat,gir somnath,0.0,Maintenance-Dominant (Low Volume),0.8592151235095186,0.0,2,7,Lifecycle Transition Monitoring
+gujarat,jamnagar,0.38496796316974086,Maintenance Overload,0.9330968579611892,0.6666666666666666,1,7,Preventive Resource Allocation
+gujarat,junagadh,0.03833326979528039,Maintenance Overload,0.9243861570142068,0.2,1,5,Lifecycle Transition Monitoring
+gujarat,kachchh,0.7945245336788332,Maintenance Overload,0.94718781074218,1.0,3,9,Immediate Capacity Augmentation
+gujarat,kheda,0.721289855282647,Maintenance Overload,0.9365874940649068,1.0,2,7,Immediate Capacity Augmentation
+gujarat,mahesana,0.3892880277540324,Maintenance Overload,0.9389757635054282,0.6666666666666666,2,7,Preventive Resource Allocation
+gujarat,mahisagar,0.0,Maintenance-Dominant (Low Volume),0.9152541279190911,0.0,1,7,Lifecycle Transition Monitoring
+gujarat,morbi,0.0,Maintenance-Dominant (Low Volume),0.8727413567416106,0.0,1,9,Lifecycle Transition Monitoring
+gujarat,narmada,0.0,Maintenance-Dominant (Low Volume),0.9282499834954032,0.0,1,4,Lifecycle Transition Monitoring
+gujarat,navsari,0.0,Maintenance-Dominant (Low Volume),0.952180372199526,0.0,1,7,Lifecycle Transition Monitoring
+gujarat,panch mahals,0.0,Access Deficit,0.5775743863979158,0.0,0,3,Expansion / Outreach Focus
+gujarat,patan,0.27387901531371206,Maintenance Overload,0.9221135327996556,1.0,2,9,Immediate Capacity Augmentation
+gujarat,porbandar,0.0,Maintenance-Dominant (Low Volume),0.926302962452185,0.0,1,7,Lifecycle Transition Monitoring
+gujarat,rajkot,0.6478397240797138,Maintenance Overload,0.9337015812576897,1.0,3,8,Immediate Capacity Augmentation
+gujarat,sabar kantha,0.0,Maintenance-Dominant (Low Volume),0.7070839245066735,0.0,0,5,Lifecycle Transition Monitoring
+gujarat,surat,0.840769585835904,Maintenance Overload,0.9454025116177861,1.0,2,7,Immediate Capacity Augmentation
+gujarat,surendranagar,0.0,Maintenance-Dominant (Low Volume),0.6842281458935783,0.0,1,4,Lifecycle Transition Monitoring
+gujarat,tapi,0.0,Maintenance-Dominant (Low Volume),0.9211653323542398,0.0,1,5,Lifecycle Transition Monitoring
+gujarat,vadodara,0.8355242063647711,Maintenance Overload,0.9556899439678561,1.0,2,9,Immediate Capacity Augmentation
+gujarat,valsad,0.38394149481916345,Maintenance Overload,0.924076207581595,0.6666666666666666,1,7,Preventive Resource Allocation
+haryana,ambala,0.038539673986258925,Maintenance Overload,0.938662760145547,0.2,1,5,Lifecycle Transition Monitoring
+haryana,bhiwani,0.19803329108721784,Maintenance Overload,0.9339237590285291,0.5,1,4,Preventive Resource Allocation
+haryana,charkhi dadri,0.0,Maintenance-Dominant (Low Volume),0.917226341691036,0.0,1,4,Lifecycle Transition Monitoring
+haryana,faridabad,0.6968510261073911,Maintenance Overload,0.9427502951423136,1.0,1,9,Immediate Capacity Augmentation
+haryana,fatehabad,0.060161594304062545,Maintenance Overload,0.9378040882674594,0.25,1,4,Lifecycle Transition Monitoring
+haryana,gurugram,0.0,Access Deficit,0.0,0.0,0,3,Expansion / Outreach Focus
+haryana,hisar,0.5562392971249975,Maintenance Overload,0.940542007923835,1.0,1,5,Immediate Capacity Augmentation
+haryana,jhajjar,0.06017307992507025,Maintenance Overload,0.9281620289864759,0.25,1,4,Lifecycle Transition Monitoring
+haryana,jind,0.06035697811490954,Maintenance Overload,0.9276340853909404,0.25,1,4,Lifecycle Transition Monitoring
+haryana,kaithal,0.47281917256428646,Maintenance Overload,0.9458634179305241,1.0,1,5,Immediate Capacity Augmentation
+haryana,karnal,0.19753772916021634,Maintenance Overload,0.9259863826940897,0.5,0,4,Preventive Resource Allocation
+haryana,kurukshetra,0.03875133567394291,Maintenance Overload,0.9486040433633847,0.2,1,5,Lifecycle Transition Monitoring
+haryana,mahendragarh,0.05966771671474116,Maintenance Overload,0.9206883783816705,0.25,1,4,Lifecycle Transition Monitoring
+haryana,nuh,0.0,Access Deficit,0.0,0.0,0,1,Insufficient Signal
+haryana,palwal,0.059335275423728816,Maintenance Overload,0.9151464587644689,0.25,1,4,Lifecycle Transition Monitoring
+haryana,panchkula,0.0,Maintenance-Dominant (Low Volume),0.9464842186954736,0.0,1,4,Lifecycle Transition Monitoring
+haryana,panipat,0.2526681622169044,Maintenance Overload,0.9293416150221038,0.5,1,6,Preventive Resource Allocation
+haryana,rewari,0.06037241915192777,Maintenance Overload,0.9372259643571935,0.25,1,4,Lifecycle Transition Monitoring
+haryana,rohtak,0.03847085328076598,Maintenance Overload,0.9316826234146763,0.2,1,5,Lifecycle Transition Monitoring
+haryana,sirsa,0.945129831350965,Maintenance Overload,0.945129831350965,1.0,1,4,Immediate Capacity Augmentation
+haryana,sonipat,0.4695458159620552,Maintenance Overload,0.9354206528545037,1.0,1,5,Immediate Capacity Augmentation
+himachal pradesh,bilaspur,0.0,Maintenance-Dominant (Low Volume),0.9344501727205063,0.0,1,4,Lifecycle Transition Monitoring
+himachal pradesh,chamba,0.6903530147579255,Maintenance Overload,0.9441766681348551,1.0,1,4,Immediate Capacity Augmentation
+himachal pradesh,hamirpur,0.0,Maintenance-Dominant (Low Volume),0.9321443146626353,0.0,1,4,Lifecycle Transition Monitoring
+himachal pradesh,kangra,0.19957485277898535,Maintenance Overload,0.9408453229735381,0.5,1,4,Preventive Resource Allocation
+himachal pradesh,kinnaur,0.0,Maintenance-Dominant (Low Volume),0.9483612898010995,0.0,1,4,Lifecycle Transition Monitoring
+himachal pradesh,kullu,0.0,Maintenance-Dominant (Low Volume),0.9400562345765866,0.0,1,5,Lifecycle Transition Monitoring
+himachal pradesh,mandi,0.19755737097193315,Maintenance Overload,0.9379282760070904,0.5,1,4,Preventive Resource Allocation
+himachal pradesh,shimla,0.6906610436410221,Maintenance Overload,0.9464264785889436,1.0,1,4,Immediate Capacity Augmentation
+himachal pradesh,sirmaur,0.05986723487952795,Maintenance Overload,0.9223118109178239,0.25,1,4,Lifecycle Transition Monitoring
+himachal pradesh,solan,0.19963857576024294,Maintenance Overload,0.9447965245684768,0.5,1,4,Preventive Resource Allocation
+himachal pradesh,una,0.5514753889377269,Maintenance Overload,0.9441141669820056,1.0,1,4,Immediate Capacity Augmentation
+jammu and kashmir,anantnag,0.06027956298200514,Maintenance Overload,0.9053822408993537,0.25,1,4,Lifecycle Transition Monitoring
+jammu and kashmir,baramulla,0.6973262377923578,Maintenance Overload,0.9322117338251964,1.0,0,5,Immediate Capacity Augmentation
+jammu and kashmir,budgam,0.0,Maintenance-Dominant (Low Volume),0.9367605894827445,0.0,1,4,Lifecycle Transition Monitoring
+jammu and kashmir,doda,0.0,Expansion,0.8546344424417935,0.0,0,5,Lifecycle Transition Monitoring
+jammu and kashmir,ganderbal,0.0,Maintenance-Dominant (Low Volume),0.9083228135458706,0.0,1,4,Lifecycle Transition Monitoring
+jammu and kashmir,jammu,0.7077747072811255,Maintenance Overload,0.945775620856808,1.0,0,5,Immediate Capacity Augmentation
+jammu and kashmir,kathua,0.05706469340532202,Maintenance Overload,0.9030725218582611,0.25,0,4,Lifecycle Transition Monitoring
+jammu and kashmir,kishtwar,0.0,Maintenance-Dominant (Low Volume),0.87008058068987,0.0,0,4,Lifecycle Transition Monitoring
+jammu and kashmir,kulgam,0.0,Maintenance-Dominant (Low Volume),0.9075304483985092,0.0,1,4,Lifecycle Transition Monitoring
+jammu and kashmir,kupwara,0.059868525579917384,Maintenance Overload,0.9145806153063007,0.25,1,4,Lifecycle Transition Monitoring
+jammu and kashmir,pulwama,0.19960335055002382,Maintenance Overload,0.9184623326890917,0.5,0,4,Preventive Resource Allocation
+jammu and kashmir,rajouri,0.44977011869449246,Maintenance Overload,0.9266594163177149,0.75,1,4,Preventive Resource Allocation
+jammu and kashmir,ramban,0.19475269041232252,Maintenance Overload,0.9006573837063921,0.5,0,4,Preventive Resource Allocation
+jammu and kashmir,reasi,0.0,Maintenance-Dominant (Low Volume),0.876637330503699,0.0,0,4,Lifecycle Transition Monitoring
+jammu and kashmir,samba,0.0,Maintenance-Dominant (Low Volume),0.928318774737044,0.0,0,4,Lifecycle Transition Monitoring
+jammu and kashmir,shopian,0.0,Access Deficit,0.0,0.0,0,1,Insufficient Signal
+jammu and kashmir,srinagar,0.4603332064558667,Maintenance Overload,0.9429324879844556,0.75,2,4,Preventive Resource Allocation
+jammu and kashmir,udhampur,0.05721644278355722,Maintenance Overload,0.8969599743609156,0.25,0,4,Lifecycle Transition Monitoring
+jharkhand,bokaro,0.19670871040316915,Maintenance Overload,0.925872771386295,0.5,1,4,Preventive Resource Allocation
+jharkhand,chatra,0.02625532857221945,Maintenance Overload,0.9159551323417224,0.16666666666666666,1,6,Lifecycle Transition Monitoring
+jharkhand,deoghar,0.40867937255366793,Maintenance Overload,0.9071008929989999,1.0,0,6,Immediate Capacity Augmentation
+jharkhand,dhanbad,0.45578635789129196,Maintenance Overload,0.9124865421498859,1.0,1,5,Immediate Capacity Augmentation
+jharkhand,dumka,0.35979609139806,Maintenance Overload,0.9418323695288809,1.0,1,7,Immediate Capacity Augmentation
+jharkhand,east singhbum,0.41072858642526205,Maintenance Overload,0.9236115491829923,1.0,0,6,Immediate Capacity Augmentation
+jharkhand,garhwa,0.059352209352209355,Maintenance Overload,0.9072254692556688,0.25,1,4,Lifecycle Transition Monitoring
+jharkhand,giridih,0.0370978264183154,Maintenance Overload,0.8747171258248818,0.2,0,5,Lifecycle Transition Monitoring
+jharkhand,godda,0.5561348770094211,Maintenance Overload,0.9370694954502193,1.0,0,5,Immediate Capacity Augmentation
+jharkhand,gumla,0.026746673512172164,Maintenance Overload,0.9261941964824536,0.16666666666666666,1,6,Lifecycle Transition Monitoring
+jharkhand,hazaribagh,0.0383176605959608,Maintenance Overload,0.9231287044291875,0.2,1,5,Lifecycle Transition Monitoring
+jharkhand,jamtara,0.0,Maintenance-Dominant (Low Volume),0.8801065847807998,0.0,1,4,Lifecycle Transition Monitoring
+jharkhand,khunti,0.0,Maintenance-Dominant (Low Volume),0.9382354726320975,0.0,1,6,Lifecycle Transition Monitoring
+jharkhand,koderma,0.0,Maintenance-Dominant (Low Volume),0.8668537569688028,0.0,1,4,Lifecycle Transition Monitoring
+jharkhand,latehar,0.0,Maintenance-Dominant (Low Volume),0.9373730468875323,0.0,1,4,Lifecycle Transition Monitoring
+jharkhand,lohardaga,0.0,Access Deficit,0.9156947821719298,0.0,0,6,Lifecycle Transition Monitoring
+jharkhand,pakur,0.0,Maintenance-Dominant (Low Volume),0.8699529505024701,0.0,2,7,Lifecycle Transition Monitoring
+jharkhand,palamu,0.059655568659469596,Maintenance Overload,0.9145363323405834,0.25,1,4,Lifecycle Transition Monitoring
+jharkhand,ramgarh,0.0,Maintenance-Dominant (Low Volume),0.9102956080919001,0.0,1,4,Lifecycle Transition Monitoring
+jharkhand,ranchi,0.7131836901755139,Maintenance Overload,0.9260024315334846,1.0,1,7,Immediate Capacity Augmentation
+jharkhand,sahebganj,0.05908100077751861,Maintenance Overload,0.9100466213240497,0.25,1,4,Lifecycle Transition Monitoring
+jharkhand,saraikela kharsawan,0.1953085239363681,Maintenance Overload,0.9221539078374204,0.5,0,4,Preventive Resource Allocation
+jharkhand,simdega,0.0,Maintenance-Dominant (Low Volume),0.9411401258042804,0.0,1,4,Lifecycle Transition Monitoring
+jharkhand,west singhbhum,0.704817973865182,Maintenance Overload,0.9330668945181548,1.0,1,5,Immediate Capacity Augmentation
+karnataka,bagalkote,0.056719566572373786,Maintenance Overload,0.8876550217281577,0.25,0,4,Lifecycle Transition Monitoring
+karnataka,ballari,0.442219349046526,Maintenance Overload,0.9058055847983704,0.75,0,4,Preventive Resource Allocation
+karnataka,belagavi,0.05930934267126453,Maintenance Overload,0.9034492526620607,0.25,1,4,Lifecycle Transition Monitoring
+karnataka,bengaluru rural,0.0,Access Deficit,0.0,0.0,0,2,Insufficient Signal
+karnataka,bengaluru south,0.0,Maintenance-Dominant (Low Volume),0.9426812521651865,0.0,1,3,Lifecycle Transition Monitoring
+karnataka,bengaluru urban,0.0,Access Deficit,0.0,0.0,0,3,Expansion / Outreach Focus
+karnataka,bidar,0.5547819971088619,Maintenance Overload,0.9349944092579966,1.0,1,5,Immediate Capacity Augmentation
+karnataka,chamarajanagar,0.0,Maintenance-Dominant (Low Volume),0.9004894445606988,0.0,1,4,Lifecycle Transition Monitoring
+karnataka,chikkaballapura,0.05927546602084251,Maintenance Overload,0.9114926166588424,0.25,1,4,Lifecycle Transition Monitoring
+karnataka,chikkamagaluru,0.0,Maintenance-Dominant (Low Volume),0.9039449685105634,0.0,1,4,Lifecycle Transition Monitoring
+karnataka,chitradurga,0.057997772885521194,Maintenance Overload,0.9131757383754245,0.25,0,4,Lifecycle Transition Monitoring
+karnataka,dakshina kannada,0.19310632058325633,Maintenance Overload,0.9080590642116708,0.5,0,4,Preventive Resource Allocation
+karnataka,davanagere,0.19045415065438936,Maintenance Overload,0.9134063908347423,0.5,0,4,Preventive Resource Allocation
+karnataka,dharwad,0.059546019900497515,Maintenance Overload,0.9094395631140901,0.25,1,4,Lifecycle Transition Monitoring
+karnataka,gadag,0.0,Maintenance-Dominant (Low Volume),0.8701457918400552,0.0,1,4,Lifecycle Transition Monitoring
+karnataka,hassan,0.0598654751794951,Maintenance Overload,0.9276257525563398,0.25,1,4,Lifecycle Transition Monitoring
+karnataka,haveri,0.058550834833343675,Maintenance Overload,0.9079668675293712,0.25,0,4,Lifecycle Transition Monitoring
+karnataka,kalaburagi,0.46168582699729643,Maintenance Overload,0.9189178133911129,1.0,1,5,Immediate Capacity Augmentation
+karnataka,kodagu,0.0,Maintenance-Dominant (Low Volume),0.9206931069507639,0.0,0,4,Lifecycle Transition Monitoring
+karnataka,kolar,0.05976418887867647,Maintenance Overload,0.9128164634620264,0.25,1,4,Lifecycle Transition Monitoring
+karnataka,koppal,0.0576250715148433,Maintenance Overload,0.8863570515250369,0.25,0,4,Lifecycle Transition Monitoring
+karnataka,mandya,0.19526927278748527,Maintenance Overload,0.9250673803858416,0.5,0,4,Preventive Resource Allocation
+karnataka,mysuru,0.7920075289923051,Maintenance Overload,0.9371235578845444,1.0,1,6,Immediate Capacity Augmentation
+karnataka,raichur,0.4559669593957443,Maintenance Overload,0.9009906108236988,1.0,0,5,Immediate Capacity Augmentation
+karnataka,shivamogga,0.19311902891133712,Maintenance Overload,0.9143720400630359,0.5,0,4,Preventive Resource Allocation
+karnataka,tumakuru,0.4471773619774361,Maintenance Overload,0.924412248157173,0.75,0,4,Preventive Resource Allocation
+karnataka,udupi,0.0,Maintenance-Dominant (Low Volume),0.8974402057178665,0.0,0,4,Lifecycle Transition Monitoring
+karnataka,uttara kannada,0.059384822631342614,Maintenance Overload,0.9079562108075728,0.25,1,4,Lifecycle Transition Monitoring
+karnataka,vijayanagara,0.0,Maintenance-Dominant (Low Volume),0.8601921620653862,0.0,0,4,Lifecycle Transition Monitoring
+karnataka,vijayapura,0.45765336945780294,Maintenance Overload,0.9080317320511441,1.0,1,5,Immediate Capacity Augmentation
+karnataka,yadgir,0.03708927596042969,Maintenance Overload,0.882832448137777,0.2,0,5,Lifecycle Transition Monitoring
+kerala,alappuzha,0.06076228498526242,Maintenance Overload,0.9430336269671483,0.25,1,4,Lifecycle Transition Monitoring
+kerala,ernakulam,0.08534546456324389,Maintenance Overload,0.9586311100470728,0.3333333333333333,1,6,Lifecycle Transition Monitoring
+kerala,idukki,0.0,Maintenance-Dominant (Low Volume),0.9425430448160628,0.0,1,4,Lifecycle Transition Monitoring
+kerala,kannur,0.038651998858700826,Maintenance Overload,0.9502627884395473,0.2,1,5,Lifecycle Transition Monitoring
+kerala,kasaragod,0.0,Maintenance-Dominant (Low Volume),0.9235227096113083,0.0,1,4,Lifecycle Transition Monitoring
+kerala,kollam,0.03885805422647528,Maintenance Overload,0.9538193844307147,0.2,1,5,Lifecycle Transition Monitoring
+kerala,kottayam,0.0,Maintenance-Dominant (Low Volume),0.9415755588200906,0.0,1,4,Lifecycle Transition Monitoring
+kerala,kozhikode,0.45773245023592035,Maintenance Overload,0.9481361865883237,0.75,1,4,Preventive Resource Allocation
+kerala,malappuram,0.47395751837096195,Maintenance Overload,0.9422627116932867,1.0,1,5,Immediate Capacity Augmentation
+kerala,palakkad,0.059619149314824704,Maintenance Overload,0.9308094808667877,0.25,1,4,Lifecycle Transition Monitoring
+kerala,pathanamthitta,0.0,Maintenance-Dominant (Low Volume),0.9518865451318688,0.0,1,4,Lifecycle Transition Monitoring
+kerala,thiruvananthapuram,0.6546161452435493,Maintenance Overload,0.9569833036771418,1.0,1,6,Immediate Capacity Augmentation
+kerala,thrissur,0.2781936841897462,Maintenance Overload,0.9473628330254724,0.5,1,5,Preventive Resource Allocation
+kerala,wayanad,0.0,Maintenance-Dominant (Low Volume),0.9449642221072363,0.0,1,4,Lifecycle Transition Monitoring
+ladakh,kargil,0.4906476887558163,Maintenance Overload,0.8403452554661847,1.0,0,4,Immediate Capacity Augmentation
+madhya pradesh,agar malwa,0.0,Access Deficit,0.7982066514806904,0.0,0,4,Lifecycle Transition Monitoring
+madhya pradesh,alirajpur,0.0,Maintenance-Dominant (Low Volume),0.9050159843398639,0.0,1,8,Lifecycle Transition Monitoring
+madhya pradesh,anuppur,0.0,Maintenance-Dominant (Low Volume),0.8919322993706258,0.0,1,4,Lifecycle Transition Monitoring
+madhya pradesh,ashoknagar,0.5822940596606615,Maintenance-Dominant (Low Volume),0.9177121983822866,1.0,1,8,Immediate Capacity Augmentation
+madhya pradesh,balaghat,0.463575379149582,Maintenance Overload,0.9159731732818186,1.0,1,5,Immediate Capacity Augmentation
+madhya pradesh,barwani,0.6217442076442041,Maintenance Overload,0.894327024814924,1.0,0,8,Immediate Capacity Augmentation
+madhya pradesh,betul,0.8389797825309486,Maintenance Overload,0.9323740718454622,1.0,1,6,Immediate Capacity Augmentation
+madhya pradesh,bhind,0.3840401128374311,Maintenance Overload,0.9080685793690306,1.0,1,9,Immediate Capacity Augmentation
+madhya pradesh,bhopal,0.7646510369466586,Maintenance Overload,0.9347006051343357,1.0,1,7,Immediate Capacity Augmentation
+madhya pradesh,burhanpur,0.14211439071874227,Maintenance-Dominant (Low Volume),0.8951507265702181,0.3333333333333333,0,8,Lifecycle Transition Monitoring
+madhya pradesh,chhatarpur,0.7433154423025239,Maintenance Overload,0.9106323792904802,1.0,1,8,Immediate Capacity Augmentation
+madhya pradesh,chhindwara,0.05889267307634347,Maintenance Overload,0.88329052463065,0.25,1,4,Lifecycle Transition Monitoring
+madhya pradesh,damoh,0.05870982830728593,Maintenance Overload,0.8932245549354563,0.25,1,4,Lifecycle Transition Monitoring
+madhya pradesh,datia,0.0,Maintenance-Dominant (Low Volume),0.8978464209038023,0.0,1,6,Lifecycle Transition Monitoring
+madhya pradesh,dewas,0.7061775283086987,Maintenance Overload,0.9111736372351403,1.0,1,7,Immediate Capacity Augmentation
+madhya pradesh,dhar,0.7082898436890224,Maintenance Overload,0.9162697340463554,1.0,1,7,Immediate Capacity Augmentation
+madhya pradesh,dindori,0.0,Maintenance-Dominant (Low Volume),0.9034857383770123,0.0,0,4,Lifecycle Transition Monitoring
+madhya pradesh,guna,0.6207836699196024,Maintenance Overload,0.9020417690552627,1.0,0,6,Immediate Capacity Augmentation
+madhya pradesh,gwalior,0.6810899438474283,Maintenance Overload,0.9142391358781947,1.0,2,9,Immediate Capacity Augmentation
+madhya pradesh,harda,0.0,Maintenance-Dominant (Low Volume),0.8749142036922581,0.0,0,4,Lifecycle Transition Monitoring
+madhya pradesh,indore,0.7994177263871367,Maintenance Overload,0.9346578132415324,1.0,3,8,Immediate Capacity Augmentation
+madhya pradesh,jabalpur,0.6375225836111912,Maintenance Overload,0.9259869610442494,1.0,0,6,Immediate Capacity Augmentation
+madhya pradesh,jhabua,0.019067817092034027,Maintenance Overload,0.8914642115626566,0.16666666666666666,0,8,Lifecycle Transition Monitoring
+madhya pradesh,katni,0.6065359569176917,Maintenance Overload,0.9194356261727132,1.0,1,8,Immediate Capacity Augmentation
+madhya pradesh,maihar,0.0,Maintenance-Dominant (Low Volume),0.8972991946756438,0.0,0,4,Lifecycle Transition Monitoring
+madhya pradesh,mandla,0.0,Maintenance-Dominant (Low Volume),0.8723957630668707,0.0,0,4,Lifecycle Transition Monitoring
+madhya pradesh,mandsaur,0.057034606898153525,Maintenance Overload,0.8379642740547725,0.25,1,4,Lifecycle Transition Monitoring
+madhya pradesh,mauganj,0.0,Maintenance-Dominant (Low Volume),0.8941484500842523,0.0,1,4,Lifecycle Transition Monitoring
+madhya pradesh,morena,0.6266501870177204,Maintenance Overload,0.8963658393353877,1.0,1,8,Immediate Capacity Augmentation
+madhya pradesh,narmadapuram,0.0,Maintenance-Dominant (Low Volume),0.8728288250254649,0.0,1,4,Lifecycle Transition Monitoring
+madhya pradesh,narsimhapur,0.0,Maintenance-Dominant (Low Volume),0.8723930075204585,0.0,0,4,Lifecycle Transition Monitoring
+madhya pradesh,neemuch,0.0,Maintenance-Dominant (Low Volume),0.857155085628253,0.0,1,4,Lifecycle Transition Monitoring
+madhya pradesh,niwari,0.0,Maintenance-Dominant (Low Volume),0.9197211763226257,0.0,1,3,Lifecycle Transition Monitoring
+madhya pradesh,pandhurna,0.0,Maintenance-Dominant (Low Volume),0.8945090746195717,0.0,1,3,Lifecycle Transition Monitoring
+madhya pradesh,panna,0.6792461442963013,Maintenance-Dominant (Low Volume),0.9012588958798171,1.0,0,7,Immediate Capacity Augmentation
+madhya pradesh,raisen,0.4575943808564812,Maintenance Overload,0.9053619394504991,1.0,0,5,Immediate Capacity Augmentation
+madhya pradesh,rajgarh,0.0,Expansion,0.8817304843024562,0.0,0,4,Lifecycle Transition Monitoring
+madhya pradesh,ratlam,0.06051177797958117,Maintenance Overload,0.8835062798973792,0.25,1,4,Lifecycle Transition Monitoring
+madhya pradesh,rewa,0.6601509751296443,Maintenance Overload,0.9044268230405803,1.0,0,4,Immediate Capacity Augmentation
+madhya pradesh,sagar,0.7170698390640192,Maintenance Overload,0.9250935948004626,1.0,1,7,Immediate Capacity Augmentation
+madhya pradesh,satna,0.633414872249673,Maintenance Overload,0.9205416347509648,1.0,1,6,Immediate Capacity Augmentation
+madhya pradesh,sehore,0.45319870949130275,Maintenance Overload,0.9064317827634755,1.0,0,5,Immediate Capacity Augmentation
+madhya pradesh,seoni,0.05767129754518478,Maintenance Overload,0.8902470501093526,0.25,0,4,Lifecycle Transition Monitoring
+madhya pradesh,shahdol,0.05782785012565684,Maintenance Overload,0.901857408719073,0.25,0,4,Lifecycle Transition Monitoring
+madhya pradesh,shajapur,0.05670635360647558,Maintenance Overload,0.8701645366436342,0.25,0,4,Lifecycle Transition Monitoring
+madhya pradesh,sheopur,0.20806894849996857,Access Deficit,0.8975883367757262,0.5,0,7,Preventive Resource Allocation
+madhya pradesh,shivpuri,0.38035464637361965,Maintenance Overload,0.9166306755380939,0.6666666666666666,1,7,Preventive Resource Allocation
+madhya pradesh,sidhi,0.521672218799764,Maintenance Overload,0.8905234757673727,1.0,0,4,Immediate Capacity Augmentation
+madhya pradesh,singrauli,0.0,Maintenance-Dominant (Low Volume),0.8843107190484245,0.0,0,4,Lifecycle Transition Monitoring
+madhya pradesh,tikamgarh,0.05795519610649871,Maintenance Overload,0.8912470024503119,0.25,0,4,Lifecycle Transition Monitoring
+madhya pradesh,ujjain,0.057507828164913344,Maintenance Overload,0.8619795766730609,0.25,0,4,Lifecycle Transition Monitoring
+madhya pradesh,umaria,0.0,Access Deficit,0.834854558865278,0.0,0,4,Lifecycle Transition Monitoring
+madhya pradesh,vidisha,0.7557005932760514,Maintenance Overload,0.9247482735706288,1.0,1,7,Immediate Capacity Augmentation
+maharashtra,akola,0.08801523048827124,Access Deficit,0.9679568823652088,0.25,1,5,Lifecycle Transition Monitoring
+maharashtra,amravati,0.8241506424658896,Maintenance Overload,0.9776146413169474,1.0,1,6,Immediate Capacity Augmentation
+maharashtra,beed,0.12263778676932523,Maintenance Overload,0.9728786519824955,0.5,1,8,Preventive Resource Allocation
+maharashtra,bhandara,0.0,Access Deficit,0.9751665409814387,0.0,1,4,Lifecycle Transition Monitoring
+maharashtra,buldhana,0.18785570372764362,Maintenance Overload,0.9716934572307108,0.5,1,6,Preventive Resource Allocation
+maharashtra,chandrapur,0.14543877105453454,Maintenance Overload,0.9813039010051743,0.5,1,7,Preventive Resource Allocation
+maharashtra,chhatrapati sambhajinagar,0.0,Access Deficit,0.9241799203577818,0.0,2,4,Lifecycle Transition Monitoring
+maharashtra,dharashiv,0.0,Maintenance-Dominant (Low Volume),0.9492875048806296,0.0,1,4,Lifecycle Transition Monitoring
+maharashtra,dhule,0.0,Access Deficit,0.94469077938567,0.0,1,7,Lifecycle Transition Monitoring
+maharashtra,gadchiroli,0.14352608926602145,Maintenance-Dominant (Low Volume),0.9748539855703346,0.3333333333333333,1,4,Lifecycle Transition Monitoring
+maharashtra,gondia,0.14258403124068914,Access Deficit,0.9681298713408207,0.3333333333333333,1,4,Lifecycle Transition Monitoring
+maharashtra,hingoli,0.04102026897878852,Maintenance-Dominant (Low Volume),0.9478153044292119,0.16666666666666666,3,8,Lifecycle Transition Monitoring
+maharashtra,jalgaon,0.8419817393921297,Expansion,0.9726485786106824,1.0,1,7,Immediate Capacity Augmentation
+maharashtra,jalna,0.14221584683123142,Expansion,0.9633553244992512,0.3333333333333333,1,4,Lifecycle Transition Monitoring
+maharashtra,kolhapur,0.20339531342873274,Maintenance Overload,0.9657380311879162,0.5,0,4,Preventive Resource Allocation
+maharashtra,latur,0.06992745433658774,Maintenance Overload,0.972029097828589,0.3333333333333333,1,7,Lifecycle Transition Monitoring
+maharashtra,mumbai,0.4782907158693311,Maintenance Overload,0.9578414442970647,1.0,1,5,Immediate Capacity Augmentation
+maharashtra,mumbai suburban,0.0,Expansion,0.9407315338744137,0.0,1,7,Lifecycle Transition Monitoring
+maharashtra,nagpur,0.744054252853421,Maintenance Overload,0.971524751644702,1.0,2,7,Immediate Capacity Augmentation
+maharashtra,nanded,0.27867603658766127,Maintenance Overload,0.9745128445607267,0.6666666666666666,2,8,Preventive Resource Allocation
+maharashtra,nandurbar,0.0,Access Deficit,0.950641187468032,0.0,1,7,Lifecycle Transition Monitoring
+maharashtra,nashik,0.45649629962554644,Expansion,0.9654484147168164,1.0,1,6,Immediate Capacity Augmentation
+maharashtra,palghar,0.0,Expansion,0.9592787410146868,0.0,1,8,Lifecycle Transition Monitoring
+maharashtra,parbhani,0.046544767984038546,Maintenance-Dominant (Low Volume),0.9753249019878775,0.16666666666666666,1,7,Lifecycle Transition Monitoring
+maharashtra,pune,0.6519631789906113,Expansion,0.9685583541580495,1.0,2,8,Immediate Capacity Augmentation
+maharashtra,raigad,0.0,Access Deficit,0.9077951508727157,0.0,1,6,Lifecycle Transition Monitoring
+maharashtra,ratnagiri,0.14342096783663,Maintenance-Dominant (Low Volume),0.9785352991621239,0.3333333333333333,0,4,Lifecycle Transition Monitoring
+maharashtra,sangli,0.07003651078161159,Maintenance Overload,0.9702208850567552,0.3333333333333333,0,7,Lifecycle Transition Monitoring
+maharashtra,satara,0.0406624266130278,Expansion,0.9806167712437188,0.16666666666666666,1,8,Lifecycle Transition Monitoring
+maharashtra,sindhudurg,0.0,Maintenance-Dominant (Low Volume),0.9761325329546708,0.0,2,4,Lifecycle Transition Monitoring
+maharashtra,solapur,0.4502986089237459,Maintenance Overload,0.974843313216615,0.6666666666666666,3,7,Preventive Resource Allocation
+maharashtra,thane,0.2643050110821729,Expansion,0.957010176826055,1.0,3,9,Immediate Capacity Augmentation
+maharashtra,wardha,0.0,Maintenance-Dominant (Low Volume),0.9759299889664061,0.0,1,4,Lifecycle Transition Monitoring
+maharashtra,washim,0.059938784522051335,Access Deficit,0.9750361285714697,0.2,1,6,Lifecycle Transition Monitoring
+maharashtra,yavatmal,0.1887264957410605,Maintenance Overload,0.9772545870158904,0.5,2,6,Preventive Resource Allocation
+manipur,bishnupur,0.24233528134547475,Maintenance-Dominant (Low Volume),0.9569278838906922,0.5,1,5,Preventive Resource Allocation
+manipur,chandel,0.1393025310213882,Access Deficit,0.9127673370168639,0.3333333333333333,1,4,Lifecycle Transition Monitoring
+manipur,churachandpur,0.0,Access Deficit,0.8270369506620964,0.0,2,7,Lifecycle Transition Monitoring
+manipur,imphal east,0.4732503377154412,Maintenance Overload,0.9797135768917167,0.75,1,4,Preventive Resource Allocation
+manipur,imphal west,0.5332420745429233,Maintenance Overload,0.97683073512408,0.8,1,5,Immediate Capacity Augmentation
+manipur,jiribam,0.0,Access Deficit,0.9318625779262004,0.0,0,3,Lifecycle Transition Monitoring
+manipur,kakching,0.0,Maintenance-Dominant (Low Volume),0.9723601246646449,0.0,0,3,Lifecycle Transition Monitoring
+manipur,senapati,0.2022840144077792,Maintenance Overload,0.9412165684681493,0.5,2,4,Preventive Resource Allocation
+manipur,tamenglong,0.1370057212221944,Access Deficit,0.8976506051352446,0.3333333333333333,1,4,Lifecycle Transition Monitoring
+manipur,thoubal,0.9849301411722534,Maintenance Overload,0.9849301411722534,1.0,1,4,Immediate Capacity Augmentation
+manipur,ukhrul,0.14220119482981114,Maintenance-Dominant (Low Volume),0.9413858829346167,0.3333333333333333,1,4,Lifecycle Transition Monitoring
+meghalaya,east garo hills,0.06847188072080886,Maintenance-Dominant (Low Volume),0.5255598249821818,0.2,1,8,Expansion / Outreach Focus
+meghalaya,east jaintia hills,0.0,Maintenance-Dominant (Low Volume),0.5113073246410358,0.0,1,8,Expansion / Outreach Focus
+meghalaya,east khasi hills,0.3123670006348236,Maintenance Overload,0.5929466883359802,1.0,0,9,Preventive Resource Allocation
+meghalaya,eastern west khasi hills,0.0,Access Deficit,0.4161068413133833,0.0,0,4,Expansion / Outreach Focus
+meghalaya,north garo hills,0.0,Maintenance-Dominant (Low Volume),0.543098557824748,0.0,0,7,Expansion / Outreach Focus
+meghalaya,ri bhoi,0.2834638000819045,Maintenance-Dominant (Low Volume),0.552801090580694,1.0,0,9,Preventive Resource Allocation
+meghalaya,south garo hills,0.0,Access Deficit,0.3642134915463692,0.0,0,7,Expansion / Outreach Focus
+meghalaya,south west garo hills,0.13244499609345262,Maintenance-Dominant (Low Volume),0.6192044752970166,0.3333333333333333,1,8,Lifecycle Transition Monitoring
+meghalaya,south west khasi hills,0.0,Maintenance-Dominant (Low Volume),0.5777336222398602,0.0,1,8,Expansion / Outreach Focus
+meghalaya,west garo hills,0.4510747071294444,Maintenance Overload,0.7396743037881187,0.8333333333333334,1,8,Immediate Capacity Augmentation
+meghalaya,west jaintia hills,0.2593902863631627,Maintenance Overload,0.534870592856381,1.0,0,9,Preventive Resource Allocation
+meghalaya,west khasi hills,0.2745329826293897,Maintenance-Dominant (Low Volume),0.5397917409382794,1.0,0,9,Preventive Resource Allocation
+mizoram,aizawl,0.9391174950141792,Maintenance Overload,0.9391174950141792,1.0,1,4,Immediate Capacity Augmentation
+mizoram,champhai,0.20952951690426708,Maintenance-Dominant (Low Volume),0.9041649054592825,0.5,2,7,Preventive Resource Allocation
+mizoram,kolasib,0.0,Maintenance-Dominant (Low Volume),0.9155647960923987,0.0,1,4,Lifecycle Transition Monitoring
+mizoram,lawngtlai,0.20078491799412415,Expansion,0.8494866231690842,0.5,1,7,Preventive Resource Allocation
+mizoram,lunglei,0.2226919835518936,Maintenance-Dominant (Low Volume),0.9177657235793313,0.5,1,6,Preventive Resource Allocation
+mizoram,mamit,0.0,Access Deficit,0.9120079066660632,0.0,0,3,Lifecycle Transition Monitoring
+mizoram,serchhip,0.0,Maintenance-Dominant (Low Volume),0.9446534423981117,0.0,1,3,Lifecycle Transition Monitoring
+nagaland,chumoukedima,0.0,Maintenance-Dominant (Low Volume),0.7662556603619363,0.0,1,3,Lifecycle Transition Monitoring
+nagaland,dimapur,0.5239237486480097,Maintenance Overload,0.8870852943747866,0.8333333333333334,2,8,Immediate Capacity Augmentation
+nagaland,kiphire,0.0,Maintenance-Dominant (Low Volume),0.7833681034436173,0.0,1,5,Lifecycle Transition Monitoring
+nagaland,kohima,0.541604393287993,Maintenance Overload,0.8813983950951232,0.8333333333333334,1,6,Immediate Capacity Augmentation
+nagaland,longleng,0.0,Maintenance-Dominant (Low Volume),0.7356284107969697,0.0,1,5,Lifecycle Transition Monitoring
+nagaland,mokokchung,0.48107935418484293,Maintenance-Dominant (Low Volume),0.9280551632960087,0.75,3,5,Preventive Resource Allocation
+nagaland,mon,0.5246864023689589,Maintenance Overload,0.8612851802066026,1.0,1,6,Immediate Capacity Augmentation
+nagaland,noklak,0.0,Maintenance-Dominant (Low Volume),0.7020067542282429,0.0,0,5,Lifecycle Transition Monitoring
+nagaland,peren,0.0,Maintenance-Dominant (Low Volume),0.7726393277493939,0.0,0,7,Lifecycle Transition Monitoring
+nagaland,phek,0.0,Access Deficit,0.8149212832995469,0.0,0,4,Lifecycle Transition Monitoring
+nagaland,shamator,0.0,Access Deficit,0.632168765407988,0.0,0,3,Lifecycle Transition Monitoring
+nagaland,tuensang,0.3247125580705927,Maintenance Overload,0.8475782356250021,0.6666666666666666,1,6,Preventive Resource Allocation
+nagaland,wokha,0.0,Maintenance-Dominant (Low Volume),0.8810209465131077,0.0,2,5,Lifecycle Transition Monitoring
+nagaland,zunheboto,0.2980352120717139,Maintenance Overload,0.847288267971432,0.5,1,4,Preventive Resource Allocation
+odisha,angul,0.05968679338609384,Maintenance Overload,0.9403409353057601,0.25,1,4,Lifecycle Transition Monitoring
+odisha,balangir,0.0,Expansion,0.9145782079322743,0.0,0,4,Lifecycle Transition Monitoring
+odisha,bargarh,0.05922015930654797,Maintenance Overload,0.9205582352275394,0.25,1,4,Lifecycle Transition Monitoring
+odisha,bhadrak,0.19904210934588895,Maintenance Overload,0.9309653084095851,0.5,1,4,Preventive Resource Allocation
+odisha,boudh,0.0,Maintenance-Dominant (Low Volume),0.9274486657194277,0.0,1,4,Lifecycle Transition Monitoring
+odisha,cuttack,0.19894106785588012,Maintenance Overload,0.937338256791159,0.5,0,4,Preventive Resource Allocation
+odisha,dhenkanal,0.05932967778809745,Maintenance Overload,0.9442631362617591,0.25,1,4,Lifecycle Transition Monitoring
+odisha,gajapati,0.0,Maintenance-Dominant (Low Volume),0.9461862917639913,0.0,1,4,Lifecycle Transition Monitoring
+odisha,ganjam,0.19955426685057112,Maintenance Overload,0.9398821395765512,0.5,1,4,Preventive Resource Allocation
+odisha,jagatsinghapur,0.0,Maintenance-Dominant (Low Volume),0.915511928106959,0.0,1,4,Lifecycle Transition Monitoring
+odisha,jajpur,0.059635068980863376,Maintenance Overload,0.9265714811009395,0.25,1,4,Lifecycle Transition Monitoring
+odisha,jharsuguda,0.0,Maintenance-Dominant (Low Volume),0.9471596060690769,0.0,1,4,Lifecycle Transition Monitoring
+odisha,kalahandi,0.1998666356653533,Maintenance Overload,0.9378872895257913,0.5,1,4,Preventive Resource Allocation
+odisha,kandhamal,0.0,Maintenance-Dominant (Low Volume),0.9311053163978122,0.0,2,4,Lifecycle Transition Monitoring
+odisha,kendrapara,0.19776058262966462,Maintenance Overload,0.9334436489994643,0.5,0,4,Preventive Resource Allocation
+odisha,khordha,0.47491692934740176,Maintenance Overload,0.9452986570123345,1.0,0,5,Immediate Capacity Augmentation
+odisha,koraput,0.19927312429829808,Maintenance Overload,0.9395597274683258,0.5,0,4,Preventive Resource Allocation
+odisha,malkangiri,0.0,Maintenance-Dominant (Low Volume),0.9156575320693989,0.0,1,4,Lifecycle Transition Monitoring
+odisha,mayurbhanj,0.19998855931213594,Maintenance Overload,0.9276251160377937,0.5,1,4,Preventive Resource Allocation
+odisha,nabarangpur,0.6094160647284339,Maintenance-Dominant (Low Volume),0.9297516539748528,1.0,0,6,Immediate Capacity Augmentation
+odisha,nayagarh,0.0,Maintenance-Dominant (Low Volume),0.939048131465215,0.0,0,4,Lifecycle Transition Monitoring
+odisha,nuapada,0.0,Maintenance-Dominant (Low Volume),0.9405282892337461,0.0,2,4,Lifecycle Transition Monitoring
+odisha,puri,0.0602070534368842,Maintenance Overload,0.9345665306366516,0.25,1,4,Lifecycle Transition Monitoring
+odisha,rayagada,0.0,Maintenance-Dominant (Low Volume),0.9355787299234527,0.0,2,4,Lifecycle Transition Monitoring
+odisha,sambalpur,0.0,Maintenance-Dominant (Low Volume),0.9409420867445378,0.0,1,4,Lifecycle Transition Monitoring
+odisha,sundargarh,0.0,Maintenance-Dominant (Low Volume),0.9545098237305782,0.0,2,4,Lifecycle Transition Monitoring
+puducherry,karaikal,0.0,Maintenance-Dominant (Low Volume),0.9616293444807323,0.0,1,4,Lifecycle Transition Monitoring
+puducherry,puducherry,0.06077430123345027,Maintenance Overload,0.9551855338134642,0.25,1,4,Lifecycle Transition Monitoring
+punjab,amritsar,0.581769282208247,Maintenance Overload,0.9547142370065049,1.0,2,8,Immediate Capacity Augmentation
+punjab,barnala,0.0,Maintenance-Dominant (Low Volume),0.9545305459005006,0.0,2,4,Lifecycle Transition Monitoring
+punjab,bathinda,0.46217933256305765,Maintenance Overload,0.9561021873570128,0.75,2,4,Preventive Resource Allocation
+punjab,faridkot,0.0,Maintenance-Dominant (Low Volume),0.9606320987880899,0.0,2,4,Lifecycle Transition Monitoring
+punjab,fatehgarh sahib,0.0,Maintenance-Dominant (Low Volume),0.9547395142004678,0.0,1,4,Lifecycle Transition Monitoring
+punjab,fazilka,0.06080217859064013,Maintenance Overload,0.9514872556096295,0.25,2,4,Lifecycle Transition Monitoring
+punjab,ferozepur,0.0,Maintenance-Dominant (Low Volume),0.9579769145184432,0.0,2,4,Lifecycle Transition Monitoring
+punjab,gurdaspur,0.7388738563975787,Maintenance Overload,0.9619714036050288,1.0,2,7,Immediate Capacity Augmentation
+punjab,hoshiarpur,0.7812553178227711,Maintenance Overload,0.9632264782473702,1.0,2,8,Immediate Capacity Augmentation
+punjab,jalandhar,0.06126599795508233,Maintenance Overload,0.9472233227743696,0.25,1,4,Lifecycle Transition Monitoring
+punjab,kapurthala,0.020197301272814598,Maintenance Overload,0.9385038498790659,0.16666666666666666,1,8,Lifecycle Transition Monitoring
+punjab,ludhiana,0.4120145596599185,Maintenance Overload,0.9427217177150139,1.0,2,9,Immediate Capacity Augmentation
+punjab,malerkotla,0.0,Maintenance-Dominant (Low Volume),0.9225375207333586,0.0,1,4,Lifecycle Transition Monitoring
+punjab,mansa,0.0,Maintenance-Dominant (Low Volume),0.9648801210860828,0.0,2,4,Lifecycle Transition Monitoring
+punjab,moga,0.06120139153640869,Maintenance Overload,0.9567898510687157,0.25,2,4,Lifecycle Transition Monitoring
+punjab,pathankot,0.0,Access Deficit,0.939374832455004,0.0,1,4,Lifecycle Transition Monitoring
+punjab,patiala,0.7095690211840342,Maintenance Overload,0.9572052356390711,1.0,1,6,Immediate Capacity Augmentation
+punjab,rupnagar,0.0,Maintenance-Dominant (Low Volume),0.9483349510122119,0.0,2,4,Lifecycle Transition Monitoring
+punjab,s a s nagar,0.0,Access Deficit,0.0,0.0,0,2,Insufficient Signal
+punjab,sangrur,0.27815593121432336,Maintenance Overload,0.9638525618935914,0.6,2,5,Preventive Resource Allocation
+punjab,shahid bhagat singh nagar,0.0,Maintenance-Dominant (Low Volume),0.9417187533953059,0.0,2,4,Lifecycle Transition Monitoring
+punjab,sri muktsar sahib,0.0,Maintenance-Dominant (Low Volume),0.9585733547130142,0.0,2,4,Lifecycle Transition Monitoring
+punjab,tarn taran,0.47452959550015217,Maintenance Overload,0.9480808225333908,1.0,1,5,Immediate Capacity Augmentation
+rajasthan,ajmer,0.25196703433725115,Maintenance Overload,0.9293054779478992,0.5,2,6,Preventive Resource Allocation
+rajasthan,alwar,0.754528311917968,Maintenance Overload,0.9286580153785469,1.0,1,8,Immediate Capacity Augmentation
+rajasthan,banswara,0.19662096848469085,Maintenance Overload,0.925637307907904,0.5,0,4,Preventive Resource Allocation
+rajasthan,baran,0.026552643386913714,Maintenance Overload,0.9339767382758226,0.16666666666666666,2,6,Lifecycle Transition Monitoring
+rajasthan,barmer,0.4573796452512937,Maintenance Overload,0.9058879657267915,1.0,0,5,Immediate Capacity Augmentation
+rajasthan,bharatpur,0.24346117092260658,Maintenance Overload,0.908732361838803,0.5,1,6,Preventive Resource Allocation
+rajasthan,bhilwara,0.08414413447124179,Maintenance Overload,0.9285468759398042,0.3333333333333333,1,6,Lifecycle Transition Monitoring
+rajasthan,bikaner,0.41806231263150984,Maintenance Overload,0.9282237173718285,1.0,2,8,Immediate Capacity Augmentation
+rajasthan,bundi,0.0,Maintenance-Dominant (Low Volume),0.9292591793954704,0.0,2,6,Lifecycle Transition Monitoring
+rajasthan,chittorgarh,0.0,Maintenance-Dominant (Low Volume),0.9210847819024641,0.0,0,5,Lifecycle Transition Monitoring
+rajasthan,churu,0.4970839136802819,Maintenance Overload,0.923432434409527,1.0,1,7,Immediate Capacity Augmentation
+rajasthan,dausa,0.0598956160840911,Maintenance Overload,0.918999813060976,0.25,1,4,Lifecycle Transition Monitoring
+rajasthan,deeg,0.0,Maintenance-Dominant (Low Volume),0.9432494049124719,0.0,0,2,Insufficient Signal
+rajasthan,dholpur,0.0,Maintenance-Dominant (Low Volume),0.9074303701802537,0.0,2,6,Lifecycle Transition Monitoring
+rajasthan,dungarpur,0.12265255378391542,Maintenance Overload,0.9330081070547328,0.4,1,5,Lifecycle Transition Monitoring
+rajasthan,ganganagar,0.5405432663766481,Maintenance Overload,0.9289548118589074,1.0,0,4,Immediate Capacity Augmentation
+rajasthan,hanumangarh,0.47158858518754154,Maintenance Overload,0.9432266661059849,1.0,1,5,Immediate Capacity Augmentation
+rajasthan,jaipur,0.7213802428364658,Maintenance Overload,0.9382585449186177,1.0,2,7,Immediate Capacity Augmentation
+rajasthan,jaisalmer,0.0,Maintenance-Dominant (Low Volume),0.9232962162174927,0.0,1,5,Lifecycle Transition Monitoring
+rajasthan,jalore,0.0,Access Deficit,0.0,0.0,0,1,Insufficient Signal
+rajasthan,jhalawar,0.03787682764731946,Maintenance Overload,0.9216672719755605,0.2,1,5,Lifecycle Transition Monitoring
+rajasthan,jhunjhunu,0.059785584722269754,Maintenance Overload,0.909287929080413,0.25,1,4,Lifecycle Transition Monitoring
+rajasthan,jodhpur,0.5641615729018328,Maintenance Overload,0.9268192492929364,1.0,2,8,Immediate Capacity Augmentation
+rajasthan,karauli,0.026354461670218873,Maintenance Overload,0.9129328150146611,0.16666666666666666,1,6,Lifecycle Transition Monitoring
+rajasthan,kota,0.03795446949158837,Maintenance Overload,0.9243812325103692,0.2,1,5,Lifecycle Transition Monitoring
+rajasthan,nagaur,0.7136282849259216,Maintenance Overload,0.9275968798967211,1.0,1,7,Immediate Capacity Augmentation
+rajasthan,pali,0.03826289354404018,Maintenance Overload,0.9269515841215494,0.2,1,5,Lifecycle Transition Monitoring
+rajasthan,pratapgarh,0.0,Maintenance-Dominant (Low Volume),0.922314447954107,0.0,0,4,Lifecycle Transition Monitoring
+rajasthan,rajsamand,0.0,Maintenance-Dominant (Low Volume),0.9174525049900519,0.0,1,4,Lifecycle Transition Monitoring
+rajasthan,sawai madhopur,0.0,Maintenance-Dominant (Low Volume),0.9149160864859269,0.0,1,5,Lifecycle Transition Monitoring
+rajasthan,sikar,0.726711463771806,Maintenance Overload,0.9423199417877474,1.0,1,7,Immediate Capacity Augmentation
+rajasthan,sirohi,0.0,Maintenance-Dominant (Low Volume),0.8987364274051844,0.0,0,8,Lifecycle Transition Monitoring
+rajasthan,tonk,0.0,Maintenance-Dominant (Low Volume),0.9274442173232726,0.0,1,5,Lifecycle Transition Monitoring
+rajasthan,udaipur,0.25005744155523285,Maintenance Overload,0.9318889712731373,0.5,1,6,Preventive Resource Allocation
+tamil nadu,ariyalur,0.0,Maintenance-Dominant (Low Volume),0.9392588493544302,0.0,1,4,Lifecycle Transition Monitoring
+tamil nadu,chengalpattu,0.0,Maintenance-Dominant (Low Volume),0.8960235123795609,0.0,2,5,Lifecycle Transition Monitoring
+tamil nadu,chennai,0.7164245734321559,Maintenance Overload,0.9594897607128704,1.0,1,5,Immediate Capacity Augmentation
+tamil nadu,coimbatore,0.5651097046051573,Maintenance Overload,0.9535683607512986,1.0,1,5,Immediate Capacity Augmentation
+tamil nadu,cuddalore,0.038898772388810635,Maintenance Overload,0.9455213938328553,0.2,1,5,Lifecycle Transition Monitoring
+tamil nadu,dharmapuri,0.06037357516543672,Maintenance Overload,0.9245249444640897,0.25,1,4,Lifecycle Transition Monitoring
+tamil nadu,dindigul,0.2007050462680703,Maintenance Overload,0.9445310838998935,0.5,1,4,Preventive Resource Allocation
+tamil nadu,erode,0.4606821710407733,Maintenance Overload,0.9476742833881309,0.75,2,4,Preventive Resource Allocation
+tamil nadu,kallakurichi,0.0,Maintenance-Dominant (Low Volume),0.8789932628202894,0.0,1,5,Lifecycle Transition Monitoring
+tamil nadu,kancheepuram,0.47329968286280477,Maintenance Overload,0.9430207908094392,1.0,1,5,Immediate Capacity Augmentation
+tamil nadu,kanniyakumari,0.0,Maintenance-Dominant (Low Volume),0.9603034095933454,0.0,2,4,Lifecycle Transition Monitoring
+tamil nadu,karur,0.0,Maintenance-Dominant (Low Volume),0.9129396972408593,0.0,1,4,Lifecycle Transition Monitoring
+tamil nadu,krishnagiri,0.20026257923860777,Maintenance Overload,0.9463680770090583,0.5,1,4,Preventive Resource Allocation
+tamil nadu,madurai,0.7113741260467344,Maintenance Overload,0.9558148788476637,1.0,2,6,Immediate Capacity Augmentation
+tamil nadu,mayiladuthurai,0.0,Maintenance-Dominant (Low Volume),0.9031739972912924,0.0,1,4,Lifecycle Transition Monitoring
+tamil nadu,nagapattinam,0.06083554209264168,Maintenance Overload,0.9399606892201645,0.25,1,4,Lifecycle Transition Monitoring
+tamil nadu,namakkal,0.20162679937574277,Maintenance Overload,0.9414442173585161,0.5,2,4,Preventive Resource Allocation
+tamil nadu,perambalur,0.0,Maintenance-Dominant (Low Volume),0.9398153320275371,0.0,1,4,Lifecycle Transition Monitoring
+tamil nadu,pudukkottai,0.038766669498003906,Maintenance Overload,0.9391322934089669,0.2,2,5,Lifecycle Transition Monitoring
+tamil nadu,ramanathapuram,0.03887089715536105,Maintenance Overload,0.951928304595888,0.2,2,5,Lifecycle Transition Monitoring
+tamil nadu,ranipet,0.0,Maintenance-Dominant (Low Volume),0.9211789782544498,0.0,0,3,Lifecycle Transition Monitoring
+tamil nadu,salem,0.5606463113936716,Maintenance Overload,0.9480209565890494,1.0,1,5,Immediate Capacity Augmentation
+tamil nadu,sivaganga,0.03879073684210527,Maintenance Overload,0.9470657974512436,0.2,1,5,Lifecycle Transition Monitoring
+tamil nadu,tenkasi,0.0,Maintenance-Dominant (Low Volume),0.9137068524830194,0.0,1,4,Lifecycle Transition Monitoring
+tamil nadu,thanjavur,0.12487058999547633,Maintenance Overload,0.9504157002866792,0.4,1,5,Lifecycle Transition Monitoring
+tamil nadu,the nilgiris,0.0,Maintenance-Dominant (Low Volume),0.939108503544789,0.0,1,4,Lifecycle Transition Monitoring
+tamil nadu,theni,0.0,Maintenance-Dominant (Low Volume),0.9411731821903968,0.0,1,4,Lifecycle Transition Monitoring
+tamil nadu,thiruvallur,0.47601199152048224,Maintenance Overload,0.9490570573435925,1.0,1,5,Immediate Capacity Augmentation
+tamil nadu,thiruvarur,0.060495774192243924,Maintenance Overload,0.9353243347238763,0.25,2,4,Lifecycle Transition Monitoring
+tamil nadu,thoothukkudi,0.2007557948186811,Maintenance Overload,0.9403345520284658,0.5,1,4,Preventive Resource Allocation
+tamil nadu,tiruchirappalli,0.06005538145020454,Maintenance Overload,0.9249507203452125,0.25,1,4,Lifecycle Transition Monitoring
+tamil nadu,tirunelveli,0.19977989233990676,Maintenance Overload,0.9376811010472501,0.5,1,4,Preventive Resource Allocation
+tamil nadu,tiruppur,0.20119119808811736,Maintenance Overload,0.9457808769199768,0.5,1,4,Preventive Resource Allocation
+tamil nadu,tiruvannamalai,0.06025879566982409,Maintenance Overload,0.9290937470525066,0.25,2,4,Lifecycle Transition Monitoring
+tamil nadu,vellore,0.12489011896443394,Maintenance Overload,0.9463150039027776,0.4,1,5,Lifecycle Transition Monitoring
+tamil nadu,viluppuram,0.0,Maintenance-Dominant (Low Volume),0.9324131855760744,0.0,2,4,Lifecycle Transition Monitoring
+tamil nadu,virudhunagar,0.20025036734095267,Maintenance Overload,0.9414764986754017,0.5,1,4,Preventive Resource Allocation
+telangana,adilabad,0.46453902911329564,Maintenance Overload,0.958408682823019,0.75,2,4,Preventive Resource Allocation
+telangana,bhadradri kothagudem,0.03857883702968112,Maintenance Overload,0.9117814219625769,0.2,1,5,Lifecycle Transition Monitoring
+telangana,hanumakonda,0.0,Maintenance-Dominant (Low Volume),0.9499174011450789,0.0,1,4,Lifecycle Transition Monitoring
+telangana,hyderabad,0.6537838546748651,Maintenance Overload,0.9406089655159277,1.0,1,8,Immediate Capacity Augmentation
+telangana,jagitial,0.0,Maintenance-Dominant (Low Volume),0.9179960552797499,0.0,0,4,Lifecycle Transition Monitoring
+telangana,jangoan,0.0,Maintenance-Dominant (Low Volume),0.9482477835513342,0.0,1,4,Lifecycle Transition Monitoring
+telangana,jayashankar bhupalapally,0.0,Maintenance-Dominant (Low Volume),0.9416303109192266,0.0,1,4,Lifecycle Transition Monitoring
+telangana,jogulamba gadwal,0.0,Maintenance-Dominant (Low Volume),0.9244734902178315,0.0,1,4,Lifecycle Transition Monitoring
+telangana,kamareddy,0.0,Maintenance-Dominant (Low Volume),0.9264558538813018,0.0,1,4,Lifecycle Transition Monitoring
+telangana,karimnagar,0.2017343726244161,Maintenance Overload,0.951190201189641,0.5,1,4,Preventive Resource Allocation
+telangana,khammam,0.4606331180252364,Maintenance Overload,0.9485309737418799,0.75,2,4,Preventive Resource Allocation
+telangana,mahabubabad,0.0,Maintenance-Dominant (Low Volume),0.9395228448653289,0.0,1,4,Lifecycle Transition Monitoring
+telangana,mahabubnagar,0.19985898915264255,Maintenance Overload,0.9357769222852491,0.5,1,4,Preventive Resource Allocation
+telangana,mancherial,0.14229973508584237,Maintenance-Dominant (Low Volume),0.9626802392160076,0.3333333333333333,2,4,Lifecycle Transition Monitoring
+telangana,medak,0.06051673600605144,Maintenance Overload,0.9358971101701767,0.25,1,4,Lifecycle Transition Monitoring
+telangana,medchal malkajgiri,0.17421919025453345,Maintenance Overload,0.9501032046253727,0.3333333333333333,1,7,Lifecycle Transition Monitoring
+telangana,mulugu,0.0,Maintenance-Dominant (Low Volume),0.9213115212344349,0.0,1,4,Lifecycle Transition Monitoring
+telangana,nagarkurnool,0.0,Maintenance-Dominant (Low Volume),0.944365124341626,0.0,1,4,Lifecycle Transition Monitoring
+telangana,nalgonda,0.20116867817707057,Maintenance Overload,0.9459527091195323,0.5,1,4,Preventive Resource Allocation
+telangana,narayanpet,0.0,Maintenance-Dominant (Low Volume),0.9312710516654007,0.0,1,4,Lifecycle Transition Monitoring
+telangana,nirmal,0.20330811710280144,Maintenance Overload,0.9626600643659544,0.5,2,4,Preventive Resource Allocation
+telangana,nizamabad,0.2005801305001017,Maintenance Overload,0.935162896605874,0.5,1,4,Preventive Resource Allocation
+telangana,peddapalli,0.0,Maintenance-Dominant (Low Volume),0.9533877082082272,0.0,1,4,Lifecycle Transition Monitoring
+telangana,rajanna sircilla,0.0,Maintenance-Dominant (Low Volume),0.9370407239929288,0.0,1,4,Lifecycle Transition Monitoring
+telangana,ranga reddy,0.0,Maintenance-Dominant (Low Volume),0.8742307411277676,0.0,1,5,Lifecycle Transition Monitoring
+telangana,sangareddy,0.06016815554387809,Maintenance Overload,0.9252742951242471,0.25,1,4,Lifecycle Transition Monitoring
+telangana,siddipet,0.9566545036957423,Maintenance Overload,0.9566545036957423,1.0,1,4,Immediate Capacity Augmentation
+telangana,suryapet,0.46332472668285707,Maintenance Overload,0.9582303932482543,0.75,2,4,Preventive Resource Allocation
+telangana,vikarabad,0.9560473952920621,Maintenance Overload,0.9560473952920621,1.0,1,4,Immediate Capacity Augmentation
+telangana,wanaparthy,0.0,Maintenance-Dominant (Low Volume),0.9339197536916123,0.0,1,4,Lifecycle Transition Monitoring
+telangana,warangal,0.462587730077175,Maintenance Overload,0.9557908449549801,0.75,1,4,Preventive Resource Allocation
+the dadra and nagar haveli and daman and diu,dadra and nagar haveli,0.0,Maintenance Overload,0.0,0.5,0,2,Insufficient Signal
+tripura,dhalai,0.47054563205662997,Maintenance Overload,0.9435899134877888,1.0,2,5,Immediate Capacity Augmentation
+tripura,gomati,0.0,Maintenance-Dominant (Low Volume),0.9371250444253503,0.0,1,5,Lifecycle Transition Monitoring
+tripura,khowai,0.0,Maintenance-Dominant (Low Volume),0.930598450079118,0.0,1,4,Lifecycle Transition Monitoring
+tripura,north tripura,0.561541683217379,Maintenance Overload,0.9548339004608886,1.0,2,5,Immediate Capacity Augmentation
+tripura,sepahijala,0.03807415605976757,Maintenance Overload,0.9021542707324564,0.2,1,5,Lifecycle Transition Monitoring
+tripura,south tripura,0.4580490690252558,Maintenance Overload,0.9458091837403839,0.75,2,4,Preventive Resource Allocation
+tripura,unakoti,0.0,Maintenance-Dominant (Low Volume),0.9227864893536282,0.0,1,5,Lifecycle Transition Monitoring
+tripura,west tripura,0.7174344371254794,Maintenance Overload,0.962252813628172,1.0,1,5,Immediate Capacity Augmentation
+uttar pradesh,agra,0.6045092994824883,Maintenance Overload,0.9253958641108204,1.0,0,9,Immediate Capacity Augmentation
+uttar pradesh,aligarh,0.47542259826558425,Maintenance Overload,0.9269044167131342,1.0,0,9,Immediate Capacity Augmentation
+uttar pradesh,ambedkar nagar,0.12378428917809,Maintenance Overload,0.9312278126586827,0.4,1,5,Lifecycle Transition Monitoring
+uttar pradesh,amethi,0.05999775546170984,Maintenance Overload,0.9246211548242175,0.25,1,4,Lifecycle Transition Monitoring
+uttar pradesh,amroha,0.08423442091647078,Maintenance Overload,0.9345005513695493,0.3333333333333333,0,6,Lifecycle Transition Monitoring
+uttar pradesh,auraiya,0.0,Maintenance-Dominant (Low Volume),0.9378559220568938,0.0,1,4,Lifecycle Transition Monitoring
+uttar pradesh,ayodhya,0.0,Maintenance-Dominant (Low Volume),0.8720650581957817,0.0,1,6,Lifecycle Transition Monitoring
+uttar pradesh,azamgarh,0.022864272930968495,Maintenance Overload,0.9275969842420287,0.16666666666666666,1,7,Lifecycle Transition Monitoring
+uttar pradesh,baghpat,0.0,Maintenance-Dominant (Low Volume),0.9300952171452063,0.0,0,7,Lifecycle Transition Monitoring
+uttar pradesh,bahraich,0.29361682800754973,Maintenance Overload,0.8555711903979124,1.0,2,9,Immediate Capacity Augmentation
+uttar pradesh,ballia,0.05983045108865507,Maintenance Overload,0.9289331278681969,0.25,1,4,Lifecycle Transition Monitoring
+uttar pradesh,balrampur,0.06776564543002536,Maintenance Overload,0.9076738707242189,0.3333333333333333,1,7,Lifecycle Transition Monitoring
+uttar pradesh,banda,0.3091014599156067,Maintenance Overload,0.9242710735184048,1.0,1,9,Immediate Capacity Augmentation
+uttar pradesh,bara banki,0.12454205698492757,Maintenance Overload,0.9479436253295095,0.4,1,5,Lifecycle Transition Monitoring
+uttar pradesh,bareilly,0.3596330288176597,Maintenance Overload,0.9317830051033082,0.5,2,8,Preventive Resource Allocation
+uttar pradesh,basti,0.03812715246269065,Maintenance Overload,0.9246096863601281,0.2,1,5,Lifecycle Transition Monitoring
+uttar pradesh,bhadohi,0.0,Maintenance-Dominant (Low Volume),0.9311594993503948,0.0,2,4,Lifecycle Transition Monitoring
+uttar pradesh,bijnor,0.5517252061218885,Maintenance Overload,0.9328898753272525,1.0,1,5,Immediate Capacity Augmentation
+uttar pradesh,budaun,0.059903248809282474,Maintenance Overload,0.9293596033317935,0.3333333333333333,1,8,Lifecycle Transition Monitoring
+uttar pradesh,bulandshahr,0.8100179996960909,Maintenance Overload,0.9480751250909936,1.0,1,8,Immediate Capacity Augmentation
+uttar pradesh,chandauli,0.039636338336739435,Maintenance-Dominant (Low Volume),0.9398825499158765,0.16666666666666666,1,8,Lifecycle Transition Monitoring
+uttar pradesh,chitrakoot,0.0,Maintenance-Dominant (Low Volume),0.9064086132005161,0.0,0,4,Lifecycle Transition Monitoring
+uttar pradesh,deoria,0.0850789009350965,Maintenance Overload,0.9457671450022994,0.3333333333333333,2,6,Lifecycle Transition Monitoring
+uttar pradesh,etah,0.0,Maintenance-Dominant (Low Volume),0.9053329609297223,0.0,2,7,Lifecycle Transition Monitoring
+uttar pradesh,etawah,0.0,Maintenance-Dominant (Low Volume),0.9306340177707574,0.0,1,6,Lifecycle Transition Monitoring
+uttar pradesh,farrukhabad,0.03847738870879738,Maintenance Overload,0.9426448001488449,0.2,1,5,Lifecycle Transition Monitoring
+uttar pradesh,fatehpur,0.059738253078434694,Maintenance Overload,0.9365572139059465,0.3333333333333333,1,8,Lifecycle Transition Monitoring
+uttar pradesh,firozabad,0.5452578781763943,Maintenance Overload,0.9304535667342221,1.0,0,7,Immediate Capacity Augmentation
+uttar pradesh,gautam buddha nagar,0.4886194358673477,Maintenance Overload,0.9149395875809319,1.0,2,9,Immediate Capacity Augmentation
+uttar pradesh,ghaziabad,0.7578220524096745,Maintenance Overload,0.9350754097033467,1.0,1,8,Immediate Capacity Augmentation
+uttar pradesh,ghazipur,0.19756545887797194,Maintenance Overload,0.9259262628528281,0.5,1,4,Preventive Resource Allocation
+uttar pradesh,gonda,0.08441880177424042,Maintenance Overload,0.9232929338113008,0.3333333333333333,1,6,Lifecycle Transition Monitoring
+uttar pradesh,gorakhpur,0.31559308838177874,Maintenance Overload,0.9401156752084793,1.0,2,9,Immediate Capacity Augmentation
+uttar pradesh,hamirpur,0.0,Maintenance-Dominant (Low Volume),0.9369701102758405,0.0,1,4,Lifecycle Transition Monitoring
+uttar pradesh,hapur,0.0,Maintenance-Dominant (Low Volume),0.8977330700983154,0.0,0,6,Lifecycle Transition Monitoring
+uttar pradesh,hardoi,0.08429697430833603,Maintenance Overload,0.8873073625322369,0.3333333333333333,1,6,Lifecycle Transition Monitoring
+uttar pradesh,hathras,0.0,Maintenance-Dominant (Low Volume),0.9297176361476768,0.0,0,6,Lifecycle Transition Monitoring
+uttar pradesh,jalaun,0.0,Maintenance-Dominant (Low Volume),0.9394153868702689,0.0,1,6,Lifecycle Transition Monitoring
+uttar pradesh,jaunpur,0.5542875581102473,Maintenance Overload,0.9466731336044029,1.0,2,7,Immediate Capacity Augmentation
+uttar pradesh,jhansi,0.12352513597325494,Maintenance Overload,0.9416392513512823,0.4,1,5,Lifecycle Transition Monitoring
+uttar pradesh,kannauj,0.0,Maintenance-Dominant (Low Volume),0.9211220911771509,0.0,1,5,Lifecycle Transition Monitoring
+uttar pradesh,kanpur dehat,0.0,Maintenance-Dominant (Low Volume),0.9203149841762803,0.0,1,6,Lifecycle Transition Monitoring
+uttar pradesh,kanpur nagar,0.4086884734380164,Maintenance Overload,0.9307691888812495,1.0,2,9,Immediate Capacity Augmentation
+uttar pradesh,kasganj,0.0,Maintenance-Dominant (Low Volume),0.9157997544129681,0.0,2,5,Lifecycle Transition Monitoring
+uttar pradesh,kaushambi,0.0,Maintenance-Dominant (Low Volume),0.940310385672425,0.0,1,6,Lifecycle Transition Monitoring
+uttar pradesh,kheri,0.05969458489377733,Maintenance Overload,0.917267804940755,0.3333333333333333,1,8,Lifecycle Transition Monitoring
+uttar pradesh,kushinagar,0.3130149459748339,Maintenance Overload,0.9476464020132456,0.5,1,6,Preventive Resource Allocation
+uttar pradesh,lalitpur,0.0,Maintenance-Dominant (Low Volume),0.9368911040506467,0.0,1,5,Lifecycle Transition Monitoring
+uttar pradesh,lucknow,0.5033632597710649,Maintenance Overload,0.9408373897224425,1.0,3,9,Immediate Capacity Augmentation
+uttar pradesh,mahoba,0.0,Maintenance-Dominant (Low Volume),0.9350434127817561,0.0,1,4,Lifecycle Transition Monitoring
+uttar pradesh,mahrajganj,0.2690021143277372,Maintenance Overload,0.9058220734247688,1.0,2,9,Immediate Capacity Augmentation
+uttar pradesh,mainpuri,0.022601787976045545,Maintenance Overload,0.8930425587130936,0.16666666666666666,1,7,Lifecycle Transition Monitoring
+uttar pradesh,mathura,0.3569555368133926,Maintenance Overload,0.9368141855209656,1.0,2,7,Immediate Capacity Augmentation
+uttar pradesh,mau,0.19958274062306167,Maintenance Overload,0.9275438727962741,0.5,1,4,Preventive Resource Allocation
+uttar pradesh,meerut,0.02008710484044579,Maintenance Overload,0.9188086393563433,0.16666666666666666,2,8,Lifecycle Transition Monitoring
+uttar pradesh,mirzapur,0.19808097409214492,Maintenance Overload,0.9302725392553942,0.5,1,4,Preventive Resource Allocation
+uttar pradesh,moradabad,0.20846252277515911,Maintenance Overload,0.9239657736929004,0.5,2,8,Preventive Resource Allocation
+uttar pradesh,muzaffarnagar,0.6999467613591644,Maintenance Overload,0.943363141203957,1.0,1,6,Immediate Capacity Augmentation
+uttar pradesh,pilibhit,0.6164400544041156,Maintenance Overload,0.9354346972093568,1.0,1,8,Immediate Capacity Augmentation
+uttar pradesh,pratapgarh,0.06006167171291011,Maintenance Overload,0.9211239204595679,0.25,1,4,Lifecycle Transition Monitoring
+uttar pradesh,prayagraj,0.0,Maintenance-Dominant (Low Volume),0.9163748009222562,0.0,1,6,Lifecycle Transition Monitoring
+uttar pradesh,rae bareli,0.1971850071919131,Maintenance Overload,0.9263685765240292,0.5,1,4,Preventive Resource Allocation
+uttar pradesh,rampur,0.4901096751616599,Maintenance Overload,0.9197171481655277,1.0,2,8,Immediate Capacity Augmentation
+uttar pradesh,saharanpur,0.5411472381282428,Maintenance Overload,0.940021388913687,1.0,1,8,Immediate Capacity Augmentation
+uttar pradesh,sambhal,0.12360167199944891,Maintenance Overload,0.9354632283314018,0.4,1,5,Lifecycle Transition Monitoring
+uttar pradesh,sant kabir nagar,0.06028620233989751,Maintenance Overload,0.9302238401811869,0.25,1,4,Lifecycle Transition Monitoring
+uttar pradesh,shahjahanpur,0.20698456949123387,Maintenance Overload,0.9084709513671557,0.5,2,8,Preventive Resource Allocation
+uttar pradesh,shamli,0.03809543010752688,Maintenance Overload,0.9241616726136084,0.2,1,5,Lifecycle Transition Monitoring
+uttar pradesh,shrawasti,0.0,Maintenance-Dominant (Low Volume),0.9286636094840697,0.0,1,6,Lifecycle Transition Monitoring
+uttar pradesh,siddharthnagar,0.0266262532913797,Maintenance Overload,0.8948373170258401,0.16666666666666666,1,6,Lifecycle Transition Monitoring
+uttar pradesh,sitapur,0.5255076778055148,Maintenance Overload,0.9157992197190615,1.0,2,8,Immediate Capacity Augmentation
+uttar pradesh,sonbhadra,0.0,Maintenance-Dominant (Low Volume),0.9439823480814775,0.0,1,4,Lifecycle Transition Monitoring
+uttar pradesh,sultanpur,0.05960562895160085,Maintenance Overload,0.9334322256879661,0.3333333333333333,1,8,Lifecycle Transition Monitoring
+uttar pradesh,unnao,0.2756948717686247,Maintenance Overload,0.9245821568305923,1.0,1,9,Immediate Capacity Augmentation
+uttar pradesh,varanasi,0.06009045439723876,Maintenance Overload,0.9194743465181723,0.3333333333333333,1,8,Lifecycle Transition Monitoring
+uttarakhand,almora,0.06118685308203306,Maintenance Overload,0.9420608275727578,0.25,1,4,Lifecycle Transition Monitoring
+uttarakhand,bageshwar,0.0,Maintenance-Dominant (Low Volume),0.9349942536773242,0.0,1,4,Lifecycle Transition Monitoring
+uttarakhand,chamoli,0.0,Maintenance-Dominant (Low Volume),0.936846884596081,0.0,1,4,Lifecycle Transition Monitoring
+uttarakhand,champawat,0.0,Maintenance-Dominant (Low Volume),0.9466548466677654,0.0,2,4,Lifecycle Transition Monitoring
+uttarakhand,dehradun,0.7430494084845222,Maintenance Overload,0.9555724208624043,1.0,2,9,Immediate Capacity Augmentation
+uttarakhand,haridwar,0.7080398233193669,Maintenance Overload,0.9535412759766858,1.0,1,6,Immediate Capacity Augmentation
+uttarakhand,nainital,0.6464741950840074,Maintenance Overload,0.9477668742126756,1.0,1,6,Immediate Capacity Augmentation
+uttarakhand,pauri garhwal,0.20252544833122071,Maintenance Overload,0.9478264376692879,0.5,2,4,Preventive Resource Allocation
+uttarakhand,pithoragarh,0.06111969964664311,Maintenance Overload,0.9416992606481817,0.25,1,4,Lifecycle Transition Monitoring
+uttarakhand,rudraprayag,0.0,Maintenance-Dominant (Low Volume),0.9301423439086569,0.0,1,4,Lifecycle Transition Monitoring
+uttarakhand,tehri garhwal,0.06065827862873815,Maintenance Overload,0.9371204494110505,0.25,1,4,Lifecycle Transition Monitoring
+uttarakhand,udham singh nagar,0.20266550043379994,Maintenance Overload,0.9417308777176985,0.5,1,4,Preventive Resource Allocation
+uttarakhand,uttarkashi,0.0,Maintenance-Dominant (Low Volume),0.9315363981379129,0.0,1,4,Lifecycle Transition Monitoring
+west bengal,alipurduar,0.0,Access Deficit,0.7977047759577403,0.0,1,8,Lifecycle Transition Monitoring
+west bengal,bankura,0.9369792140082641,Maintenance Overload,0.9369792140082641,1.0,0,4,Immediate Capacity Augmentation
+west bengal,birbhum,0.02249688498835256,Maintenance Overload,0.943446805041405,0.16666666666666666,1,7,Lifecycle Transition Monitoring
+west bengal,cooch behar,0.15448628757648616,Maintenance-Dominant (Low Volume),0.9052023661234584,0.4,0,6,Lifecycle Transition Monitoring
+west bengal,dakshin dinajpur,0.0,Maintenance-Dominant (Low Volume),0.9327462323167043,0.0,1,6,Lifecycle Transition Monitoring
+west bengal,darjeeling,0.0,Maintenance-Dominant (Low Volume),0.8937925694380545,0.0,0,8,Lifecycle Transition Monitoring
+west bengal,hooghly,0.5584721746103185,Maintenance Overload,0.9406295257988212,1.0,0,5,Immediate Capacity Augmentation
+west bengal,howrah,0.12279944242437561,Maintenance Overload,0.9254817569837803,0.4,0,5,Lifecycle Transition Monitoring
+west bengal,jalpaiguri,0.20431863829407143,Maintenance Overload,0.9545301438151661,0.6666666666666666,1,8,Preventive Resource Allocation
+west bengal,jhargram,0.0,Maintenance-Dominant (Low Volume),0.8781570095202028,0.0,0,5,Lifecycle Transition Monitoring
+west bengal,kalimpong,0.0,Access Deficit,0.7201033164977481,0.0,0,6,Lifecycle Transition Monitoring
+west bengal,kolkata,0.05984843010838375,Maintenance Overload,0.9438995394726863,0.3333333333333333,1,8,Lifecycle Transition Monitoring
+west bengal,malda,0.08354730095636921,Maintenance Overload,0.9367298969748882,0.3333333333333333,1,6,Lifecycle Transition Monitoring
+west bengal,murshidabad,0.0591390343222804,Maintenance Overload,0.8962693250436913,0.25,0,4,Lifecycle Transition Monitoring
+west bengal,nadia,0.11831963926772782,Maintenance Overload,0.9451946066501433,0.5,1,8,Preventive Resource Allocation
+west bengal,north 24 parganas,0.39555008850417067,Maintenance Overload,0.9341351691935802,0.6666666666666666,0,8,Preventive Resource Allocation
+west bengal,paschim bardhaman,0.0,Maintenance-Dominant (Low Volume),0.9213744811986869,0.0,1,4,Lifecycle Transition Monitoring
+west bengal,paschim medinipur,0.19776409141242127,Maintenance Overload,0.9316075297332141,0.5,0,4,Preventive Resource Allocation
+west bengal,purba bardhaman,0.0,Access Deficit,0.8770838057028193,0.0,0,5,Lifecycle Transition Monitoring
+west bengal,purba medinipur,0.058924907240836516,Maintenance Overload,0.8974299216017736,0.25,0,4,Lifecycle Transition Monitoring
+west bengal,purulia,0.1974896353722801,Maintenance Overload,0.9237220988653507,0.5,0,4,Preventive Resource Allocation
+west bengal,south 24 parganas,0.5518437941108445,Maintenance Overload,0.9253748704665881,1.0,0,5,Immediate Capacity Augmentation
+west bengal,uttar dinajpur,0.3070642566827221,Maintenance Overload,0.909836901389397,1.0,0,9,Immediate Capacity Augmentation

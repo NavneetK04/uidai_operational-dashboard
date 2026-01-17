@@ -1,0 +1,845 @@
+state_raw,district_raw,state,district,district_match_score
+Meghalaya,East Khasi Hills,meghalaya,east khasi hills,100.0
+Karnataka,Bengaluru Urban,karnataka,bengaluru urban,100.0
+Uttar Pradesh,Kanpur Nagar,uttar pradesh,kanpur nagar,100.0
+Uttar Pradesh,Aligarh,uttar pradesh,aligarh,100.0
+Bihar,Sitamarhi,bihar,sitamarhi,100.0
+Uttar Pradesh,Bahraich,uttar pradesh,bahraich,100.0
+Uttar Pradesh,Firozabad,uttar pradesh,firozabad,100.0
+Bihar,Purbi Champaran,bihar,purbi champaran,100.0
+Uttar Pradesh,Maharajganj,uttar pradesh,mahrajganj,95.23809523809523
+Uttar Pradesh,Ghaziabad,uttar pradesh,ghaziabad,100.0
+Haryana,Faridabad,haryana,faridabad,100.0
+Bihar,Madhubani,bihar,madhubani,100.0
+Rajasthan,Sikar,rajasthan,sikar,100.0
+Bihar,Bhagalpur,bihar,bhagalpur,100.0
+Punjab,Amritsar,punjab,amritsar,100.0
+Haryana,Gurugram,haryana,gurugram,100.0
+Uttar Pradesh,Gautam Buddha Nagar,uttar pradesh,gautam buddha nagar,100.0
+Madhya Pradesh,Bhind,madhya pradesh,bhind,100.0
+Madhya Pradesh,Gwalior,madhya pradesh,gwalior,100.0
+Madhya Pradesh,Katni,madhya pradesh,katni,100.0
+Uttar Pradesh,Lucknow,uttar pradesh,lucknow,100.0
+West Bengal,Dinajpur Uttar,west bengal,uttar dinajpur,100.0
+Assam,Marigaon,assam,marigaon,100.0
+Assam,Kokrajhar,assam,kokrajhar,100.0
+Uttar Pradesh,Agra,uttar pradesh,agra,100.0
+Uttarakhand,Haridwar,uttarakhand,haridwar,100.0
+Assam,Nagaon,assam,nagaon,100.0
+Maharashtra,Parbhani,maharashtra,parbhani,100.0
+Meghalaya,West Khasi Hills,meghalaya,west khasi hills,100.0
+Meghalaya,West Jaintia Hills,meghalaya,west jaintia hills,100.0
+Uttar Pradesh,Unnao,uttar pradesh,unnao,100.0
+Uttar Pradesh,Saharanpur,uttar pradesh,saharanpur,100.0
+Assam,Dibrugarh,assam,dibrugarh,100.0
+Assam,Udalguri,assam,udalguri,100.0
+Assam,Chirang,assam,chirang,100.0
+Assam,Kamrup,assam,kamrup,100.0
+Assam,Dhubri,assam,dhubri,100.0
+Uttar Pradesh,Jaunpur,uttar pradesh,jaunpur,100.0
+Maharashtra,Thane,maharashtra,thane,100.0
+Assam,Dhemaji,assam,dhemaji,100.0
+Gujarat,Banas Kantha,gujarat,banas kantha,100.0
+Assam,Tinsukia,assam,tinsukia,100.0
+Assam,Barpeta,assam,barpeta,100.0
+Assam,Sonitpur,assam,sonitpur,100.0
+Assam,Baksa,assam,baksa,100.0
+Punjab,Ludhiana,punjab,ludhiana,100.0
+Gujarat,Patan,gujarat,patan,100.0
+Bihar,Patna,bihar,patna,100.0
+Assam,Lakhimpur,assam,lakhimpur,100.0
+Assam,Bongaigaon,assam,bongaigaon,100.0
+Gujarat,Vadodara,gujarat,vadodara,100.0
+Uttarakhand,Nainital,uttarakhand,nainital,100.0
+Uttarakhand,Dehradun,uttarakhand,dehradun,100.0
+Assam,Hojai,assam,hojai,100.0
+Gujarat,Dohad,gujarat,dahod,100.0
+Gujarat,Morbi,gujarat,morbi,100.0
+Chhattisgarh,Raipur,chhattisgarh,raipur,100.0
+Uttar Pradesh,Gorakhpur,uttar pradesh,gorakhpur,100.0
+Uttar Pradesh,Bulandshahr,uttar pradesh,bulandshahr,100.0
+Uttar Pradesh,Mathura,uttar pradesh,mathura,100.0
+Bihar,Pashchim Champaran,bihar,pashchim champaran,100.0
+Jharkhand,Deoghar,jharkhand,deoghar,100.0
+Bihar,Muzaffarpur,bihar,muzaffarpur,100.0
+Uttar Pradesh,Banda,uttar pradesh,banda,100.0
+Gujarat,Kachchh,gujarat,kachchh,100.0
+Meghalaya,Ri Bhoi,meghalaya,ri bhoi,100.0
+Assam,Darrang,assam,darrang,100.0
+Madhya Pradesh,Ashok Nagar,madhya pradesh,ashoknagar,95.23809523809523
+West Bengal,Darjeeling,west bengal,darjeeling,100.0
+Jharkhand,Ranchi,jharkhand,ranchi,100.0
+Gujarat,Surat,gujarat,surat,100.0
+Maharashtra,Nanded,maharashtra,nanded,100.0
+Assam,Jorhat,assam,jorhat,100.0
+Gujarat,Gir Somnath,gujarat,gir somnath,100.0
+Assam,Kamrup Metro,assam,kamrup metro,100.0
+Assam,Goalpara,assam,goalpara,100.0
+Gujarat,Bhavnagar,gujarat,bhavnagar,100.0
+Assam,Golaghat,assam,golaghat,100.0
+Maharashtra,Nagpur,maharashtra,nagpur,100.0
+West Bengal,Cooch Behar,west bengal,cooch behar,100.0
+Maharashtra,Jalgaon,maharashtra,jalgaon,100.0
+Maharashtra,Hingoli,maharashtra,hingoli,100.0
+Gujarat,Gandhinagar,gujarat,gandhinagar,100.0
+West Bengal,North 24 Parganas,west bengal,north 24 parganas,100.0
+Bihar,Munger,bihar,munger,100.0
+Nagaland,Kohima,nagaland,kohima,100.0
+Gujarat,Kheda,gujarat,kheda,100.0
+Assam,Nalbari,assam,nalbari,100.0
+Maharashtra,Palghar,maharashtra,palghar,100.0
+Rajasthan,Jodhpur,rajasthan,jodhpur,100.0
+Bihar,Gaya,bihar,gaya,100.0
+Nagaland,Dimapur,nagaland,dimapur,100.0
+Assam,Cachar,assam,cachar,100.0
+Gujarat,Banaskantha,gujarat,banas kantha,95.65217391304348
+Uttar Pradesh,Kheri,uttar pradesh,kheri,100.0
+Gujarat,Rajkot,gujarat,rajkot,100.0
+Maharashtra,Satara,maharashtra,satara,100.0
+Madhya Pradesh,Betul,madhya pradesh,betul,100.0
+Assam,West Karbi Anglong,assam,west karbi anglong,100.0
+Maharashtra,Raigad,maharashtra,raigad,100.0
+West Bengal,Uttar Dinajpur,west bengal,uttar dinajpur,100.0
+Madhya Pradesh,Guna,madhya pradesh,guna,100.0
+Bihar,Kaimur (Bhabua),bihar,kaimur bhabua,100.0
+Rajasthan,Dholpur,rajasthan,dholpur,100.0
+Manipur,Churachandpur,manipur,churachandpur,100.0
+Gujarat,Bharuch,gujarat,bharuch,100.0
+West Bengal,Jhargram,west bengal,jhargram,100.0
+Gujarat,Chhotaudepur,gujarat,chhotaudepur,100.0
+Maharashtra,Mumbai Suburban,maharashtra,mumbai suburban,100.0
+Assam,Hailakandi,assam,hailakandi,100.0
+Assam,South Salmara Mankachar,assam,south salmara mancachar,95.65217391304348
+Uttar Pradesh,Budaun,uttar pradesh,budaun,100.0
+Uttar Pradesh,Kanpur Dehat,uttar pradesh,kanpur dehat,100.0
+Gujarat,Porbandar,gujarat,porbandar,100.0
+Meghalaya,West Garo Hills,meghalaya,west garo hills,100.0
+Punjab,Kapurthala,punjab,kapurthala,100.0
+Meghalaya,South Garo Hills,meghalaya,south garo hills,100.0
+Rajasthan,Nagaur,rajasthan,nagaur,100.0
+Karnataka,Mysuru,karnataka,mysuru,100.0
+Gujarat,Mahesana,gujarat,mahesana,100.0
+Rajasthan,Churu,rajasthan,churu,100.0
+Telangana,Hyderabad,telangana,hyderabad,100.0
+Tamil Nadu,Kancheepuram,tamil nadu,kancheepuram,100.0
+Uttar Pradesh,Varanasi,uttar pradesh,varanasi,100.0
+Jharkhand,Lohardaga,jharkhand,lohardaga,100.0
+Meghalaya,North Garo Hills,meghalaya,north garo hills,100.0
+Madhya Pradesh,Chhatarpur,madhya pradesh,chhatarpur,100.0
+West Bengal,Nadia,west bengal,nadia,100.0
+Bihar,Purnia,bihar,purnia,100.0
+Assam,Charaideo,assam,charaideo,100.0
+Rajasthan,Jaipur,rajasthan,jaipur,100.0
+Bihar,Saran,bihar,saran,100.0
+Madhya Pradesh,Morena,madhya pradesh,morena,100.0
+Madhya Pradesh,Dhar,madhya pradesh,dhar,100.0
+Gujarat,Dahod,gujarat,dahod,100.0
+Gujarat,Devbhumi Dwarka,gujarat,devbhumi dwarka,100.0
+Gujarat,Tapi,gujarat,tapi,100.0
+Uttar Pradesh,Baghpat,uttar pradesh,baghpat,100.0
+Uttar Pradesh,Fatehpur,uttar pradesh,fatehpur,100.0
+Meghalaya,South West Khasi Hills,meghalaya,south west khasi hills,100.0
+Karnataka,Yadgir,karnataka,yadgir,100.0
+Maharashtra,Nandurbar,maharashtra,nandurbar,100.0
+Uttar Pradesh,Etawah,uttar pradesh,etawah,100.0
+West Bengal,Jalpaiguri,west bengal,jalpaiguri,100.0
+Madhya Pradesh,Jabalpur,madhya pradesh,jabalpur,100.0
+Uttar Pradesh,Shamli,uttar pradesh,shamli,100.0
+Madhya Pradesh,Barwani,madhya pradesh,barwani,100.0
+Gujarat,Botad,gujarat,botad,100.0
+Gujarat,Junagadh,gujarat,junagadh,100.0
+Uttar Pradesh,Balrampur,uttar pradesh,balrampur,100.0
+Uttar Pradesh,Bara Banki,uttar pradesh,bara banki,100.0
+Madhya Pradesh,Shivpuri,madhya pradesh,shivpuri,100.0
+Maharashtra,Beed,maharashtra,beed,100.0
+Uttar Pradesh,Shahjahanpur,uttar pradesh,shahjahanpur,100.0
+Gujarat,Jamnagar,gujarat,jamnagar,100.0
+Maharashtra,Chandrapur,maharashtra,chandrapur,100.0
+Chhattisgarh,Durg,chhattisgarh,durg,100.0
+Rajasthan,Sirohi,rajasthan,sirohi,100.0
+West Bengal,Alipurduar,west bengal,alipurduar,100.0
+Uttar Pradesh,Gonda,uttar pradesh,gonda,100.0
+Meghalaya,East Jaintia Hills,meghalaya,east jaintia hills,100.0
+Uttar Pradesh,Bareilly,uttar pradesh,bareilly,100.0
+Rajasthan,Bundi,rajasthan,bundi,100.0
+Maharashtra,Solapur,maharashtra,solapur,100.0
+Uttar Pradesh,Sitapur,uttar pradesh,sitapur,100.0
+Jharkhand,Dumka,jharkhand,dumka,100.0
+Uttar Pradesh,Sultanpur,uttar pradesh,sultanpur,100.0
+Assam,Karbi Anglong,assam,karbi anglong,100.0
+Rajasthan,Bikaner,rajasthan,bikaner,100.0
+Nagaland,Phek,nagaland,phek,100.0
+Madhya Pradesh,Raisen,madhya pradesh,raisen,100.0
+Uttar Pradesh,Shrawasti,uttar pradesh,shrawasti,100.0
+Madhya Pradesh,Jhabua,madhya pradesh,jhabua,100.0
+Tripura,Unakoti,tripura,unakoti,100.0
+Madhya Pradesh,Indore,madhya pradesh,indore,100.0
+Madhya Pradesh,Bhopal,madhya pradesh,bhopal,100.0
+Rajasthan,Dungarpur,rajasthan,dungarpur,100.0
+Uttar Pradesh,Chandauli,uttar pradesh,chandauli,100.0
+Rajasthan,Bharatpur,rajasthan,bharatpur,100.0
+Uttar Pradesh,Mainpuri,uttar pradesh,mainpuri,100.0
+Jharkhand,Godda,jharkhand,godda,100.0
+Uttar Pradesh,Muzaffarnagar,uttar pradesh,muzaffarnagar,100.0
+Uttar Pradesh,Siddharthnagar,uttar pradesh,siddharthnagar,100.0
+Madhya Pradesh,Datia,madhya pradesh,datia,100.0
+Tripura,West Tripura,tripura,west tripura,100.0
+Telangana,Medchal-malkajgiri,telangana,medchal malkajgiri,100.0
+Madhya Pradesh,Sagar,madhya pradesh,sagar,100.0
+Madhya Pradesh,Sheopur,madhya pradesh,sheopur,100.0
+Gujarat,Arvalli,gujarat,arvalli,100.0
+West Bengal,Malda,west bengal,malda,100.0
+Gujarat,Amreli,gujarat,amreli,100.0
+Rajasthan,Alwar,rajasthan,alwar,100.0
+Uttar Pradesh,Ambedkar Nagar,uttar pradesh,ambedkar nagar,100.0
+Tamil Nadu,Madurai,tamil nadu,madurai,100.0
+Uttar Pradesh,Pilibhit,uttar pradesh,pilibhit,100.0
+Mizoram,Champhai,mizoram,champhai,100.0
+Gujarat,Valsad,gujarat,valsad,100.0
+Jharkhand,Pakur,jharkhand,pakur,100.0
+Bihar,Vaishali,bihar,vaishali,100.0
+Madhya Pradesh,Vidisha,madhya pradesh,vidisha,100.0
+Assam,Biswanath,assam,biswanath,100.0
+Madhya Pradesh,Burhanpur,madhya pradesh,burhanpur,100.0
+Uttar Pradesh,Kaushambi,uttar pradesh,kaushambi,100.0
+Maharashtra,Pune,maharashtra,pune,100.0
+Bihar,Jehanabad,bihar,jehanabad,100.0
+Uttar Pradesh,Jalaun,uttar pradesh,jalaun,100.0
+Uttar Pradesh,Etah,uttar pradesh,etah,100.0
+Uttar Pradesh,Meerut,uttar pradesh,meerut,100.0
+Rajasthan,Baran,rajasthan,baran,100.0
+Punjab,Sangrur,punjab,sangrur,100.0
+Rajasthan,Karauli,rajasthan,karauli,100.0
+Gujarat,Anand,gujarat,anand,100.0
+Nagaland,Longleng,nagaland,longleng,100.0
+Chandigarh,Chandigarh,chandigarh,chandigarh,100.0
+Bihar,Jamui,bihar,jamui,100.0
+Madhya Pradesh,Panna,madhya pradesh,panna,100.0
+Meghalaya,East Garo Hills,meghalaya,east garo hills,100.0
+Rajasthan,Jhalawar,rajasthan,jhalawar,100.0
+Delhi,Shahdara,delhi,shahdara,100.0
+Karnataka,Kalaburagi,karnataka,kalaburagi,100.0
+Tamil Nadu,Thanjavur,tamil nadu,thanjavur,100.0
+Nagaland,Peren,nagaland,peren,100.0
+Nagaland,Tuensang,nagaland,tuensang,100.0
+Gujarat,Mahisagar,gujarat,mahisagar,100.0
+Punjab,Hoshiarpur,punjab,hoshiarpur,100.0
+Nagaland,Noklak,nagaland,noklak,100.0
+Chhattisgarh,Sukma,chhattisgarh,sukma,100.0
+Rajasthan,Ajmer,rajasthan,ajmer,100.0
+Maharashtra,Latur,maharashtra,latur,100.0
+Uttar Pradesh,Basti,uttar pradesh,basti,100.0
+Madhya Pradesh,Satna,madhya pradesh,satna,100.0
+Punjab,Gurdaspur,punjab,gurdaspur,100.0
+Jharkhand,Hazaribagh,jharkhand,hazaribagh,100.0
+Uttar Pradesh,Azamgarh,uttar pradesh,azamgarh,100.0
+Rajasthan,Udaipur,rajasthan,udaipur,100.0
+West Bengal,Kolkata,west bengal,kolkata,100.0
+Uttar Pradesh,Rampur,uttar pradesh,rampur,100.0
+Jharkhand,East Singhbhum,jharkhand,east singhbum,96.2962962962963
+Madhya Pradesh,Alirajpur,madhya pradesh,alirajpur,100.0
+Meghalaya,South West Garo Hills,meghalaya,south west garo hills,100.0
+Uttar Pradesh,Moradabad,uttar pradesh,moradabad,100.0
+Rajasthan,Kota,rajasthan,kota,100.0
+Madhya Pradesh,Dewas,madhya pradesh,dewas,100.0
+Gujarat,Navsari,gujarat,navsari,100.0
+Nagaland,Chumukedima,nagaland,chumoukedima,95.65217391304348
+Gujarat,Ahmedabad,gujarat,ahmedabad,100.0
+Odisha,Nabarangapur,odisha,nabarangpur,95.65217391304348
+Rajasthan,Pali,rajasthan,pali,100.0
+Uttar Pradesh,Amroha,uttar pradesh,amroha,100.0
+West Bengal,Dakshin Dinajpur,west bengal,dakshin dinajpur,100.0
+Uttar Pradesh,Bijnor,uttar pradesh,bijnor,100.0
+Tamil Nadu,Pudukkottai,tamil nadu,pudukkottai,100.0
+West Bengal,Kalimpong,west bengal,kalimpong,100.0
+Uttar Pradesh,Deoria,uttar pradesh,deoria,100.0
+Jammu and Kashmir,Baramula,jammu and kashmir,baramulla,94.11764705882352
+Bihar,Gopalganj,bihar,gopalganj,100.0
+Uttar Pradesh,Prayagraj,uttar pradesh,prayagraj,100.0
+Uttar Pradesh,Lalitpur,uttar pradesh,lalitpur,100.0
+Uttar Pradesh,Hapur,uttar pradesh,hapur,100.0
+Jammu and Kashmir,Jammu,jammu and kashmir,jammu,100.0
+Manipur,Bishnupur,manipur,bishnupur,100.0
+Bihar,Saharsa,bihar,saharsa,100.0
+Bihar,Arwal,bihar,arwal,100.0
+Uttar Pradesh,Hathras,uttar pradesh,hathras,100.0
+Mizoram,Lawngtlai,mizoram,lawngtlai,100.0
+Maharashtra,Nashik,maharashtra,nashik,100.0
+Maharashtra,Yavatmal,maharashtra,yavatmal,100.0
+Tamil Nadu,Cuddalore,tamil nadu,cuddalore,100.0
+Kerala,Kollam,kerala,kollam,100.0
+Punjab,Patiala,punjab,patiala,100.0
+Bihar,Katihar,bihar,katihar,100.0
+Kerala,Malappuram,kerala,malappuram,100.0
+West Bengal,Birbhum,west bengal,birbhum,100.0
+Bihar,Siwan,bihar,siwan,100.0
+Maharashtra,Dhule,maharashtra,dhule,100.0
+Maharashtra,Washim,maharashtra,washim,100.0
+Tamil Nadu,Coimbatore,tamil nadu,coimbatore,100.0
+Mizoram,Lunglei,mizoram,lunglei,100.0
+Manipur,Imphal West,manipur,imphal west,100.0
+Uttar Pradesh,Kushinagar,uttar pradesh,kushinagar,100.0
+Kerala,Thiruvananthapuram,kerala,thiruvananthapuram,100.0
+Maharashtra,Sangli,maharashtra,sangli,100.0
+Gujarat,Ahmadabad,gujarat,ahmedabad,100.0
+Bihar,Lakhisarai,bihar,lakhisarai,100.0
+Karnataka,Bengaluru Rural,karnataka,bengaluru rural,100.0
+West Bengal,24 Paraganas North,west bengal,north 24 parganas,97.14285714285714
+Assam,Dima Hasao,assam,dima hasao,100.0
+Bihar,Banka,bihar,banka,100.0
+Tamil Nadu,Salem,tamil nadu,salem,100.0
+The Dadra And Nagar Haveli And Daman And Diu,Dadra And Nagar Haveli,the dadra and nagar haveli and daman and diu,dadra and nagar haveli,100.0
+Haryana,Kaithal,haryana,kaithal,100.0
+Tamil Nadu,Vellore,tamil nadu,vellore,100.0
+Bihar,Nalanda,bihar,nalanda,100.0
+Rajasthan,Jaisalmer,rajasthan,jaisalmer,100.0
+Tamil Nadu,Kallakurichi,tamil nadu,kallakurichi,100.0
+Uttar Pradesh,Farrukhabad,uttar pradesh,farrukhabad,100.0
+Bihar,Araria,bihar,araria,100.0
+Haryana,Sonipat,haryana,sonipat,100.0
+Jharkhand,Chatra,jharkhand,chatra,100.0
+Chhattisgarh,Gaurella Pendra Marwahi,chhattisgarh,gaurela pendra marwahi,97.77777777777777
+Andhra Pradesh,Visakhapatanam,andhra pradesh,visakhapatnam,96.2962962962963
+Maharashtra,Buldhana,maharashtra,buldhana,100.0
+Maharashtra,Amravati,maharashtra,amravati,100.0
+Uttar Pradesh,Hardoi,uttar pradesh,hardoi,100.0
+Tripura,Dhalai,tripura,dhalai,100.0
+Kerala,Ernakulam,kerala,ernakulam,100.0
+Delhi,New Delhi,delhi,new delhi,100.0
+Rajasthan,Bhilwara,rajasthan,bhilwara,100.0
+Tamil Nadu,Ramanathapuram,tamil nadu,ramanathapuram,100.0
+Nagaland,Mon,nagaland,mon,100.0
+Karnataka,Raichur,karnataka,raichur,100.0
+Haryana,Rohtak,haryana,rohtak,100.0
+Jharkhand,Gumla,jharkhand,gumla,100.0
+Rajasthan,Barmer,rajasthan,barmer,100.0
+Haryana,Kurukshetra,haryana,kurukshetra,100.0
+Haryana,Nuh,haryana,nuh,100.0
+Madhya Pradesh,Ashoknagar,madhya pradesh,ashoknagar,100.0
+Kerala,Thrissur,kerala,thrissur,100.0
+Punjab,S.A.S Nagar,punjab,s a s nagar,100.0
+West Bengal,Purba Bardhaman,west bengal,purba bardhaman,100.0
+Haryana,Ambala,haryana,ambala,100.0
+Haryana,Panipat,haryana,panipat,100.0
+Bihar,Darbhanga,bihar,darbhanga,100.0
+Uttar Pradesh,Ayodhya,uttar pradesh,ayodhya,100.0
+Jharkhand,Khunti,jharkhand,khunti,100.0
+Telangana,Medchal Malkajgiri,telangana,medchal malkajgiri,100.0
+Assam,Sivasagar,assam,sivasagar,100.0
+Haryana,Hisar,haryana,hisar,100.0
+Tamil Nadu,Sivaganga,tamil nadu,sivaganga,100.0
+Arunachal Pradesh,West Kameng,arunachal pradesh,west kameng,100.0
+Himachal Pradesh,Kullu,himachal pradesh,kullu,100.0
+Odisha,Khordha,odisha,khordha,100.0
+Tamil Nadu,Chengalpattu,tamil nadu,chengalpattu,100.0
+Rajasthan,Jalore,rajasthan,jalore,100.0
+Bihar,Nawada,bihar,nawada,100.0
+West Bengal,Hooghly,west bengal,hooghly,100.0
+West Bengal,24 Paraganas South,west bengal,south 24 parganas,97.14285714285714
+Tamil Nadu,Chennai,tamil nadu,chennai,100.0
+Gujarat,Surendranagar,gujarat,surendranagar,100.0
+Maharashtra,Mumbai,maharashtra,mumbai,100.0
+Odisha,Nabarangpur,odisha,nabarangpur,100.0
+Gujarat,Sabar Kantha,gujarat,sabar kantha,100.0
+Nagaland,Wokha,nagaland,wokha,100.0
+Jharkhand,West Singhbhum,jharkhand,west singhbhum,100.0
+Tripura,Sepahijala,tripura,sepahijala,100.0
+Bihar,Samastipur,bihar,samastipur,100.0
+Nagaland,Zunheboto,nagaland,zunheboto,100.0
+Jharkhand,East Singhbum,jharkhand,east singhbum,100.0
+Uttar Pradesh,Sambhal,uttar pradesh,sambhal,100.0
+Rajasthan,Chittorgarh,rajasthan,chittorgarh,100.0
+Gujarat,Panch Mahals,gujarat,panch mahals,100.0
+Karnataka,Bidar,karnataka,bidar,100.0
+Rajasthan,Tonk,rajasthan,tonk,100.0
+Arunachal Pradesh,Longding,arunachal pradesh,longding,100.0
+Uttar Pradesh,Jhansi,uttar pradesh,jhansi,100.0
+West Bengal,Howrah,west bengal,howrah,100.0
+Chhattisgarh,Raigarh,chhattisgarh,raigarh,100.0
+Jharkhand,Giridih,jharkhand,giridih,100.0
+Maharashtra,Akola,maharashtra,akola,100.0
+Goa,North Goa,goa,north goa,100.0
+Karnataka,Vijayapura,karnataka,vijayapura,100.0
+Bihar,Begusarai,bihar,begusarai,100.0
+Telangana,Ranga Reddy,telangana,ranga reddy,100.0
+Tamil Nadu,Thiruvallur,tamil nadu,thiruvallur,100.0
+Telangana,Bhadradri Kothagudem,telangana,bhadradri kothagudem,100.0
+Rajasthan,Hanumangarh,rajasthan,hanumangarh,100.0
+Kerala,Kannur,kerala,kannur,100.0
+Punjab,Tarn Taran,punjab,tarn taran,100.0
+Assam,Majuli,assam,majuli,100.0
+Madhya Pradesh,Balaghat,madhya pradesh,balaghat,100.0
+Nagaland,Kiphire,nagaland,kiphire,100.0
+West Bengal,Dinajpur Dakshin,west bengal,dakshin dinajpur,100.0
+Jharkhand,Dhanbad,jharkhand,dhanbad,100.0
+Uttar Pradesh,Kasganj,uttar pradesh,kasganj,100.0
+Jammu And Kashmir,Shopian,jammu and kashmir,shopian,100.0
+Madhya Pradesh,Sehore,madhya pradesh,sehore,100.0
+Uttar Pradesh,Kannauj,uttar pradesh,kannauj,100.0
+Chhattisgarh,Bilaspur,chhattisgarh,bilaspur,100.0
+Mizoram,Kolasib,mizoram,kolasib,100.0
+Rajasthan,Sawai Madhopur,rajasthan,sawai madhopur,100.0
+Tripura,North Tripura,tripura,north tripura,100.0
+Uttar Pradesh,Kushi Nagar,uttar pradesh,kushinagar,95.23809523809523
+Andhra Pradesh,Prakasam,andhra pradesh,prakasam,100.0
+Bihar,Bhojpur,bihar,bhojpur,100.0
+Jammu And Kashmir,Doda,jammu and kashmir,doda,100.0
+Nagaland,Mokokchung,nagaland,mokokchung,100.0
+Tripura,Gomati,tripura,gomati,100.0
+Andhra Pradesh,Krishna,andhra pradesh,krishna,100.0
+Andhra Pradesh,Kurnool,andhra pradesh,kurnool,100.0
+Andhra Pradesh,Nandyal,andhra pradesh,nandyal,100.0
+Andhra Pradesh,Palnadu,andhra pradesh,palnadu,100.0
+Andhra Pradesh,Sri Potti Sriramulu Nellore,andhra pradesh,sri potti sriramulu nellore,100.0
+Andhra Pradesh,Sri Sathya Sai,andhra pradesh,sri sathya sai,100.0
+Andhra Pradesh,Srikakulam,andhra pradesh,srikakulam,100.0
+Andhra Pradesh,Tirupati,andhra pradesh,tirupati,100.0
+Andhra Pradesh,Visakhapatnam,andhra pradesh,visakhapatnam,100.0
+Andhra Pradesh,Vizianagaram,andhra pradesh,vizianagaram,100.0
+Andhra Pradesh,West Godavari,andhra pradesh,west godavari,100.0
+Arunachal Pradesh,Changlang,arunachal pradesh,changlang,100.0
+Arunachal Pradesh,East Kameng,arunachal pradesh,east kameng,100.0
+Arunachal Pradesh,Tawang,arunachal pradesh,tawang,100.0
+Arunachal Pradesh,West Siang,arunachal pradesh,west siang,100.0
+Assam,Bajali,assam,bajali,100.0
+Assam,Sribhumi,assam,sribhumi,100.0
+Bihar,Aurangabad,bihar,aurangabad,100.0
+Bihar,Buxar,bihar,buxar,100.0
+Bihar,Khagaria,bihar,khagaria,100.0
+Bihar,Kishanganj,bihar,kishanganj,100.0
+Bihar,Madhepura,bihar,madhepura,100.0
+Bihar,Rohtas,bihar,rohtas,100.0
+Bihar,Sheohar,bihar,sheohar,100.0
+Bihar,Supaul,bihar,supaul,100.0
+Chhattisgarh,Bastar,chhattisgarh,bastar,100.0
+Chhattisgarh,Bemetara,chhattisgarh,bemetara,100.0
+Chhattisgarh,Gariyaband,chhattisgarh,gariyaband,100.0
+Chhattisgarh,Jashpur,chhattisgarh,jashpur,100.0
+Chhattisgarh,Kondagaon,chhattisgarh,kondagaon,100.0
+Chhattisgarh,Korba,chhattisgarh,korba,100.0
+Chhattisgarh,Rajnandgaon,chhattisgarh,rajnandgaon,100.0
+Chhattisgarh,Sakti,chhattisgarh,sakti,100.0
+Chhattisgarh,Sarangarh-Bilaigarh,chhattisgarh,sarangarh bilaigarh,100.0
+Chhattisgarh,Surajpur,chhattisgarh,surajpur,100.0
+Chhattisgarh,Surguja,chhattisgarh,surguja,100.0
+Goa,South Goa,goa,south goa,100.0
+Gujarat,Narmada,gujarat,narmada,100.0
+Haryana,Bhiwani,haryana,bhiwani,100.0
+Haryana,Charkhi Dadri,haryana,charkhi dadri,100.0
+Haryana,Fatehabad,haryana,fatehabad,100.0
+Haryana,Jhajjar,haryana,jhajjar,100.0
+Haryana,Jind,haryana,jind,100.0
+Haryana,Karnal,haryana,karnal,100.0
+Haryana,Mahendragarh,haryana,mahendragarh,100.0
+Haryana,Rewari,haryana,rewari,100.0
+Haryana,Sirsa,haryana,sirsa,100.0
+Himachal Pradesh,Bilaspur,himachal pradesh,bilaspur,100.0
+Himachal Pradesh,Hamirpur,himachal pradesh,hamirpur,100.0
+Himachal Pradesh,Kangra,himachal pradesh,kangra,100.0
+Himachal Pradesh,Mandi,himachal pradesh,mandi,100.0
+Himachal Pradesh,Sirmaur,himachal pradesh,sirmaur,100.0
+Himachal Pradesh,Solan,himachal pradesh,solan,100.0
+Himachal Pradesh,Una,himachal pradesh,una,100.0
+Jammu and Kashmir,Anantnag,jammu and kashmir,anantnag,100.0
+Jammu and Kashmir,Budgam,jammu and kashmir,budgam,100.0
+Jammu and Kashmir,Doda,jammu and kashmir,doda,100.0
+Jammu and Kashmir,Kathua,jammu and kashmir,kathua,100.0
+Jammu and Kashmir,Kupwara,jammu and kashmir,kupwara,100.0
+Jammu and Kashmir,Pulwama,jammu and kashmir,pulwama,100.0
+Jammu and Kashmir,Rajouri,jammu and kashmir,rajouri,100.0
+Jammu and Kashmir,Ramban,jammu and kashmir,ramban,100.0
+Jammu and Kashmir,Reasi,jammu and kashmir,reasi,100.0
+Jammu and Kashmir,Samba,jammu and kashmir,samba,100.0
+Jammu and Kashmir,Srinagar,jammu and kashmir,srinagar,100.0
+Jammu and Kashmir,Udhampur,jammu and kashmir,udhampur,100.0
+Jharkhand,Bokaro,jharkhand,bokaro,100.0
+Jharkhand,Garhwa,jharkhand,garhwa,100.0
+Jharkhand,Garhwa *,jharkhand,garhwa,100.0
+Jharkhand,Hazaribag,jharkhand,hazaribagh,100.0
+Jharkhand,Jamtara,jharkhand,jamtara,100.0
+Jharkhand,Latehar,jharkhand,latehar,100.0
+Jharkhand,Palamau,jharkhand,palamu,92.3076923076923
+Jharkhand,Palamu,jharkhand,palamu,100.0
+Jharkhand,Ramgarh,jharkhand,ramgarh,100.0
+Jharkhand,Sahebganj,jharkhand,sahebganj,100.0
+Jharkhand,Seraikela-Kharsawan,jharkhand,saraikela kharsawan,94.73684210526316
+Jharkhand,Seraikela-kharsawan,jharkhand,saraikela kharsawan,94.73684210526316
+Jharkhand,Simdega,jharkhand,simdega,100.0
+Karnataka,Bagalkot,karnataka,bagalkote,94.11764705882352
+Karnataka,Bagalkot *,karnataka,bagalkote,94.11764705882352
+Karnataka,Ballari,karnataka,ballari,100.0
+Karnataka,Belagavi,karnataka,belagavi,100.0
+Karnataka,Belgaum,karnataka,belagavi,100.0
+Karnataka,Bellary,karnataka,ballari,100.0
+Karnataka,Bijapur,karnataka,vijayapura,100.0
+Karnataka,Chamarajanagar,karnataka,chamarajanagar,100.0
+Karnataka,Chamrajanagar,karnataka,chamarajanagar,96.2962962962963
+Karnataka,Chamrajnagar,karnataka,chamarajanagar,92.3076923076923
+Karnataka,Chikkaballapur,karnataka,chikkaballapura,96.55172413793103
+Karnataka,Chikkamagaluru,karnataka,chikkamagaluru,100.0
+Karnataka,Chitradurga,karnataka,chitradurga,100.0
+Karnataka,Dakshina Kannada,karnataka,dakshina kannada,100.0
+Karnataka,Davanagere,karnataka,davanagere,100.0
+Karnataka,Davangere,karnataka,davanagere,94.73684210526316
+Karnataka,Dharwad,karnataka,dharwad,100.0
+Karnataka,Gadag,karnataka,gadag,100.0
+Karnataka,Gadag *,karnataka,gadag,100.0
+Karnataka,Gulbarga,karnataka,kalaburagi,100.0
+Karnataka,Hassan,karnataka,hassan,100.0
+Karnataka,Haveri,karnataka,haveri,100.0
+Karnataka,Kodagu,karnataka,kodagu,100.0
+Karnataka,Kolar,karnataka,kolar,100.0
+Karnataka,Koppal,karnataka,koppal,100.0
+Karnataka,Mandya,karnataka,mandya,100.0
+Karnataka,Mysore,karnataka,mysuru,100.0
+Karnataka,Shimoga,karnataka,shivamogga,100.0
+Karnataka,Shivamogga,karnataka,shivamogga,100.0
+Karnataka,Tumakuru,karnataka,tumakuru,100.0
+Karnataka,Tumkur,karnataka,tumakuru,100.0
+Karnataka,Udupi,karnataka,udupi,100.0
+Karnataka,Uttara Kannada,karnataka,uttara kannada,100.0
+Karnataka,Vijayanagara,karnataka,vijayanagara,100.0
+Kerala,Alappuzha,kerala,alappuzha,100.0
+Kerala,Idukki,kerala,idukki,100.0
+Kerala,Kasaragod,kerala,kasaragod,100.0
+Kerala,Kasargod,kerala,kasaragod,100.0
+Kerala,Kottayam,kerala,kottayam,100.0
+Kerala,Kozhikode,kerala,kozhikode,100.0
+Kerala,Palakkad,kerala,palakkad,100.0
+Kerala,Pathanamthitta,kerala,pathanamthitta,100.0
+Kerala,Wayanad,kerala,wayanad,100.0
+Ladakh,Kargil,ladakh,kargil,100.0
+Madhya Pradesh,Agar Malwa,madhya pradesh,agar malwa,100.0
+Madhya Pradesh,Anuppur,madhya pradesh,anuppur,100.0
+Madhya Pradesh,Chhindwara,madhya pradesh,chhindwara,100.0
+Madhya Pradesh,Damoh,madhya pradesh,damoh,100.0
+Madhya Pradesh,Dindori,madhya pradesh,dindori,100.0
+Madhya Pradesh,Harda,madhya pradesh,harda,100.0
+Madhya Pradesh,Maihar,madhya pradesh,maihar,100.0
+Madhya Pradesh,Mandla,madhya pradesh,mandla,100.0
+Madhya Pradesh,Mandsaur,madhya pradesh,mandsaur,100.0
+Madhya Pradesh,Narmadapuram,madhya pradesh,narmadapuram,100.0
+Madhya Pradesh,Narsimhapur,madhya pradesh,narsimhapur,100.0
+Madhya Pradesh,Neemuch,madhya pradesh,neemuch,100.0
+Madhya Pradesh,Niwari,madhya pradesh,niwari,100.0
+Madhya Pradesh,Rajgarh,madhya pradesh,rajgarh,100.0
+Madhya Pradesh,Ratlam,madhya pradesh,ratlam,100.0
+Madhya Pradesh,Rewa,madhya pradesh,rewa,100.0
+Madhya Pradesh,Seoni,madhya pradesh,seoni,100.0
+Madhya Pradesh,Shahdol,madhya pradesh,shahdol,100.0
+Madhya Pradesh,Shajapur,madhya pradesh,shajapur,100.0
+Madhya Pradesh,Sidhi,madhya pradesh,sidhi,100.0
+Madhya Pradesh,Singrauli,madhya pradesh,singrauli,100.0
+Madhya Pradesh,Tikamgarh,madhya pradesh,tikamgarh,100.0
+Madhya Pradesh,Ujjain,madhya pradesh,ujjain,100.0
+Maharashtra,Bhandara,maharashtra,bhandara,100.0
+Maharashtra,Buldana,maharashtra,buldhana,100.0
+Maharashtra,Chhatrapati Sambhajinagar,maharashtra,chhatrapati sambhajinagar,100.0
+Maharashtra,Gadchiroli,maharashtra,gadchiroli,100.0
+Maharashtra,Gondiya,maharashtra,gondia,92.3076923076923
+Maharashtra,Jalna,maharashtra,jalna,100.0
+Maharashtra,Kolhapur,maharashtra,kolhapur,100.0
+Maharashtra,Ratnagiri,maharashtra,ratnagiri,100.0
+Maharashtra,Sindhudurg,maharashtra,sindhudurg,100.0
+Maharashtra,Wardha,maharashtra,wardha,100.0
+Manipur,Senapati,manipur,senapati,100.0
+Manipur,Tamenglong,manipur,tamenglong,100.0
+Mizoram,Aizawl,mizoram,aizawl,100.0
+Odisha,Angul,odisha,angul,100.0
+Andaman and Nicobar Islands,Nicobar,andaman and nicobar islands,nicobars,93.33333333333333
+Andaman and Nicobar Islands,South Andaman,andaman and nicobar islands,south andamans,96.2962962962963
+Andhra Pradesh,Alluri Sitharama Raju,andhra pradesh,alluri sitharama raju,100.0
+Andhra Pradesh,Anakapalli,andhra pradesh,anakapalli,100.0
+Andhra Pradesh,Ananthapuramu,andhra pradesh,ananthapuramu,100.0
+Andhra Pradesh,Bapatla,andhra pradesh,bapatla,100.0
+Andhra Pradesh,Chittoor,andhra pradesh,chittoor,100.0
+Andhra Pradesh,Dr. B. R. Ambedkar Konaseema,andhra pradesh,dr b r ambedkar konaseema,100.0
+Andhra Pradesh,East Godavari,andhra pradesh,east godavari,100.0
+Andhra Pradesh,Eluru,andhra pradesh,eluru,100.0
+Andhra Pradesh,Guntur,andhra pradesh,guntur,100.0
+Andhra Pradesh,Kakinada,andhra pradesh,kakinada,100.0
+Odisha,Balangir,odisha,balangir,100.0
+Odisha,Bargarh,odisha,bargarh,100.0
+Odisha,Bhadrak,odisha,bhadrak,100.0
+Odisha,Boudh,odisha,boudh,100.0
+Odisha,Cuttack,odisha,cuttack,100.0
+Odisha,Dhenkanal,odisha,dhenkanal,100.0
+Odisha,Gajapati,odisha,gajapati,100.0
+Odisha,Ganjam,odisha,ganjam,100.0
+Odisha,JAJPUR,odisha,jajpur,100.0
+Odisha,Jagatsinghapur,odisha,jagatsinghapur,100.0
+Odisha,Jagatsinghpur,odisha,jagatsinghapur,96.2962962962963
+Odisha,Jajapur,odisha,jajpur,92.3076923076923
+Odisha,Kalahandi,odisha,kalahandi,100.0
+Odisha,Kandhamal,odisha,kandhamal,100.0
+Odisha,Kendrapara,odisha,kendrapara,100.0
+Odisha,Khorda,odisha,khordha,92.3076923076923
+Odisha,Koraput,odisha,koraput,100.0
+Odisha,Malkangiri,odisha,malkangiri,100.0
+Odisha,Mayurbhanj,odisha,mayurbhanj,100.0
+Odisha,Nayagarh,odisha,nayagarh,100.0
+Odisha,Nuapada,odisha,nuapada,100.0
+Odisha,Puri,odisha,puri,100.0
+Odisha,Rayagada,odisha,rayagada,100.0
+Odisha,Sambalpur,odisha,sambalpur,100.0
+Odisha,Sundargarh,odisha,sundargarh,100.0
+Puducherry,Karaikal,puducherry,karaikal,100.0
+Puducherry,Puducherry,puducherry,puducherry,100.0
+Punjab,Barnala,punjab,barnala,100.0
+Punjab,Bathinda,punjab,bathinda,100.0
+Punjab,Faridkot,punjab,faridkot,100.0
+Punjab,Fatehgarh Sahib,punjab,fatehgarh sahib,100.0
+Punjab,Ferozepur,punjab,ferozepur,100.0
+Punjab,Jalandhar,punjab,jalandhar,100.0
+Punjab,Malerkotla,punjab,malerkotla,100.0
+Punjab,Mansa,punjab,mansa,100.0
+Punjab,Pathankot,punjab,pathankot,100.0
+Punjab,Rupnagar,punjab,rupnagar,100.0
+Punjab,Shaheed Bhagat Singh Nagar,punjab,shahid bhagat singh nagar,94.11764705882352
+Punjab,Sri Muktsar Sahib,punjab,sri muktsar sahib,100.0
+Rajasthan,Banswara,rajasthan,banswara,100.0
+Rajasthan,Dausa,rajasthan,dausa,100.0
+Rajasthan,Ganganagar,rajasthan,ganganagar,100.0
+Rajasthan,Jhunjhunun,rajasthan,jhunjhunu,100.0
+Rajasthan,Pratapgarh,rajasthan,pratapgarh,100.0
+Rajasthan,Rajsamand,rajasthan,rajsamand,100.0
+Tamil Nadu,Ariyalur,tamil nadu,ariyalur,100.0
+Tamil Nadu,Dharmapuri,tamil nadu,dharmapuri,100.0
+Tamil Nadu,Dindigul,tamil nadu,dindigul,100.0
+Tamil Nadu,Erode,tamil nadu,erode,100.0
+Tamil Nadu,Kanniyakumari,tamil nadu,kanniyakumari,100.0
+Tamil Nadu,Karur,tamil nadu,karur,100.0
+Tamil Nadu,Krishnagiri,tamil nadu,krishnagiri,100.0
+Tamil Nadu,Mayiladuthurai,tamil nadu,mayiladuthurai,100.0
+Tamil Nadu,Nagapattinam,tamil nadu,nagapattinam,100.0
+Tamil Nadu,Namakkal,tamil nadu,namakkal,100.0
+Tamil Nadu,Perambalur,tamil nadu,perambalur,100.0
+Tamil Nadu,Ranipet,tamil nadu,ranipet,100.0
+Tamil Nadu,Tenkasi,tamil nadu,tenkasi,100.0
+Tamil Nadu,The Nilgiris,tamil nadu,the nilgiris,100.0
+Tamil Nadu,Theni,tamil nadu,theni,100.0
+Tamil Nadu,Thiruvarur,tamil nadu,thiruvarur,100.0
+Tamil Nadu,Thoothukkudi,tamil nadu,thoothukkudi,100.0
+Tamil Nadu,Tiruchirappalli,tamil nadu,tiruchirappalli,100.0
+Tamil Nadu,Tirunelveli,tamil nadu,tirunelveli,100.0
+Tamil Nadu,Tiruppur,tamil nadu,tiruppur,100.0
+Tamil Nadu,Tiruvallur,tamil nadu,thiruvallur,95.23809523809523
+Tamil Nadu,Tiruvannamalai,tamil nadu,tiruvannamalai,100.0
+Tamil Nadu,Viluppuram,tamil nadu,viluppuram,100.0
+Tamil Nadu,Virudhunagar,tamil nadu,virudhunagar,100.0
+Telangana,Adilabad,telangana,adilabad,100.0
+Telangana,Hanumakonda,telangana,hanumakonda,100.0
+Telangana,Jagitial,telangana,jagitial,100.0
+Telangana,Jangoan,telangana,jangoan,100.0
+Telangana,Jayashankar Bhupalpally,telangana,jayashankar bhupalapally,97.87234042553192
+Telangana,Jogulamba Gadwal,telangana,jogulamba gadwal,100.0
+Telangana,Kamareddy,telangana,kamareddy,100.0
+Telangana,Karimnagar,telangana,karimnagar,100.0
+Telangana,Khammam,telangana,khammam,100.0
+Telangana,Mahabubabad,telangana,mahabubabad,100.0
+Telangana,Mahabubnagar,telangana,mahabubnagar,100.0
+Telangana,Mancherial,telangana,mancherial,100.0
+Telangana,Medak,telangana,medak,100.0
+Telangana,Medchal−malkajgiri,telangana,medchal malkajgiri,100.0
+Telangana,Mulugu,telangana,mulugu,100.0
+Telangana,Nagarkurnool,telangana,nagarkurnool,100.0
+Telangana,Nalgonda,telangana,nalgonda,100.0
+Telangana,Narayanpet,telangana,narayanpet,100.0
+Telangana,Nirmal,telangana,nirmal,100.0
+Telangana,Nizamabad,telangana,nizamabad,100.0
+Telangana,Peddapalli,telangana,peddapalli,100.0
+Telangana,Rajanna Sircilla,telangana,rajanna sircilla,100.0
+Telangana,Sangareddy,telangana,sangareddy,100.0
+Telangana,Siddipet,telangana,siddipet,100.0
+Telangana,Suryapet,telangana,suryapet,100.0
+Telangana,Vikarabad,telangana,vikarabad,100.0
+Telangana,Wanaparthy,telangana,wanaparthy,100.0
+Telangana,Warangal,telangana,warangal,100.0
+Tripura,Khowai,tripura,khowai,100.0
+Tripura,South Tripura,tripura,south tripura,100.0
+Uttar Pradesh,Amethi,uttar pradesh,amethi,100.0
+Uttar Pradesh,Auraiya,uttar pradesh,auraiya,100.0
+Uttar Pradesh,Ballia,uttar pradesh,ballia,100.0
+Uttar Pradesh,Bhadohi,uttar pradesh,bhadohi,100.0
+Uttar Pradesh,Chitrakoot,uttar pradesh,chitrakoot,100.0
+Uttar Pradesh,Ghazipur,uttar pradesh,ghazipur,100.0
+Uttar Pradesh,Mahoba,uttar pradesh,mahoba,100.0
+Uttar Pradesh,Mau,uttar pradesh,mau,100.0
+Uttar Pradesh,Mirzapur,uttar pradesh,mirzapur,100.0
+Uttar Pradesh,Pratapgarh,uttar pradesh,pratapgarh,100.0
+Uttar Pradesh,Rae Bareli,uttar pradesh,rae bareli,100.0
+Uttar Pradesh,Sant Kabir Nagar,uttar pradesh,sant kabir nagar,100.0
+Uttar Pradesh,Sonbhadra,uttar pradesh,sonbhadra,100.0
+Uttarakhand,Almora,uttarakhand,almora,100.0
+Uttarakhand,Bageshwar,uttarakhand,bageshwar,100.0
+Uttarakhand,Chamoli,uttarakhand,chamoli,100.0
+Uttarakhand,Pauri Garhwal,uttarakhand,pauri garhwal,100.0
+Uttarakhand,Pithoragarh,uttarakhand,pithoragarh,100.0
+Uttarakhand,Rudraprayag,uttarakhand,rudraprayag,100.0
+Uttarakhand,Tehri Garhwal,uttarakhand,tehri garhwal,100.0
+Uttarakhand,Udham Singh Nagar,uttarakhand,udham singh nagar,100.0
+Uttarakhand,Uttarkashi,uttarakhand,uttarkashi,100.0
+West Bengal,Bankura,west bengal,bankura,100.0
+West Bengal,Murshidabad,west bengal,murshidabad,100.0
+West Bengal,Paschim Bardhaman,west bengal,paschim bardhaman,100.0
+West Bengal,Paschim Medinipur,west bengal,paschim medinipur,100.0
+West Bengal,Purba Medinipur,west bengal,purba medinipur,100.0
+West Bengal,Purulia,west bengal,purulia,100.0
+West Bengal,Puruliya,west bengal,purulia,93.33333333333333
+West Bengal,South 24 Parganas,west bengal,south 24 parganas,100.0
+Andhra Pradesh,Parvathipuram Manyam,andhra pradesh,parvathipuram manyam,100.0
+Arunachal Pradesh,Kurung Kumey,arunachal pradesh,kurung kumey,100.0
+Arunachal Pradesh,Lohit,arunachal pradesh,lohit,100.0
+Arunachal Pradesh,Lower Dibang Valley,arunachal pradesh,lower dibang valley,100.0
+Arunachal Pradesh,Papum Pare,arunachal pradesh,papum pare,100.0
+Arunachal Pradesh,Upper Siang,arunachal pradesh,upper siang,100.0
+Bihar,Purba Champaran,bihar,purbi champaran,93.33333333333333
+Bihar,Purnea,bihar,purnia,100.0
+Bihar,Sheikhpura,bihar,sheikhpura,100.0
+Chhattisgarh,Balod,chhattisgarh,balod,100.0
+Chhattisgarh,Dhamtari,chhattisgarh,dhamtari,100.0
+Chhattisgarh,Gaurela-pendra-marwahi,chhattisgarh,gaurela pendra marwahi,100.0
+Chhattisgarh,Janjgir-champa,chhattisgarh,janjgir champa,100.0
+Chhattisgarh,Kabeerdham,chhattisgarh,kabeerdham,100.0
+Chhattisgarh,Khairagarh Chhuikhadan Gandai,chhattisgarh,khairagarh chhuikhadan gandai,100.0
+Chhattisgarh,Mahasamund,chhattisgarh,mahasamund,100.0
+Chhattisgarh,Mohla-Manpur-Ambagarh Chouki,chhattisgarh,mohla manpur ambagarh chouki,100.0
+Chhattisgarh,Mungeli,chhattisgarh,mungeli,100.0
+Chhattisgarh,Narayanpur,chhattisgarh,narayanpur,100.0
+Haryana,Palwal,haryana,palwal,100.0
+Himachal Pradesh,Chamba,himachal pradesh,chamba,100.0
+Himachal Pradesh,Shimla,himachal pradesh,shimla,100.0
+Jammu and Kashmir,Ganderbal,jammu and kashmir,ganderbal,100.0
+Karnataka,yadgir,karnataka,yadgir,100.0
+Madhya Pradesh,Harda *,madhya pradesh,harda,100.0
+Madhya Pradesh,Mauganj,madhya pradesh,mauganj,100.0
+Madhya Pradesh,Umaria,madhya pradesh,umaria,100.0
+Maharashtra,Mumbai( Sub Urban ),maharashtra,mumbai suburban,96.7741935483871
+Maharashtra,Nandurbar *,maharashtra,nandurbar,100.0
+Manipur,Imphal East,manipur,imphal east,100.0
+Manipur,Thoubal,manipur,thoubal,100.0
+Manipur,Ukhrul,manipur,ukhrul,100.0
+Meghalaya,Eastern West Khasi Hills,meghalaya,eastern west khasi hills,100.0
+Mizoram,Mamit,mizoram,mamit,100.0
+Mizoram,Serchhip,mizoram,serchhip,100.0
+Andaman and Nicobar Islands,North And Middle Andaman,andaman and nicobar islands,north and middle andaman,100.0
+Andhra Pradesh,Annamayya,andhra pradesh,annamayya,100.0
+Telangana,Rangareddy,telangana,ranga reddy,95.23809523809523
+Uttar Pradesh,Bulandshahar,uttar pradesh,bulandshahr,95.65217391304348
+Uttar Pradesh,Hamirpur,uttar pradesh,hamirpur,100.0
+Odisha,Jharsuguda,odisha,jharsuguda,100.0
+Punjab,Fazilka,punjab,fazilka,100.0
+Punjab,Moga,punjab,moga,100.0
+Manipur,Chandel,manipur,chandel,100.0
+Manipur,Kakching,manipur,kakching,100.0
+Rajasthan,Jhunjhunu,rajasthan,jhunjhunu,100.0
+Arunachal Pradesh,Lower Subansiri,arunachal pradesh,lower subansiri,100.0
+Arunachal Pradesh,Namsai,arunachal pradesh,namsai,100.0
+Bihar,Sheikpura,bihar,sheikhpura,100.0
+Chhattisgarh,Dakshin Bastar Dantewada,chhattisgarh,dakshin bastar dantewada,100.0
+Haryana,Panchkula,haryana,panchkula,100.0
+Jammu and Kashmir,Kishtwar,jammu and kashmir,kishtwar,100.0
+Madhya Pradesh,Pandhurna,madhya pradesh,pandhurna,100.0
+Maharashtra,Gondiya *,maharashtra,gondia,92.3076923076923
+WEST BENGAL,HOOGHLY,west bengal,hooghly,100.0
+Nagaland,Meluri,nagaland,meluri,100.0
+Rajasthan,Dhaulpur,rajasthan,dholpur,100.0
+Arunachal Pradesh,Anjaw,arunachal pradesh,anjaw,100.0
+Arunachal Pradesh,East Siang,arunachal pradesh,east siang,100.0
+Jharkhand,Koderma,jharkhand,koderma,100.0
+Karnataka,Chamarajanagar *,karnataka,chamarajanagar,100.0
+Maharashtra,Dharashiv,maharashtra,dharashiv,100.0
+Maharashtra,Gondia,maharashtra,gondia,100.0
+Tripura,Dhalai  *,tripura,dhalai,100.0
+Jammu and Kashmir,Kulgam,jammu and kashmir,kulgam,100.0
+Manipur,Jiribam,manipur,jiribam,100.0
+Mizoram,Saitual,mizoram,saitual,100.0
+Odisha,NUAPADA,odisha,nuapada,100.0
+Arunachal Pradesh,Kra Daadi,arunachal pradesh,kra daadi,100.0
+Arunachal Pradesh,Upper Subansiri,arunachal pradesh,upper subansiri,100.0
+Uttarakhand,Champawat,uttarakhand,champawat,100.0
+West  Bengal,Hooghly,west bengal,hooghly,100.0
+Arunachal Pradesh,Kamle,arunachal pradesh,kamle,100.0
+Karnataka,Haveri *,karnataka,haveri,100.0
+Nagaland,Shamator,nagaland,shamator,100.0
+West Bengal,NADIA,west bengal,nadia,100.0
+Chhattisgarh,Uttar Bastar Kanker,chhattisgarh,uttar bastar kanker,100.0
+Bihar,Samstipur,bihar,samastipur,94.73684210526316
+Himachal Pradesh,Kinnaur,himachal pradesh,kinnaur,100.0
+Arunachal Pradesh,Siang,arunachal pradesh,siang,100.0
+Arunachal Pradesh,Tirap,arunachal pradesh,tirap,100.0
+Sikkim,Namchi,sikkim,namchi,100.0
+West Bengal,HOWRAH,west bengal,howrah,100.0
+Uttarakhand,Hardwar,uttarakhand,haridwar,93.33333333333333
+Nagaland,Niuland,nagaland,niuland,100.0
+Arunachal Pradesh,Shi-yomi,arunachal pradesh,shi yomi,100.0
+Mizoram,Khawzawl,mizoram,khawzawl,100.0
+Chhattisgarh,Janjgir - Champa,chhattisgarh,janjgir champa,100.0
+Himachal Pradesh,Lahul and Spiti,himachal pradesh,lahaul and spiti,96.7741935483871
+Chhattisgarh,Janjgir Champa,chhattisgarh,janjgir champa,100.0
+Maharashtra,Washim *,maharashtra,washim,100.0
+Arunachal Pradesh,Lower Siang,arunachal pradesh,lower siang,100.0
+Haryana,Yamunanagar,haryana,yamunanagar,100.0
+Haryana,Jhajjar *,haryana,jhajjar,100.0
+Odisha,jajpur,odisha,jajpur,100.0
+Karnataka,Bengaluru South,karnataka,bengaluru south,100.0
+West Bengal,MALDA,west bengal,malda,100.0
+Tamil Nadu,Tirupathur,tamil nadu,tirupathur,100.0
+Arunachal Pradesh,Dibang Valley,arunachal pradesh,dibang valley,100.0
+West bengal,hooghly,west bengal,hooghly,100.0
+Rajasthan,Deeg ,rajasthan,deeg,100.0
+Arunachal Pradesh,Leparada,arunachal pradesh,leparada,100.0
+Telangana,Medchal?malkajgiri,telangana,medchal malkajgiri,100.0
+Chhattisgarh,Mohalla-Manpur-Ambagarh Chowki,chhattisgarh,mohla manpur ambagarh chouki,93.10344827586206
+West Bengal,hooghly,west bengal,hooghly,100.0
+Nagaland,Tseminyu,nagaland,tseminyu,100.0
+Odisha,Jajpur,odisha,jajpur,100.0
+Uttar Pradesh,Mahrajganj,uttar pradesh,mahrajganj,100.0
+Mizoram,Hnahthial,mizoram,hnahthial,100.0
+Arunachal Pradesh,Pakke Kessang,arunachal pradesh,pakke kessang,100.0
+andhra pradesh,chittoor,andhra pradesh,chittoor,100.0
+Uttar Pradesh,Kushinagar *,uttar pradesh,kushinagar,100.0
+ODISHA,NUAPADA,odisha,nuapada,100.0
+Tamil Nadu,Tiruvarur,tamil nadu,thiruvarur,94.73684210526316
+West Bengal,nadia,west bengal,nadia,100.0
+Maharashtra,Hingoli *,maharashtra,hingoli,100.0
+Tamil Nadu,Namakkal   *,tamil nadu,namakkal,100.0
+Manipur,Pherzawl,manipur,pherzawl,100.0
+West Bengal,KOLKATA,west bengal,kolkata,100.0
+Himachal Pradesh,Lahaul and Spiti,himachal pradesh,lahaul and spiti,100.0
+West Bengal,HOOGHLY,west bengal,hooghly,100.0
+Sikkim,Mangan,sikkim,mangan,100.0
+West Bengal,South 24 parganas,west bengal,south 24 parganas,100.0
+Jharkhand,Bokaro *,jharkhand,bokaro,100.0
+West Bengal,South 24 Pargana,west bengal,south 24 parganas,96.96969696969697
+Maharashtra,Ahilyanagar,maharashtra,ahilyanagar,100.0
+Rajasthan,Deeg,rajasthan,deeg,100.0
+Karnataka,Udupi *,karnataka,udupi,100.0
+Uttar Pradesh,Bagpat,uttar pradesh,baghpat,92.3076923076923
+Odisha,ANGUL,odisha,angul,100.0
+Rajasthan,Balotra,rajasthan,balotra,100.0
+Rajasthan,Didwana-Kuchaman,rajasthan,didwana kuchaman,100.0
+Rajasthan,Salumbar,rajasthan,salumbar,100.0
+Rajasthan,Beawar,rajasthan,beawar,100.0
+WEST BENGAL,HOWRAH,west bengal,howrah,100.0
+WEST BENGAL,hooghly,west bengal,hooghly,100.0
+odisha,Gajapati,odisha,gajapati,100.0
+Uttar Pradesh,Mahoba *,uttar pradesh,mahoba,100.0
+Odisha,BALANGIR,odisha,balangir,100.0
+west Bengal,South 24 Parganas,west bengal,south 24 parganas,100.0
+West bengal,Hooghly,west bengal,hooghly,100.0
+Jammu and Kashmir,udhampur,jammu and kashmir,udhampur,100.0
+Uttar Pradesh,Auraiya *,uttar pradesh,auraiya,100.0
+West bengal,South 24 Parganas,west bengal,south 24 parganas,100.0
+Odisha,NAYAGARH,odisha,nayagarh,100.0
+Rajasthan,Khairthal-Tijara,rajasthan,khairthal tijara,100.0
+Rajasthan,Kotputli-Behror,rajasthan,kotputli behror,100.0
+Rajasthan,Phalodi,rajasthan,phalodi,100.0
+Uttar Pradesh,Chandauli *,uttar pradesh,chandauli,100.0
+Jammu and Kashmir,Poonch,jammu and kashmir,poonch,100.0
+Uttar Pradesh,Gautam Buddha Nagar *,uttar pradesh,gautam buddha nagar,100.0
+West Bengal,South 24 pargana,west bengal,south 24 parganas,96.96969696969697
+Uttar Pradesh,Baghpat *,uttar pradesh,baghpat,100.0
+Uttar Pradesh,Chitrakoot *,uttar pradesh,chitrakoot,100.0
+Manipur,Kangpokpi,manipur,kangpokpi,100.0
+Telangana,Medchalâmalkajgiri,telangana,medchal malkajgiri,97.2972972972973

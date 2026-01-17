@@ -1,0 +1,172 @@
+state,district,avg_stress_intensity,dominant_regime,avg_maintenance_share,max_overload_persistence,total_warning_months,observed_months,policy_action
+manipur,thoubal,0.9849301411722534,Maintenance Overload,0.9849301411722534,1.0,1,4,Immediate Capacity Augmentation
+maharashtra,amravati,0.8241506424658896,Maintenance Overload,0.9776146413169474,1.0,1,6,Immediate Capacity Augmentation
+chhattisgarh,durg,0.7215966358145662,Maintenance Overload,0.9750440645622546,1.0,1,6,Immediate Capacity Augmentation
+andaman and nicobar islands,south andamans,0.9726668953580042,Maintenance Overload,0.9726668953580042,1.0,1,4,Immediate Capacity Augmentation
+maharashtra,jalgaon,0.8419817393921297,Expansion,0.9726485786106824,1.0,1,7,Immediate Capacity Augmentation
+maharashtra,nagpur,0.744054252853421,Maintenance Overload,0.971524751644702,1.0,2,7,Immediate Capacity Augmentation
+chhattisgarh,balod,0.7071905943098802,Maintenance Overload,0.9694123613828525,1.0,1,4,Immediate Capacity Augmentation
+maharashtra,pune,0.6519631789906113,Expansion,0.9685583541580495,1.0,2,8,Immediate Capacity Augmentation
+maharashtra,nashik,0.45649629962554644,Expansion,0.9654484147168164,1.0,1,6,Immediate Capacity Augmentation
+punjab,hoshiarpur,0.7812553178227711,Maintenance Overload,0.9632264782473702,1.0,2,8,Immediate Capacity Augmentation
+andhra pradesh,visakhapatnam,0.7192978085318116,Maintenance Overload,0.9631976370753735,1.0,0,5,Immediate Capacity Augmentation
+tripura,west tripura,0.7174344371254794,Maintenance Overload,0.962252813628172,1.0,1,5,Immediate Capacity Augmentation
+punjab,gurdaspur,0.7388738563975787,Maintenance Overload,0.9619714036050288,1.0,2,7,Immediate Capacity Augmentation
+arunachal pradesh,west siang,0.9603548467428906,Maintenance Overload,0.9603548467428906,1.0,0,4,Immediate Capacity Augmentation
+tamil nadu,chennai,0.7164245734321559,Maintenance Overload,0.9594897607128704,1.0,1,5,Immediate Capacity Augmentation
+chhattisgarh,raipur,0.6545870648488111,Maintenance Overload,0.9583924472977694,1.0,1,6,Immediate Capacity Augmentation
+assam,bongaigaon,0.7040646226757268,Maintenance Overload,0.958365389459925,1.0,3,9,Immediate Capacity Augmentation
+maharashtra,mumbai,0.4782907158693311,Maintenance Overload,0.9578414442970647,1.0,1,5,Immediate Capacity Augmentation
+andhra pradesh,prakasam,0.7158158388117143,Maintenance Overload,0.9573632412835356,1.0,2,5,Immediate Capacity Augmentation
+punjab,patiala,0.7095690211840342,Maintenance Overload,0.9572052356390711,1.0,1,6,Immediate Capacity Augmentation
+maharashtra,thane,0.2643050110821729,Expansion,0.957010176826055,1.0,3,9,Immediate Capacity Augmentation
+kerala,thiruvananthapuram,0.6546161452435493,Maintenance Overload,0.9569833036771418,1.0,1,6,Immediate Capacity Augmentation
+telangana,siddipet,0.9566545036957423,Maintenance Overload,0.9566545036957423,1.0,1,4,Immediate Capacity Augmentation
+telangana,vikarabad,0.9560473952920621,Maintenance Overload,0.9560473952920621,1.0,1,4,Immediate Capacity Augmentation
+tamil nadu,madurai,0.7113741260467344,Maintenance Overload,0.9558148788476637,1.0,2,6,Immediate Capacity Augmentation
+gujarat,vadodara,0.8355242063647711,Maintenance Overload,0.9556899439678561,1.0,2,9,Immediate Capacity Augmentation
+uttarakhand,dehradun,0.7430494084845222,Maintenance Overload,0.9555724208624043,1.0,2,9,Immediate Capacity Augmentation
+tripura,north tripura,0.561541683217379,Maintenance Overload,0.9548339004608886,1.0,2,5,Immediate Capacity Augmentation
+punjab,amritsar,0.581769282208247,Maintenance Overload,0.9547142370065049,1.0,2,8,Immediate Capacity Augmentation
+gujarat,ahmedabad,0.8141109574280698,Maintenance Overload,0.954225243037494,1.0,1,8,Immediate Capacity Augmentation
+tamil nadu,coimbatore,0.5651097046051573,Maintenance Overload,0.9535683607512986,1.0,1,5,Immediate Capacity Augmentation
+uttarakhand,haridwar,0.7080398233193669,Maintenance Overload,0.9535412759766858,1.0,1,6,Immediate Capacity Augmentation
+arunachal pradesh,east siang,0.9532580240146529,Maintenance Overload,0.9532580240146529,1.0,0,3,Immediate Capacity Augmentation
+chhattisgarh,bilaspur,0.5607904092843308,Maintenance Overload,0.9516416878269874,1.0,1,5,Immediate Capacity Augmentation
+arunachal pradesh,east kameng,0.6336086944866574,Maintenance-Dominant (Low Volume),0.9506827904895636,1.0,0,4,Immediate Capacity Augmentation
+chandigarh,chandigarh,0.5629988691592709,Maintenance Overload,0.9505879636952101,1.0,1,5,Immediate Capacity Augmentation
+tamil nadu,thiruvallur,0.47601199152048224,Maintenance Overload,0.9490570573435925,1.0,1,5,Immediate Capacity Augmentation
+punjab,tarn taran,0.47452959550015217,Maintenance Overload,0.9480808225333908,1.0,1,5,Immediate Capacity Augmentation
+uttar pradesh,bulandshahr,0.8100179996960909,Maintenance Overload,0.9480751250909936,1.0,1,8,Immediate Capacity Augmentation
+tamil nadu,salem,0.5606463113936716,Maintenance Overload,0.9480209565890494,1.0,1,5,Immediate Capacity Augmentation
+uttarakhand,nainital,0.6464741950840074,Maintenance Overload,0.9477668742126756,1.0,1,6,Immediate Capacity Augmentation
+gujarat,kachchh,0.7945245336788332,Maintenance Overload,0.94718781074218,1.0,3,9,Immediate Capacity Augmentation
+gujarat,gandhinagar,0.7697188469936203,Maintenance Overload,0.946830534103017,1.0,2,8,Immediate Capacity Augmentation
+uttar pradesh,jaunpur,0.5542875581102473,Maintenance Overload,0.9466731336044029,1.0,2,7,Immediate Capacity Augmentation
+bihar,kishanganj,0.6933737230970108,Maintenance Overload,0.9465401498456718,1.0,2,4,Immediate Capacity Augmentation
+himachal pradesh,shimla,0.6906610436410221,Maintenance Overload,0.9464264785889436,1.0,1,4,Immediate Capacity Augmentation
+bihar,patna,0.5266665750056281,Maintenance Overload,0.9463086810109842,1.0,1,9,Immediate Capacity Augmentation
+haryana,kaithal,0.47281917256428646,Maintenance Overload,0.9458634179305241,1.0,1,5,Immediate Capacity Augmentation
+jammu and kashmir,jammu,0.7077747072811255,Maintenance Overload,0.945775620856808,1.0,0,5,Immediate Capacity Augmentation
+gujarat,surat,0.840769585835904,Maintenance Overload,0.9454025116177861,1.0,2,7,Immediate Capacity Augmentation
+odisha,khordha,0.47491692934740176,Maintenance Overload,0.9452986570123345,1.0,0,5,Immediate Capacity Augmentation
+haryana,sirsa,0.945129831350965,Maintenance Overload,0.945129831350965,1.0,1,4,Immediate Capacity Augmentation
+bihar,rohtas,0.6883013401311139,Maintenance Overload,0.9446324578059625,1.0,0,4,Immediate Capacity Augmentation
+gujarat,anand,0.7689639114033403,Maintenance Overload,0.9445459115094057,1.0,2,8,Immediate Capacity Augmentation
+himachal pradesh,chamba,0.6903530147579255,Maintenance Overload,0.9441766681348551,1.0,1,4,Immediate Capacity Augmentation
+himachal pradesh,una,0.5514753889377269,Maintenance Overload,0.9441141669820056,1.0,1,4,Immediate Capacity Augmentation
+tripura,dhalai,0.47054563205662997,Maintenance Overload,0.9435899134877888,1.0,2,5,Immediate Capacity Augmentation
+uttar pradesh,muzaffarnagar,0.6999467613591644,Maintenance Overload,0.943363141203957,1.0,1,6,Immediate Capacity Augmentation
+rajasthan,hanumangarh,0.47158858518754154,Maintenance Overload,0.9432266661059849,1.0,1,5,Immediate Capacity Augmentation
+tamil nadu,kancheepuram,0.47329968286280477,Maintenance Overload,0.9430207908094392,1.0,1,5,Immediate Capacity Augmentation
+assam,nagaon,0.752165107466647,Maintenance Overload,0.9429043983949085,1.0,3,8,Immediate Capacity Augmentation
+haryana,faridabad,0.6968510261073911,Maintenance Overload,0.9427502951423136,1.0,1,9,Immediate Capacity Augmentation
+punjab,ludhiana,0.4120145596599185,Maintenance Overload,0.9427217177150139,1.0,2,9,Immediate Capacity Augmentation
+rajasthan,sikar,0.726711463771806,Maintenance Overload,0.9423199417877474,1.0,1,7,Immediate Capacity Augmentation
+kerala,malappuram,0.47395751837096195,Maintenance Overload,0.9422627116932867,1.0,1,5,Immediate Capacity Augmentation
+jharkhand,dumka,0.35979609139806,Maintenance Overload,0.9418323695288809,1.0,1,7,Immediate Capacity Augmentation
+uttar pradesh,lucknow,0.5033632597710649,Maintenance Overload,0.9408373897224425,1.0,3,9,Immediate Capacity Augmentation
+west bengal,hooghly,0.5584721746103185,Maintenance Overload,0.9406295257988212,1.0,0,5,Immediate Capacity Augmentation
+telangana,hyderabad,0.6537838546748651,Maintenance Overload,0.9406089655159277,1.0,1,8,Immediate Capacity Augmentation
+delhi,shahdara,0.39687921193596815,Maintenance Overload,0.9405490156246296,1.0,2,7,Immediate Capacity Augmentation
+haryana,hisar,0.5562392971249975,Maintenance Overload,0.940542007923835,1.0,1,5,Immediate Capacity Augmentation
+uttar pradesh,gorakhpur,0.31559308838177874,Maintenance Overload,0.9401156752084793,1.0,2,9,Immediate Capacity Augmentation
+uttar pradesh,saharanpur,0.5411472381282428,Maintenance Overload,0.940021388913687,1.0,1,8,Immediate Capacity Augmentation
+mizoram,aizawl,0.9391174950141792,Maintenance Overload,0.9391174950141792,1.0,1,4,Immediate Capacity Augmentation
+rajasthan,jaipur,0.7213802428364658,Maintenance Overload,0.9382585449186177,1.0,2,7,Immediate Capacity Augmentation
+karnataka,mysuru,0.7920075289923051,Maintenance Overload,0.9371235578845444,1.0,1,6,Immediate Capacity Augmentation
+jharkhand,godda,0.5561348770094211,Maintenance Overload,0.9370694954502193,1.0,0,5,Immediate Capacity Augmentation
+west bengal,bankura,0.9369792140082641,Maintenance Overload,0.9369792140082641,1.0,0,4,Immediate Capacity Augmentation
+bihar,purnia,0.764309149081341,Maintenance Overload,0.9368818676278903,1.0,1,7,Immediate Capacity Augmentation
+uttar pradesh,mathura,0.3569555368133926,Maintenance Overload,0.9368141855209656,1.0,2,7,Immediate Capacity Augmentation
+gujarat,kheda,0.721289855282647,Maintenance Overload,0.9365874940649068,1.0,2,7,Immediate Capacity Augmentation
+uttar pradesh,pilibhit,0.6164400544041156,Maintenance Overload,0.9354346972093568,1.0,1,8,Immediate Capacity Augmentation
+haryana,sonipat,0.4695458159620552,Maintenance Overload,0.9354206528545037,1.0,1,5,Immediate Capacity Augmentation
+uttar pradesh,ghaziabad,0.7578220524096745,Maintenance Overload,0.9350754097033467,1.0,1,8,Immediate Capacity Augmentation
+karnataka,bidar,0.5547819971088619,Maintenance Overload,0.9349944092579966,1.0,1,5,Immediate Capacity Augmentation
+madhya pradesh,bhopal,0.7646510369466586,Maintenance Overload,0.9347006051343357,1.0,1,7,Immediate Capacity Augmentation
+bihar,madhubani,0.7019711285569573,Maintenance Overload,0.9346983590498064,1.0,0,9,Immediate Capacity Augmentation
+madhya pradesh,indore,0.7994177263871367,Maintenance Overload,0.9346578132415324,1.0,3,8,Immediate Capacity Augmentation
+gujarat,rajkot,0.6478397240797138,Maintenance Overload,0.9337015812576897,1.0,3,8,Immediate Capacity Augmentation
+jharkhand,west singhbhum,0.704817973865182,Maintenance Overload,0.9330668945181548,1.0,1,5,Immediate Capacity Augmentation
+uttar pradesh,bijnor,0.5517252061218885,Maintenance Overload,0.9328898753272525,1.0,1,5,Immediate Capacity Augmentation
+madhya pradesh,betul,0.8389797825309486,Maintenance Overload,0.9323740718454622,1.0,1,6,Immediate Capacity Augmentation
+jammu and kashmir,baramulla,0.6973262377923578,Maintenance Overload,0.9322117338251964,1.0,0,5,Immediate Capacity Augmentation
+gujarat,bhavnagar,0.7152015829058139,Maintenance Overload,0.9312210699942653,1.0,2,7,Immediate Capacity Augmentation
+uttar pradesh,kanpur nagar,0.4086884734380164,Maintenance Overload,0.9307691888812495,1.0,2,9,Immediate Capacity Augmentation
+uttar pradesh,firozabad,0.5452578781763943,Maintenance Overload,0.9304535667342221,1.0,0,7,Immediate Capacity Augmentation
+odisha,nabarangpur,0.6094160647284339,Maintenance-Dominant (Low Volume),0.9297516539748528,1.0,0,6,Immediate Capacity Augmentation
+rajasthan,ganganagar,0.5405432663766481,Maintenance Overload,0.9289548118589074,1.0,0,4,Immediate Capacity Augmentation
+rajasthan,alwar,0.754528311917968,Maintenance Overload,0.9286580153785469,1.0,1,8,Immediate Capacity Augmentation
+rajasthan,bikaner,0.41806231263150984,Maintenance Overload,0.9282237173718285,1.0,2,8,Immediate Capacity Augmentation
+rajasthan,nagaur,0.7136282849259216,Maintenance Overload,0.9275968798967211,1.0,1,7,Immediate Capacity Augmentation
+uttar pradesh,aligarh,0.47542259826558425,Maintenance Overload,0.9269044167131342,1.0,0,9,Immediate Capacity Augmentation
+rajasthan,jodhpur,0.5641615729018328,Maintenance Overload,0.9268192492929364,1.0,2,8,Immediate Capacity Augmentation
+jharkhand,ranchi,0.7131836901755139,Maintenance Overload,0.9260024315334846,1.0,1,7,Immediate Capacity Augmentation
+madhya pradesh,jabalpur,0.6375225836111912,Maintenance Overload,0.9259869610442494,1.0,0,6,Immediate Capacity Augmentation
+uttar pradesh,agra,0.6045092994824883,Maintenance Overload,0.9253958641108204,1.0,0,9,Immediate Capacity Augmentation
+west bengal,south 24 parganas,0.5518437941108445,Maintenance Overload,0.9253748704665881,1.0,0,5,Immediate Capacity Augmentation
+madhya pradesh,sagar,0.7170698390640192,Maintenance Overload,0.9250935948004626,1.0,1,7,Immediate Capacity Augmentation
+madhya pradesh,vidisha,0.7557005932760514,Maintenance Overload,0.9247482735706288,1.0,1,7,Immediate Capacity Augmentation
+uttar pradesh,unnao,0.2756948717686247,Maintenance Overload,0.9245821568305923,1.0,1,9,Immediate Capacity Augmentation
+uttar pradesh,banda,0.3091014599156067,Maintenance Overload,0.9242710735184048,1.0,1,9,Immediate Capacity Augmentation
+jharkhand,east singhbum,0.41072858642526205,Maintenance Overload,0.9236115491829923,1.0,0,6,Immediate Capacity Augmentation
+rajasthan,churu,0.4970839136802819,Maintenance Overload,0.923432434409527,1.0,1,7,Immediate Capacity Augmentation
+gujarat,patan,0.27387901531371206,Maintenance Overload,0.9221135327996556,1.0,2,9,Immediate Capacity Augmentation
+bihar,muzaffarpur,0.4706377126187519,Maintenance Overload,0.9205892465698966,1.0,1,9,Immediate Capacity Augmentation
+madhya pradesh,satna,0.633414872249673,Maintenance Overload,0.9205416347509648,1.0,1,6,Immediate Capacity Augmentation
+uttar pradesh,rampur,0.4901096751616599,Maintenance Overload,0.9197171481655277,1.0,2,8,Immediate Capacity Augmentation
+madhya pradesh,katni,0.6065359569176917,Maintenance Overload,0.9194356261727132,1.0,1,8,Immediate Capacity Augmentation
+karnataka,kalaburagi,0.46168582699729643,Maintenance Overload,0.9189178133911129,1.0,1,5,Immediate Capacity Augmentation
+bihar,vaishali,0.4641603880419708,Maintenance Overload,0.9178938058742728,1.0,0,5,Immediate Capacity Augmentation
+madhya pradesh,ashoknagar,0.5822940596606615,Maintenance-Dominant (Low Volume),0.9177121983822866,1.0,1,8,Immediate Capacity Augmentation
+bihar,bhagalpur,0.4353417101766696,Maintenance Overload,0.9172566295654345,1.0,2,9,Immediate Capacity Augmentation
+madhya pradesh,dhar,0.7082898436890224,Maintenance Overload,0.9162697340463554,1.0,1,7,Immediate Capacity Augmentation
+madhya pradesh,balaghat,0.463575379149582,Maintenance Overload,0.9159731732818186,1.0,1,5,Immediate Capacity Augmentation
+uttar pradesh,sitapur,0.5255076778055148,Maintenance Overload,0.9157992197190615,1.0,2,8,Immediate Capacity Augmentation
+uttar pradesh,gautam buddha nagar,0.4886194358673477,Maintenance Overload,0.9149395875809319,1.0,2,9,Immediate Capacity Augmentation
+bihar,supaul,0.5347650387742127,Maintenance Overload,0.9148538758399556,1.0,0,4,Immediate Capacity Augmentation
+madhya pradesh,gwalior,0.6810899438474283,Maintenance Overload,0.9142391358781947,1.0,2,9,Immediate Capacity Augmentation
+jharkhand,dhanbad,0.45578635789129196,Maintenance Overload,0.9124865421498859,1.0,1,5,Immediate Capacity Augmentation
+assam,barpeta,0.6527026945133818,Maintenance Overload,0.912313551235752,1.0,2,9,Immediate Capacity Augmentation
+madhya pradesh,dewas,0.7061775283086987,Maintenance Overload,0.9111736372351403,1.0,1,7,Immediate Capacity Augmentation
+madhya pradesh,chhatarpur,0.7433154423025239,Maintenance Overload,0.9106323792904802,1.0,1,8,Immediate Capacity Augmentation
+assam,dhubri,0.4493827609085122,Maintenance Overload,0.9104960418466734,1.0,1,8,Immediate Capacity Augmentation
+west bengal,uttar dinajpur,0.3070642566827221,Maintenance Overload,0.909836901389397,1.0,0,9,Immediate Capacity Augmentation
+madhya pradesh,bhind,0.3840401128374311,Maintenance Overload,0.9080685793690306,1.0,1,9,Immediate Capacity Augmentation
+karnataka,vijayapura,0.45765336945780294,Maintenance Overload,0.9080317320511441,1.0,1,5,Immediate Capacity Augmentation
+jharkhand,deoghar,0.40867937255366793,Maintenance Overload,0.9071008929989999,1.0,0,6,Immediate Capacity Augmentation
+bihar,gaya,0.29956280971520266,Maintenance Overload,0.9069975617168002,1.0,0,8,Immediate Capacity Augmentation
+madhya pradesh,sehore,0.45319870949130275,Maintenance Overload,0.9064317827634755,1.0,0,5,Immediate Capacity Augmentation
+rajasthan,barmer,0.4573796452512937,Maintenance Overload,0.9058879657267915,1.0,0,5,Immediate Capacity Augmentation
+uttar pradesh,mahrajganj,0.2690021143277372,Maintenance Overload,0.9058220734247688,1.0,2,9,Immediate Capacity Augmentation
+madhya pradesh,raisen,0.4575943808564812,Maintenance Overload,0.9053619394504991,1.0,0,5,Immediate Capacity Augmentation
+madhya pradesh,rewa,0.6601509751296443,Maintenance Overload,0.9044268230405803,1.0,0,4,Immediate Capacity Augmentation
+assam,kokrajhar,0.3534338133694804,Maintenance Overload,0.9026980797356349,1.0,1,9,Immediate Capacity Augmentation
+madhya pradesh,guna,0.6207836699196024,Maintenance Overload,0.9020417690552627,1.0,0,6,Immediate Capacity Augmentation
+madhya pradesh,panna,0.6792461442963013,Maintenance-Dominant (Low Volume),0.9012588958798171,1.0,0,7,Immediate Capacity Augmentation
+karnataka,raichur,0.4559669593957443,Maintenance Overload,0.9009906108236988,1.0,0,5,Immediate Capacity Augmentation
+assam,baksa,0.2659741743464236,Maintenance Overload,0.8976206052551008,1.0,1,9,Immediate Capacity Augmentation
+madhya pradesh,morena,0.6266501870177204,Maintenance Overload,0.8963658393353877,1.0,1,8,Immediate Capacity Augmentation
+madhya pradesh,barwani,0.6217442076442041,Maintenance Overload,0.894327024814924,1.0,0,8,Immediate Capacity Augmentation
+madhya pradesh,sidhi,0.521672218799764,Maintenance Overload,0.8905234757673727,1.0,0,4,Immediate Capacity Augmentation
+gujarat,dahod,0.26708355784250526,Maintenance Overload,0.8801046558713009,1.0,1,9,Immediate Capacity Augmentation
+assam,sonitpur,0.2687520699248338,Maintenance Overload,0.879374700503354,1.0,0,9,Immediate Capacity Augmentation
+gujarat,banas kantha,0.25986667380042155,Maintenance Overload,0.8750413333055742,1.0,1,9,Immediate Capacity Augmentation
+assam,hojai,0.38795611972461824,Maintenance Overload,0.8736473409782326,1.0,1,8,Immediate Capacity Augmentation
+bihar,sitamarhi,0.29383749914006063,Maintenance Overload,0.8702056997449945,1.0,1,9,Immediate Capacity Augmentation
+assam,udalguri,0.3312686101819183,Maintenance Overload,0.8696574010967122,1.0,1,7,Immediate Capacity Augmentation
+assam,dibrugarh,0.36488171593664964,Maintenance Overload,0.8681247281893244,1.0,2,9,Immediate Capacity Augmentation
+assam,lakhimpur,0.34277105331297164,Maintenance Overload,0.8615483459050922,1.0,0,9,Immediate Capacity Augmentation
+nagaland,mon,0.5246864023689589,Maintenance Overload,0.8612851802066026,1.0,1,6,Immediate Capacity Augmentation
+assam,kamrup,0.2595824850751161,Maintenance Overload,0.8588801526144231,1.0,2,9,Immediate Capacity Augmentation
+uttar pradesh,bahraich,0.29361682800754973,Maintenance Overload,0.8555711903979124,1.0,2,9,Immediate Capacity Augmentation
+assam,marigaon,0.33927295777547034,Maintenance Overload,0.8524833416477489,1.0,1,9,Immediate Capacity Augmentation
+ladakh,kargil,0.4906476887558163,Maintenance Overload,0.8403452554661847,1.0,0,4,Immediate Capacity Augmentation
+assam,dhemaji,0.30096741729237486,Maintenance Overload,0.826624296208702,1.0,0,9,Immediate Capacity Augmentation
+assam,tinsukia,0.32841287779342987,Maintenance Overload,0.8162002854815793,1.0,0,8,Immediate Capacity Augmentation
+nagaland,dimapur,0.5239237486480097,Maintenance Overload,0.8870852943747866,0.8333333333333334,2,8,Immediate Capacity Augmentation
+nagaland,kohima,0.541604393287993,Maintenance Overload,0.8813983950951232,0.8333333333333334,1,6,Immediate Capacity Augmentation
+meghalaya,west garo hills,0.4510747071294444,Maintenance Overload,0.7396743037881187,0.8333333333333334,1,8,Immediate Capacity Augmentation
+manipur,imphal west,0.5332420745429233,Maintenance Overload,0.97683073512408,0.8,1,5,Immediate Capacity Augmentation
+chhattisgarh,raigarh,0.5311201389165958,Maintenance Overload,0.9697778930827095,0.8,3,5,Immediate Capacity Augmentation
