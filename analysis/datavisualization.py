@@ -1,8 +1,3 @@
-# UIDAI Operational Analytics – Static Visualizations
-#
-# Purpose:
-# Generate clear, publication-ready figures for reporting and evaluation.
-
 import pandas as pd
 import matplotlib.pyplot as plt
 import seaborn as sns

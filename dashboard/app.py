@@ -1,7 +1,3 @@
-# UIDAI Operational Decision Dashboard
-# District-level operational monitoring for administrative decision-making
-# Focus: stress, persistence, transitions, and actionability
-
 import streamlit as st
 import pandas as pd
 import plotly.express as px
@@ -14,7 +10,29 @@ import numpy as np
 
 st.set_page_config(
     page_title="UIDAI Operational Decision Dashboard",
-    layout="wide"
+    layout="wide",
+    initial_sidebar_state="expanded"
+)
+
+st.markdown(
+    """
+    <style>
+    html, body, [class*="css"] {
+        font-size: 16px;
+    }
+    h1 { font-size: 2.3rem; }
+    h2 { font-size: 1.7rem; }
+    h3 { font-size: 1.35rem; }
+
+    /* Metric spacing */
+    [data-testid="metric-container"] {
+        padding: 14px 10px;
+        border-radius: 12px;
+        background-color: rgba(255,255,255,0.04);
+    }
+    </style>
+    """,
+    unsafe_allow_html=True
 )
 
 # -------------------------------------------------------
@@ -36,18 +54,47 @@ def load_data():
 monthly_df, summary_df, priority_df = load_data()
 
 # -------------------------------------------------------
-# Sidebar: geographic selection
+# Sidebar: geographic selection (ALL STATES SHOWN)
 # -------------------------------------------------------
 
 st.sidebar.title("🗺 District Selection")
 
 states = sorted(monthly_df["state"].unique())
-selected_state = st.sidebar.selectbox("State", states)
+
+# ----DEFAULT STATE ----
+default_state = (
+    summary_df
+    .groupby("state")
+    .agg(
+        avg_stress=("avg_stress_intensity", "mean"),
+        n_districts=("district", "nunique")
+    )
+    .sort_values(["avg_stress", "n_districts"], ascending=False)
+    .index[0]
+)
+
+selected_state = st.sidebar.selectbox(
+    "State",
+    states,
+    index=states.index(default_state)
+)
 
 districts = sorted(
     monthly_df[monthly_df["state"] == selected_state]["district"].unique()
 )
-selected_district = st.sidebar.selectbox("District", districts)
+
+# ---- SMART DEFAULT DISTRICT (highest stress within selected state) ----
+state_summary = summary_df[summary_df["state"] == selected_state]
+default_district = state_summary.sort_values(
+    ["avg_stress_intensity", "max_overload_persistence"],
+    ascending=False
+).iloc[0]["district"]
+
+selected_district = st.sidebar.selectbox(
+    "District",
+    districts,
+    index=districts.index(default_district)
+)
 
 # -------------------------------------------------------
 # Filter data
@@ -71,34 +118,12 @@ if district_summary_df.empty or district_summary_df.iloc[0]["observed_months"] <
     st.title("UIDAI Operational Decision Dashboard")
     st.warning(
         "⚠️ Insufficient operational signal for this district.\n\n"
-        "Available data is too sparse to generate reliable trends or "
-        "policy recommendations."
+        "Available data is too sparse to generate reliable trends "
+        "or policy recommendations."
     )
     st.stop()
 
 district_summary = district_summary_df.iloc[0]
-
-# -------------------------------------------------------
-# Helper: clean text cards
-# -------------------------------------------------------
-
-def text_card(title, value):
-    st.caption(title)
-    st.markdown(
-        f"""
-        <div style="
-            padding: 14px 16px;
-            border-radius: 12px;
-            background-color: rgba(255,255,255,0.06);
-            font-size: 20px;
-            font-weight: 600;
-            line-height: 1.35;
-        ">
-            {value}
-        </div>
-        """,
-        unsafe_allow_html=True
-    )
 
 # -------------------------------------------------------
 # Header
@@ -124,13 +149,13 @@ st.markdown(
 st.divider()
 
 # -------------------------------------------------------
-# Top decision cards
+# Top decision metrics
 # -------------------------------------------------------
 
 c1, c2, c3, c4, c5 = st.columns(5)
 
 with c1:
-    text_card("Operational Regime", district_summary["dominant_regime"])
+    st.metric("Operational Regime", district_summary["dominant_regime"])
 
 with c2:
     st.metric(
@@ -140,7 +165,7 @@ with c2:
 
 with c3:
     st.metric(
-        "Stress Intensity (Avg)",
+        "Stress Intensity (Average)",
         f"{district_summary['avg_stress_intensity']:.2f}"
     )
 
@@ -150,16 +175,16 @@ with c4:
         int(district_summary["total_warning_months"])
     )
 
-# Confidence badge
 with c5:
     months = district_summary["observed_months"]
-    if months >= 9:
-        confidence = "High"
-    elif months >= 6:
-        confidence = "Moderate"
-    else:
-        confidence = "Low"
-    text_card("Signal Confidence", confidence)
+    confidence = "High" if months >= 9 else "Moderate" if months >= 6 else "Low"
+    st.metric("Signal Confidence", confidence)
+
+st.caption(
+    "**Early Warning Months** indicate how many recent months showed "
+    "rising maintenance pressure alongside weakening enrolment signals, "
+    "often preceding sustained stress."
+)
 
 st.divider()
 
@@ -191,21 +216,8 @@ fig_upr.add_hrect(
     annotation_position="top left"
 )
 
-latest = district_monthly.iloc[-1]
-fig_upr.add_scatter(
-    x=[latest["year_month"]],
-    y=[latest["update_pressure_ratio"]],
-    mode="markers",
-    marker=dict(size=14, color="orange"),
-    name="Latest"
-)
-
 fig_upr.update_traces(line=dict(width=2), marker=dict(size=6))
-fig_upr.update_layout(
-    template="plotly_white",
-    yaxis_title="Update Pressure Ratio",
-    margin=dict(l=20, r=20, t=60, b=20)
-)
+fig_upr.update_layout(template="plotly_white")
 
 col1.plotly_chart(fig_upr, use_container_width=True)
 
@@ -219,179 +231,9 @@ fig_ms = px.line(
 )
 
 fig_ms.update_traces(line=dict(width=2), marker=dict(size=6))
-fig_ms.update_layout(
-    template="plotly_white",
-    yaxis_title="Maintenance Share",
-    margin=dict(l=20, r=20, t=60, b=20)
-)
+fig_ms.update_layout(template="plotly_white")
 
 col2.plotly_chart(fig_ms, use_container_width=True)
-
-st.divider()
-
-# -------------------------------------------------------
-# Operational lifecycle
-# -------------------------------------------------------
-
-st.subheader("🔁 Operational Lifecycle")
-
-color_map = {
-    "Maintenance Overload": "#d62728",
-    "Maintenance-Dominant (Low Volume)": "#ff7f0e",
-    "Expansion": "#1f77b4",
-    "Access Deficit": "#7f7f7f"
-}
-
-fig_lifecycle = px.scatter(
-    district_monthly,
-    x="year_month",
-    y="log_activity",
-    color="operational_regime",
-    size="maintenance_share",
-    color_discrete_map=color_map,
-    title="Activity Scale vs Operational Regime",
-    labels={"log_activity": "Log Total Activity"}
-)
-
-fig_lifecycle.update_layout(
-    template="plotly_white",
-    margin=dict(l=20, r=20, t=60, b=20)
-)
-
-st.plotly_chart(fig_lifecycle, use_container_width=True)
-
-st.divider()
-
-# -------------------------------------------------------
-# Stress decomposition
-# -------------------------------------------------------
-
-st.subheader("🧠 Stress Decomposition")
-
-fig_decomp = px.scatter(
-    district_monthly,
-    x="maintenance_share",
-    y="enrolment_growth_1m",
-    color="stress_intensity",
-    color_continuous_scale="Viridis",
-    title="Lifecycle Position vs Growth vs Stress Intensity",
-    labels={
-        "maintenance_share": "Maintenance Share",
-        "enrolment_growth_1m": "Enrolment Growth (MoM)",
-        "stress_intensity": "Stress Intensity"
-    }
-)
-
-fig_decomp.add_hline(
-    y=0,
-    line_dash="dash",
-    line_color="gray",
-    annotation_text="Zero enrolment growth",
-    annotation_position="bottom right"
-)
-
-fig_decomp.update_layout(
-    template="plotly_white",
-    margin=dict(l=20, r=20, t=60, b=20)
-)
-
-st.plotly_chart(fig_decomp, use_container_width=True)
-
-st.divider()
-
-# -------------------------------------------------------
-# Trend + stress type summary 
-# -------------------------------------------------------
-
-st.subheader("🧾 Recent Change Summary")
-
-recent = district_monthly.tail(6)
-earlier = district_monthly.iloc[-12:-6] if len(district_monthly) >= 12 else None
-
-trend_text = "Stable"
-if earlier is not None:
-    if recent["stress_intensity"].mean() > earlier["stress_intensity"].mean():
-        trend_text = "Worsening"
-    elif recent["stress_intensity"].mean() < earlier["stress_intensity"].mean():
-        trend_text = "Improving"
-
-if district_summary["max_overload_persistence"] >= 0.8:
-    stress_type = "Structural"
-elif district_summary["max_overload_persistence"] >= 0.3:
-    stress_type = "Cyclical"
-else:
-    stress_type = "Transient"
-
-st.markdown(
-    f"""
-    **Recent Trend:** {trend_text}  
-    **Stress Type:** {stress_type}
-
-    In recent months, update pressure and maintenance dominance have
-    {'increased' if trend_text == 'Worsening' else 'stabilised or reduced'},
-    shaping the current operational regime.
-    """
-)
-
-st.divider()
-
-# -------------------------------------------------------
-# State-level comparison
-# -------------------------------------------------------
-
-st.subheader("🏛 State-Level Comparison")
-
-state_df = summary_df[summary_df["state"] == selected_state]
-
-fig_state = px.scatter(
-    state_df,
-    x="avg_maintenance_share",
-    y="avg_stress_intensity",
-    size="observed_months",
-    color="policy_action",
-    hover_name="district",
-    title="Districts in State: Maintenance vs Stress Intensity"
-)
-
-fig_state.update_layout(
-    template="plotly_white",
-    margin=dict(l=20, r=20, t=60, b=20)
-)
-
-st.plotly_chart(fig_state, use_container_width=True)
-
-st.divider()
-
-# -------------------------------------------------------
-# District ranking within state
-# -------------------------------------------------------
-
-st.subheader("📊 District Ranking within State")
-
-rank_df = (
-    state_df
-    .sort_values(
-        ["avg_stress_intensity", "max_overload_persistence"],
-        ascending=False
-    )
-    .reset_index(drop=True)
-)
-
-rank_df["Rank"] = rank_df.index + 1
-
-st.dataframe(
-    rank_df[
-        [
-            "Rank",
-            "district",
-            "policy_action",
-            "avg_stress_intensity",
-            "max_overload_persistence"
-        ]
-    ],
-    use_container_width=True,
-    hide_index=True
-)
 
 st.divider()
 
@@ -406,18 +248,22 @@ with st.expander("ℹ️ Understanding the metrics"):
     maintenance-heavy operations.
 
     **Maintenance Share**  
-    Share of total activity coming from updates rather than enrolments.
+    Proportion of total activity coming from updates rather than enrolments.
 
     **Stress Persistence (6 Months)**  
-    Fraction of recent months where the district remained in
+    Fraction of recent months in which the district remained in
     maintenance overload.
 
     **Stress Intensity**  
-    Combined measure reflecting both how persistent and how severe
-    maintenance dominance is.
+    A combined measure reflecting both the persistence and severity
+    of maintenance dominance.
+
+    **Early Warning Months**  
+    Months where rising maintenance pressure coincides with
+    weakening enrolment signals, often preceding sustained stress.
 
     **Signal Confidence**  
-    Indicates reliability of signals based on months of observed data.
+    Reliability of signals based on the number of observed months.
     """)
 
 st.divider()
@@ -438,7 +284,5 @@ st.dataframe(
     use_container_width=True,
     hide_index=True
 )
-
-st.divider()
 
 st.caption("UIDAI Data Hackathon 2026 · Operational Analytics Framework")

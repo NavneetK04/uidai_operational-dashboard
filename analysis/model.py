@@ -1,12 +1,3 @@
-"""
-UIDAI Operational Analytics - District-Level Model
-
-Purpose:
-Generate decision-ready, district-month operational signals
-for use in the UIDAI Operational Decision Dashboard.
-
-"""
-
 import pandas as pd
 import numpy as np
 from pathlib import Path
